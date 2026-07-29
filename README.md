@@ -164,6 +164,8 @@ be egy új bekezdést:
 ├── impresszum/index.html   ← EGY mező kitöltendő (nyilvántartási szám)
 ├── adatkezeles/index.html  Adatkezelési tájékoztató
 │
+├── weboldal-keszites/index.html   Szolgáltatásoldal (SEO)
+│
 └── munkaink/               A portfólió-demók
     ├── agas-bogas/index.html
     ├── allatorvos/index.html
@@ -351,7 +353,60 @@ server {
 
 ---
 
-## 9. Tesztelve
+## 9. SEO
+
+### Amit az oldal tartalmaz
+
+- **Célzás:** „weboldal készítés" + Budapest és agglomeráció. A `<title>`,
+  a meta leírás, a H1 és a bevezető szövegek erre épülnek.
+- **Indexelhető oldalak:** kezdőlap, `/weboldal-keszites/`, impresszum,
+  adatkezelés. A `munkaink/` alatti demók `noindex, nofollow` címkét
+  viselnek — mintaprojektek, nem a te szolgáltatásod.
+- **Strukturált adatok** (JSON-LD, mind érvényes):
+  - kezdőlap: `Organization` (címmel, adószámmal, elérhetőséggel),
+    `WebSite`, `ProfessionalService` (`areaServed`, ársáv, csomagkatalógus)
+  - `/weboldal-keszites/`: `BreadcrumbList`, `WebPage`, `Service`
+    (`AggregateOffer`), `FAQPage` 6 kérdéssel
+  - a demóoldalak saját típust kapnak (`Florist`, `VeterinaryCare`,
+    `HairSalon`, `AutoRepair`, `FastFoodRestaurant`)
+- **Egy oldal = egy H1**, hierarchikus címsorok ugrás nélkül, minden képen
+  `alt`, `canonical` minden indexelhető oldalon, `sitemap.xml`, `robots.txt`.
+
+### A FAQPage fontos szabálya
+
+A `/weboldal-keszites/` oldalon a strukturált adatban lévő kérdés-válasz
+szöveg **szó szerint egyezik** a lapon látható szöveggel. A Google csak így
+jeleníti meg kinyitható találatként. **Ha átírod valamelyik választ a
+lapon, írd át a `<script type="application/ld+json">` blokkban is** —
+különben a rich result eltűnik, sőt kézi büntetést is kaphatsz érte.
+
+### Élesítés után — ezt neked kell elvégezned
+
+1. **Google Search Console** — igazold a domaint, és küldd be a
+   `https://www.granivel.hu/sitemap.xml` címet.
+2. **www-átirányítás** — a `.htaccess` végén lévő blokk kikommentelése
+   nélkül a `granivel.hu` és a `www.granivel.hu` két külön oldalnak
+   számít, ami megosztja a rangsorolási erőt.
+3. **Google Cégprofil (Google Business Profile)** — helyi keresésre ez a
+   legnagyobb egyedi tényező. Az impresszum címe Felsőberecki, a
+   szolgáltatási terület viszont Budapest; a Cégprofilban „szolgáltatási
+   területű vállalkozásként" (cím elrejtésével) érdemes regisztrálni.
+4. **Hivatkozások** — a rangsorolás jelentős része más oldalakról érkező
+   hivatkozásokon múlik. A legkézenfekvőbb forrás: az elkészült ügyfél-
+   oldalak láblécében lévő „Készítette: Granivel" hivatkozás.
+
+### Amit a kód nem tud megoldani
+
+A rangsorolás versenytársaktól, a domain korától, a hivatkozásoktól és a
+Google algoritmusától függ. A fentiek a **technikai és on-page** réteget
+fedik le hiánytalanul — ez a belépő, nem a garancia. Új szolgáltatás-
+aloldalak (`/webaruhaz-keszites/`, `/seo/`, `/google-ads/`) hozzáadása a
+következő legnagyobb lépés; a `/weboldal-keszites/` mintaként használható
+hozzájuk.
+
+---
+
+## 10. Tesztelve
 
 Chromiumban, asztali (1440 × 900) és iPhone 13 (390 × 844) nézetben, a
 projekt mind a 13 kézzel írt oldalán végigfuttatva:
