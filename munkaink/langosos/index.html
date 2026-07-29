@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Hűvösvölgyi lángosos — Budapest | Frissen sütött lángos a Gyermekvasútnál</title>
+<meta name="description" content="Hűvösvölgyi lángosos, Budapest, Hűvösvölgyi út 209. Óriás adagok, frissen szaggatva, a Gyermekvasút végállomásánál. Telefon: +36 30 286 0119">
+<meta property="og:title" content="Hűvösvölgyi lángosos">
+<meta property="og:description" content="Frissen szaggatva, forró olajból. 1732 vendég értékelte.">
+<meta name="theme-color" content="#b5321f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23b5321f'/%3E%3Cellipse cx='32' cy='34' rx='19' ry='15' fill='%23e8a33d'/%3E%3Cellipse cx='32' cy='31' rx='12' ry='8' fill='%23f8eeda' opacity='.85'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FastFoodRestaurant","name":"Hűvösvölgyi lángosos",
+"telephone":"+36302860119","address":{"@type":"PostalAddress","streetAddress":"Hűvösvölgyi út 209.","addressLocality":"Budapest","addressCountry":"HU"},
+"openingHours":["Mo-Fr 10:00-19:00","Sa-Su 09:00-19:00"],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.5","reviewCount":"1732"}}
+</script>
+<style>
+/* ============================================================
+   HŰVÖSVÖLGYI LÁNGOSOS — festett menütábla
+   paprikapiros · olajarany · szén · tejföl-krém
+   ============================================================ */
+:root{
+  --piros:#b5321f; --piros-m:#8c2314; --piros-v:#d1462f;
+  --arany:#e8a33d; --arany-v:#f6c877;
+  --szen:#221b16; --szen-2:#2f2620;
+  --krem:#f8eeda; --krem-2:#eee0c4;
+  --szurke:#8b7f6f;
+  --vonal:rgba(34,27,22,.16);
+  --disp:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;
+  --torzs:"Work Sans","Segoe UI",Arial,sans-serif;
+  --e:cubic-bezier(.2,.7,.3,1);
+  --racs:min(1160px,90vw);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--krem);color:var(--szen);font-family:var(--torzs);font-size:17px;line-height:1.68;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--piros);color:var(--krem)}
+:focus-visible{outline:3px solid var(--piros);outline-offset:3px}
+.racs{width:var(--racs);margin-inline:auto}
+
+h1{font-family:var(--disp);font-weight:800;font-size:clamp(2.7rem,9vw,6.2rem);line-height:.94;letter-spacing:-.025em;text-transform:uppercase}
+h2{font-family:var(--disp);font-weight:800;font-size:clamp(2rem,5.4vw,3.6rem);line-height:1;letter-spacing:-.02em;text-transform:uppercase}
+h3{font-family:var(--disp);font-weight:700;font-size:1.2rem;text-transform:uppercase;letter-spacing:-.01em}
+.jel{font-family:var(--torzs);font-weight:700;font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:var(--piros);display:block}
+.halk{color:#5b5045;font-weight:300}
+
+.demo-jel{position:fixed;left:13px;bottom:13px;z-index:120;font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--arany);background:var(--szen);padding:.6em 1.1em;border-radius:3px}
+
+/* ---------- Fejléc ---------- */
+.fej{position:fixed;inset:0 0 auto 0;z-index:90;padding:1.1rem 0;transition:background .3s,padding .3s,box-shadow .3s}
+.fej.tapad{background:rgba(248,238,218,.95);backdrop-filter:blur(10px);padding:.7rem 0;box-shadow:0 3px 0 var(--piros)}
+.fej-belso{display:flex;align-items:center;justify-content:space-between;gap:1.6rem}
+.marka{font-family:var(--disp);font-weight:800;font-size:1.1rem;text-transform:uppercase;letter-spacing:-.01em;line-height:1.02;color:var(--piros);flex:none}
+.marka i{display:block;font-family:var(--torzs);font-style:normal;font-weight:600;font-size:.55rem;letter-spacing:.26em;color:var(--szurke);margin-top:.35em}
+.nav{display:flex;gap:1.9rem}
+.nav a{font-weight:600;font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;position:relative;padding:.2em 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:3px;width:0;background:var(--arany);transition:width .3s var(--e)}
+.nav a:hover::after{width:100%}
+.fej-cta{flex:none;font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;background:var(--piros);color:var(--krem);
+  padding:.75em 1.4em;border-radius:6px;transition:background .3s,transform .2s var(--e)}
+.fej-cta:hover{background:var(--szen);transform:translateY(-2px)}
+.hamb{display:none;width:44px;height:44px;background:none;border:2.5px solid var(--piros);border-radius:8px;cursor:pointer;
+  flex-direction:column;justify-content:center;gap:5px;padding:0 9px}
+.hamb i{display:block;height:2.5px;background:var(--piros);transition:transform .35s var(--e),opacity .25s}
+.hamb.on i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.hamb.on i:nth-child(2){opacity:0}
+.hamb.on i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.fiok{position:fixed;inset:0;z-index:88;background:var(--piros);display:flex;flex-direction:column;justify-content:center;
+  padding:2rem 9vw;opacity:0;pointer-events:none;transition:opacity .3s}
+.fiok.lat{opacity:1;pointer-events:auto}
+.fiok a{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:2.4rem;padding:.2em 0;color:var(--krem);
+  opacity:0;transform:translateY(14px);transition:opacity .35s var(--e),transform .35s var(--e),color .2s}
+.fiok.lat a{opacity:1;transform:none}
+.fiok.lat a:nth-child(1){transition-delay:.04s}.fiok.lat a:nth-child(2){transition-delay:.09s}
+.fiok.lat a:nth-child(3){transition-delay:.14s}.fiok.lat a:nth-child(4){transition-delay:.19s}
+.fiok a:hover{color:var(--arany)}
+
+.gomb{display:inline-flex;align-items:center;justify-content:center;gap:.55em;font-weight:700;font-size:.78rem;
+  letter-spacing:.16em;text-transform:uppercase;padding:1.15em 2.1em;border-radius:8px;border:2.5px solid transparent;cursor:pointer;
+  transition:transform .18s var(--e),background .3s,color .3s,box-shadow .3s}
+.gomb:active{transform:translateY(2px)}
+.gomb-arany{background:var(--arany);color:var(--szen);box-shadow:0 5px 0 var(--piros-m)}
+.gomb-arany:hover{background:var(--arany-v);transform:translateY(-2px);box-shadow:0 7px 0 var(--piros-m)}
+.gomb-krem{border-color:var(--krem);color:var(--krem)}
+.gomb-krem:hover{background:var(--krem);color:var(--piros)}
+.gomb-szen{background:var(--szen);color:var(--krem)}
+.gomb-szen:hover{background:var(--piros)}
+
+/* ============================================================
+   HERO — a festett menütábla
+   ============================================================ */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:8rem 0 4rem;background:var(--piros);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-25%;opacity:.14;pointer-events:none;
+  background:repeating-conic-gradient(from 0deg at 50% 42%,var(--krem) 0deg 8deg,transparent 8deg 16deg)}
+.hero-racs{position:relative;z-index:2;display:grid;grid-template-columns:1fr;gap:2.6rem;align-items:center;width:100%}
+@media(min-width:980px){.hero-racs{grid-template-columns:1.15fr .85fr;gap:4rem}}
+.tabla{background:var(--piros-m);border:8px solid var(--krem);border-radius:16px;padding:clamp(2.2rem,5vw,3.4rem);position:relative;
+  box-shadow:0 24px 56px rgba(34,27,22,.4)}
+.tabla::after{content:"";position:absolute;left:5%;right:5%;top:4%;height:22%;border-radius:50%;pointer-events:none;
+  background:linear-gradient(180deg,rgba(255,255,255,.16),transparent);filter:blur(7px)}
+.csavar{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--krem-2);box-shadow:inset 0 -1.5px 2px rgba(0,0,0,.4)}
+.csavar.a{left:13px;top:13px}.csavar.b{right:13px;top:13px}.csavar.c{left:13px;bottom:13px}.csavar.d{right:13px;bottom:13px}
+.tabla > *{position:relative;z-index:1}
+.tabla .felirat{font-weight:700;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--arany);margin-bottom:1.2rem}
+.tabla h1{color:var(--krem);margin-bottom:.3em}
+.tabla h1 em{font-style:normal;color:var(--arany);display:block}
+.tabla p{color:rgba(248,238,218,.9);font-weight:300;max-width:40ch;margin-bottom:2rem}
+.tabla-gombok{display:flex;flex-wrap:wrap;gap:.8rem}
+.tabla-adat{margin-top:2.2rem;display:flex;gap:2.2rem;flex-wrap:wrap}
+.tabla-adat div{border-left:2.5px solid rgba(248,238,218,.3);padding-left:.9rem}
+.tabla-adat b{display:block;font-family:var(--disp);font-weight:800;font-size:1.7rem;line-height:1;color:var(--arany)}
+.tabla-adat span{font-size:.62rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(248,238,218,.7)}
+
+/* ---------- ÉLŐ ÁLLAPOT: nyitva + sor-előrejelzés ---------- */
+.allapot{background:var(--krem);border-radius:16px;padding:2rem 1.9rem;box-shadow:0 20px 44px rgba(34,27,22,.3)}
+.all-fej{display:flex;align-items:center;gap:.7em;margin-bottom:1.5rem}
+.all-pont{width:12px;height:12px;border-radius:50%;background:var(--szurke);flex:none}
+.all-pont.nyitva{background:#4c9a4c;box-shadow:0 0 0 5px rgba(76,154,76,.18);animation:lukt 2.4s ease-in-out infinite}
+.all-pont.zarva{background:var(--piros)}
+@keyframes lukt{0%,100%{box-shadow:0 0 0 5px rgba(76,154,76,.18)}50%{box-shadow:0 0 0 10px rgba(76,154,76,.05)}}
+.all-fej b{font-family:var(--disp);font-weight:800;font-size:1.25rem;text-transform:uppercase}
+.all-sor{border-top:2px solid var(--vonal);padding-top:1.3rem;margin-top:1.3rem}
+.all-cimke{font-size:.64rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--szurke);display:block;margin-bottom:.5rem}
+.all-becsles{font-family:var(--disp);font-weight:800;font-size:1.55rem;line-height:1.1;color:var(--piros);text-transform:uppercase}
+.all-mag{margin-top:.7rem;font-size:.92rem;color:#5b5045;font-weight:300}
+.sor-savok{display:flex;gap:4px;margin-top:1rem}
+.sor-savok i{height:6px;flex:1;background:var(--krem-2);border-radius:3px;transition:background .5s}
+.sor-savok i.tolt{background:var(--arany)}
+.sor-savok i.tele{background:var(--piros)}
+
+/* ---------- Futószalag ---------- */
+.szalag{background:var(--szen);color:var(--arany);padding:.7rem 0;overflow:hidden;position:relative;z-index:3}
+.szalag-b{display:flex;gap:2rem;width:max-content;animation:fut 28s linear infinite;font-family:var(--disp);font-weight:700;
+  font-size:1rem;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;align-items:center}
+.szalag-b i{width:6px;height:6px;border-radius:50%;background:var(--piros);flex:none}
+.szalag:hover .szalag-b{animation-play-state:paused}
+@keyframes fut{to{transform:translateX(-50%)}}
+
+/* ============================================================
+   SZIGNATÚRA: LÁNGOS-ÉPÍTŐ
+   ============================================================ */
+.epito{padding:clamp(4.5rem,9vw,7rem) 0;background:var(--krem-2);border-block:3px solid var(--piros)}
+.epito-fej{text-align:center;max-width:52ch;margin:0 auto 3rem}
+.epito-fej h2{margin:1rem 0}
+.epito-racs{display:grid;grid-template-columns:1fr;gap:2.4rem;align-items:start}
+@media(min-width:900px){.epito-racs{grid-template-columns:.95fr 1.05fr;gap:3.4rem}}
+/* a rajz */
+.tanyer{position:relative;aspect-ratio:1;max-width:400px;margin-inline:auto;width:100%;
+  background:radial-gradient(circle at 50% 46%,#fff 0%,var(--krem) 58%,var(--krem-2) 100%);
+  border-radius:50%;box-shadow:0 20px 50px rgba(34,27,22,.22),inset 0 0 0 10px rgba(255,255,255,.6);display:grid;place-items:center}
+.reteg{position:absolute;border-radius:48% 52% 51% 49%;transition:opacity .45s var(--e),transform .45s var(--e)}
+.reteg.el{opacity:0;transform:scale(.86)}
+.r-tesz{width:70%;aspect-ratio:1.12;background:radial-gradient(circle at 42% 38%,#f2c073,#d78f38 62%,#b26f22);
+  box-shadow:0 8px 22px rgba(120,74,20,.35),inset 0 -6px 14px rgba(140,86,26,.4)}
+.r-tejf{width:56%;aspect-ratio:1.2;background:radial-gradient(circle at 45% 40%,#fffdf7,#eee6d4);opacity:.95}
+.r-sajt{width:52%;aspect-ratio:1.15;background:
+  repeating-linear-gradient(38deg,#f2c249 0 7px,transparent 7px 13px),
+  repeating-linear-gradient(-38deg,#e8b23a 0 7px,transparent 7px 13px)}
+.r-fokh{width:44%;aspect-ratio:1.1;background:radial-gradient(circle at 30% 35%,rgba(245,238,215,.9),rgba(226,213,178,.75))}
+.r-sonk{width:46%;aspect-ratio:1.1;background:repeating-linear-gradient(72deg,#d9736a 0 12px,transparent 12px 26px)}
+.r-kolb{width:44%;aspect-ratio:1.1;background:repeating-radial-gradient(circle at 32% 40%,#a63b2a 0 7px,transparent 7px 22px)}
+.gozok{position:absolute;top:-6%;left:50%;transform:translateX(-50%);display:flex;gap:16px;pointer-events:none}
+.gozok i{display:block;width:7px;height:44px;border-radius:99px;background:linear-gradient(transparent,rgba(255,255,255,.6));
+  filter:blur(3px);animation:goz 3.4s ease-in-out infinite}
+.gozok i:nth-child(2){animation-delay:.8s;height:56px}
+.gozok i:nth-child(3){animation-delay:1.6s;height:38px}
+@keyframes goz{0%{opacity:0;transform:translateY(10px) scaleY(.6)}35%{opacity:.85}100%{opacity:0;transform:translateY(-34px) scaleY(1.2)}}
+/* a választók */
+.valaszto-cim{font-size:.66rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--szurke);margin-bottom:.9rem;display:block}
+.opciok{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.opcio{font-family:var(--torzs);font-weight:600;font-size:.85rem;background:var(--krem);border:2.5px solid var(--szen);
+  color:var(--szen);padding:.7em 1.2em;border-radius:8px;cursor:pointer;transition:background .25s,color .25s,transform .18s var(--e),box-shadow .25s}
+.opcio:hover{transform:translateY(-2px)}
+.opcio.be{background:var(--piros);border-color:var(--piros);color:var(--krem);box-shadow:0 4px 0 var(--piros-m)}
+.osszeg{background:var(--szen);color:var(--krem);border-radius:12px;padding:1.8rem 1.7rem;position:relative;overflow:hidden}
+.osszeg::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--arany)}
+.osszeg .cimke{font-size:.64rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--arany);display:block;margin-bottom:.7rem}
+.osszeg .mondat{font-family:var(--disp);font-weight:700;font-size:clamp(1.1rem,2.6vw,1.5rem);line-height:1.25}
+.osszeg .sugo{margin-top:.9rem;font-size:.86rem;color:rgba(248,238,218,.65);font-weight:300}
+
+/* ============================================================
+   HOGYAN ZAJLIK — valódi sorrend, ezért számozott
+   ============================================================ */
+.menet{padding:clamp(4.5rem,9vw,7rem) 0}
+.menet-racs{display:grid;grid-template-columns:1fr;gap:1.6rem;margin-top:3rem;counter-reset:l}
+@media(min-width:760px){.menet-racs{grid-template-columns:repeat(4,1fr)}}
+.mlep{position:relative;padding-top:2.6rem;counter-increment:l}
+.mlep::before{content:counter(l);position:absolute;top:0;left:0;font-family:var(--disp);font-weight:800;font-size:2.2rem;
+  line-height:1;color:var(--piros)}
+.mlep::after{content:"";position:absolute;top:14px;left:2.6rem;right:0;height:3px;background:var(--krem-2)}
+.mlep:last-child::after{display:none}
+.mlep h3{margin-bottom:.5rem}
+.mlep p{font-size:.95rem;color:#5b5045;font-weight:300}
+
+/* ============================================================
+   TUDNIVALÓK
+   ============================================================ */
+.tudni{padding:clamp(4.5rem,9vw,7rem) 0;background:var(--szen);color:var(--krem)}
+.tudni h2{color:var(--krem)}
+.tudni .jel{color:var(--arany)}
+.tudni-racs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-top:3rem}
+.tk{background:rgba(248,238,218,.05);border:2px solid rgba(248,238,218,.14);border-radius:12px;padding:1.9rem 1.6rem;
+  transition:border-color .35s,transform .35s var(--e)}
+.tk:hover{border-color:var(--arany);transform:translateY(-5px)}
+.tk h3{color:var(--arany);margin-bottom:.6rem;font-size:1.08rem}
+.tk p{font-size:.94rem;color:rgba(248,238,218,.76);font-weight:300}
+
+/* ============================================================
+   HOL + MIKOR
+   ============================================================ */
+.hol{padding:clamp(4.5rem,9vw,7rem) 0}
+.hol-racs{display:grid;grid-template-columns:1fr;gap:2.6rem}
+@media(min-width:900px){.hol-racs{grid-template-columns:1fr 1fr;gap:3.6rem}}
+.nyt{width:100%;border-collapse:collapse;margin-top:2rem}
+.nyt th{text-align:left;font-size:.66rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--szurke);padding-bottom:.9rem}
+.nyt td{padding:.78em 0;border-bottom:2px solid var(--krem-2);font-weight:500}
+.nyt td:last-child{text-align:right;font-weight:700}
+.nyt tr.ma td{color:var(--piros)}
+.hol-k{background:var(--krem-2);border-radius:14px;padding:2.2rem 2rem}
+.hol-k h3{margin-bottom:1.3rem;color:var(--piros)}
+.hs{display:flex;gap:1em;padding:.85em 0;border-bottom:2px solid rgba(34,27,22,.1);align-items:flex-start}
+.hs:last-child{border-bottom:0}
+.hs svg{width:20px;height:20px;flex:none;stroke:var(--piros);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:.28em}
+.hs .kis{font-size:.64rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--szurke);display:block;margin-bottom:.1em}
+.hs .nagy{font-family:var(--disp);font-weight:700;font-size:1.14rem}
+.szerk{margin-top:2rem;border-left:4px solid var(--arany);padding-left:1.2rem;font-size:.88rem;color:#5b5045;font-weight:300;max-width:52ch}
+.szerk b{color:var(--piros);font-weight:700}
+
+/* ---------- Zárás + lábléc ---------- */
+.zaro{background:var(--piros);color:var(--krem);text-align:center;padding:clamp(4.5rem,9vw,7rem) 0}
+.zaro h2{color:var(--krem)}
+.zaro .tel{font-family:var(--disp);font-weight:800;font-size:clamp(2rem,7vw,3.8rem);color:var(--arany);display:inline-block;margin:1rem 0 1.8rem}
+.lab{background:var(--szen);color:var(--krem);padding:3rem 0 6.5rem}
+.lab-racs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:2rem;margin-bottom:2.4rem}
+.lab-racs h4{font-family:var(--disp);font-weight:700;text-transform:uppercase;font-size:.95rem;color:var(--arany);margin-bottom:.55rem}
+.lab-racs p,.lab-racs a{font-size:.93rem;color:rgba(248,238,218,.72);font-weight:300}
+.lab-racs a:hover{color:var(--arany)}
+.lab-also{border-top:2px solid rgba(248,238,218,.16);padding-top:1.4rem;display:flex;flex-wrap:wrap;gap:.6em 2rem;
+  justify-content:space-between;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(248,238,218,.55)}
+.lab-also a{color:var(--arany);font-weight:700}
+
+.hivosav{position:fixed;left:0;right:0;bottom:0;z-index:95;display:flex;align-items:center;justify-content:center;gap:.6em;
+  background:var(--arany);color:var(--szen);font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;padding:1.1em}
+.hivosav svg{width:16px;height:16px}
+
+.fel{opacity:0;transform:translateY(26px);transition:opacity .85s ease,transform .85s var(--e)}
+.fel.lat{opacity:1;transform:none}
+
+@media(min-width:861px){.hivosav{display:none}.lab{padding-bottom:3rem}}
+@media(max-width:1000px){.nav{display:none}.hamb{display:flex}.fej-cta{display:none}}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .fel{opacity:1;transform:none}
+  .szalag-b{animation:none}
+}
+</style>
+</head>
+<body>
+
+<span class="demo-jel">Demó minta</span>
+
+<header class="fej" id="fej">
+  <div class="racs fej-belso">
+    <a class="marka" href="#fent">Hűvösvölgyi<i>Lángosos</i></a>
+    <nav class="nav" aria-label="Fő menü">
+      <a href="#epito">Kínálat</a>
+      <a href="#menet">Hogyan zajlik</a>
+      <a href="#tudni">Tudnivalók</a>
+      <a href="#hol">Hol vagyunk</a>
+    </nav>
+    <a class="fej-cta" href="tel:+36302860119">30 286 0119</a>
+    <button class="hamb" id="hamb" aria-expanded="false" aria-label="Menü"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<nav class="fiok" id="fiok" aria-label="Mobil menü">
+  <a href="#epito">Kínálat</a>
+  <a href="#menet">Hogyan zajlik</a>
+  <a href="#tudni">Tudnivalók</a>
+  <a href="#hol">Hol vagyunk</a>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="fent">
+  <div class="racs hero-racs">
+    <div class="tabla">
+      <span class="csavar a"></span><span class="csavar b"></span><span class="csavar c"></span><span class="csavar d"></span>
+      <p class="felirat">Hűvösvölgy — a Gyermekvasút végállomásánál</p>
+      <h1>Frissen szaggatva<em>forró olajból</em></h1>
+      <p>Akkora adag, hogy kettőnek is sok. Sajttal, tejföllel, fokhagymával — ahogy kell. Harminc éve ugyanaz a tészta.</p>
+      <div class="tabla-gombok">
+        <a class="gomb gomb-arany" href="#epito">Építsd meg a lángosod</a>
+        <a class="gomb gomb-krem" href="#hol">Hol vagyunk</a>
+      </div>
+      <div class="tabla-adat">
+        <div><b>4,5</b><span>Google-értékelés</span></div>
+        <div><b>1732</b><span>vendég mondta el</span></div>
+        <div><b>Minden nap</b><span>nyitva</span></div>
+      </div>
+    </div>
+
+    <!-- ÉLŐ ÁLLAPOT -->
+    <aside class="allapot">
+      <div class="all-fej">
+        <span class="all-pont" id="allPont"></span>
+        <b id="allSzoveg">—</b>
+      </div>
+      <p class="halk" id="allMikor" style="font-size:.92rem">—</p>
+      <div class="all-sor">
+        <span class="all-cimke">Várható sor most</span>
+        <p class="all-becsles" id="sorBecsles">—</p>
+        <div class="sor-savok" id="sorSavok"><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="all-mag" id="sorMagyarazat">—</p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<div class="szalag" aria-hidden="true">
+  <div class="szalag-b">
+    <span>Sajtos-tejfölös</span><i></i><span>Fokhagymás</span><i></i><span>Óriás adag</span><i></i><span>Hamburger</span><i></i><span>Frissen sütve</span><i></i><span>Túrázóknak</span><i></i>
+    <span>Sajtos-tejfölös</span><i></i><span>Fokhagymás</span><i></i><span>Óriás adag</span><i></i><span>Hamburger</span><i></i><span>Frissen sütve</span><i></i><span>Túrázóknak</span><i></i>
+  </div>
+</div>
+
+<!-- ============ LÁNGOS-ÉPÍTŐ ============ -->
+<section class="epito" id="epito">
+  <div class="racs">
+    <div class="epito-fej fel">
+      <span class="jel">Kínálat</span>
+      <h2>Építsd meg a lángosod</h2>
+      <p class="halk">Kattints a feltétekre — összerakjuk, és megmondjuk, mit mondj a pultnál.</p>
+    </div>
+
+    <div class="epito-racs">
+      <div class="fel">
+        <div class="tanyer">
+          <div class="gozok" id="gozok" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="reteg r-tesz" data-r="teszta"></div>
+          <div class="reteg r-tejf el" data-r="tejfol"></div>
+          <div class="reteg r-sajt el" data-r="sajt"></div>
+          <div class="reteg r-fokh el" data-r="fokhagyma"></div>
+          <div class="reteg r-sonk el" data-r="sonka"></div>
+          <div class="reteg r-kolb el" data-r="kolbasz"></div>
+        </div>
+      </div>
+
+      <div class="fel">
+        <span class="valaszto-cim">1 — Mi legyen az alap?</span>
+        <div class="opciok" id="alapok"></div>
+
+        <span class="valaszto-cim">2 — Mi kerüljön rá?</span>
+        <div class="opciok" id="feltetek"></div>
+
+        <div class="osszeg">
+          <span class="cimke">Ezt mondd a pultnál</span>
+          <p class="mondat" id="mondat">—</p>
+          <p class="sugo" id="sugo">Válassz feltéteket, és összeáll a rendelésed.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="szerk fel" style="margin-inline:auto;margin-top:2.4rem"><b>Szerkeszthető rész:</b> ide kerül a teljes, valódi kínálat és az aktuális árlista. A demóban szándékosan nem szerepelnek kitalált árak.</p>
+  </div>
+</section>
+
+<!-- ============ HOGYAN ZAJLIK ============ -->
+<section class="menet" id="menet">
+  <div class="racs">
+    <div class="fel" style="max-width:48ch">
+      <span class="jel">Hogyan zajlik</span>
+      <h2 style="margin-top:1rem">Négy lépés,<br>és a kezedben van</h2>
+    </div>
+    <div class="menet-racs">
+      <div class="mlep fel"><h3>Beállsz</h3><p>Ha sor van, gyorsan halad. A tábláról addig is ki tudod nézni, mit kérsz.</p></div>
+      <div class="mlep fel"><h3>Rendelsz</h3><p>Mondod az alapot és a feltéteket. Ha bizonytalan vagy, kérdezz — segítünk.</p></div>
+      <div class="mlep fel"><h3>Sütjük</h3><p>Rendelésre szaggatjuk, forró olajban. Ezért tart pár percig — és ezért ilyen.</p></div>
+      <div class="mlep fel"><h3>Átveszed</h3><p>Melegen, papírban. Készpénzzel fizetsz — érdemes előre odakészíteni.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TUDNIVALÓK ============ -->
+<section class="tudni" id="tudni">
+  <div class="racs">
+    <div class="fel" style="max-width:46ch">
+      <span class="jel">Mielőtt jössz</span>
+      <h2 style="margin-top:1rem">Négy dolog,<br>amit jó tudni</h2>
+    </div>
+    <div class="tudni-racs">
+      <article class="tk fel"><h3>Hozz készpénzt</h3><p>A gyorsaság kedvéért készpénzzel dolgozunk. Ha előre odakészíted, mindenki hamarabb sorra kerül.</p></article>
+      <article class="tk fel"><h3>Egy adag kettőnek is sok</h3><p>Sokan alábecsülik. Ha nem vagytok nagyon éhesek, nyugodtan osztozzatok egyen.</p></article>
+      <article class="tk fel"><h3>Túra után a legjobb</h3><p>A Gyermekvasút végállomása pár lépésre. A budai hegyekből lejövet ez az első meleg étel.</p></article>
+      <article class="tk fel"><h3>Hétvégén hamarabb nyitunk</h3><p>Szombaton és vasárnap kilenctől — a korán induló kirándulók miatt.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOL + MIKOR ============ -->
+<section class="hol" id="hol">
+  <div class="racs hol-racs">
+    <div class="fel">
+      <span class="jel">Nyitvatartás</span>
+      <h2 style="margin-top:1rem">Minden nap<br>nyitva vagyunk</h2>
+      <table class="nyt">
+        <thead><tr><th>Nap</th><th style="text-align:right">Nyitva</th></tr></thead>
+        <tbody>
+          <tr data-nap="1"><td>Hétfő</td><td>10:00 – 19:00</td></tr>
+          <tr data-nap="2"><td>Kedd</td><td>10:00 – 19:00</td></tr>
+          <tr data-nap="3"><td>Szerda</td><td>10:00 – 19:00</td></tr>
+          <tr data-nap="4"><td>Csütörtök</td><td>10:00 – 19:00</td></tr>
+          <tr data-nap="5"><td>Péntek</td><td>10:00 – 19:00</td></tr>
+          <tr data-nap="6"><td>Szombat</td><td>9:00 – 19:00</td></tr>
+          <tr data-nap="0"><td>Vasárnap</td><td>9:00 – 19:00</td></tr>
+        </tbody>
+      </table>
+      <p class="szerk"><b>Szerkeszthető rész:</b> ünnepnapi eltérések és a fizetési módok pontosítása ide kerül.</p>
+    </div>
+
+    <aside class="hol-k fel">
+      <h3>Hol találsz minket</h3>
+      <div class="hs">
+        <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span><span class="kis">Cím</span><span class="nagy">Budapest, Hűvösvölgyi út 209.</span></span>
+      </div>
+      <div class="hs">
+        <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span><span class="kis">Telefon</span><a class="nagy" href="tel:+36302860119">+36 30 286 0119</a></span>
+      </div>
+      <div class="hs">
+        <svg viewBox="0 0 24 24"><path d="M4 19V9l8-5 8 5v10"/><path d="M9 19v-6h6v6"/></svg>
+        <span><span class="kis">Megközelítés</span><span class="nagy">Gyermekvasút végállomás, pár lépés</span></span>
+      </div>
+      <div class="hs">
+        <svg viewBox="0 0 24 24"><path d="M12 3l2.4 5.4L20 9l-4 4 1 6-5-2.8L7 19l1-6-4-4 5.6-.6z"/></svg>
+        <span><span class="kis">Vendégeink</span><span class="nagy">4,5 csillag · 1732 értékelés</span></span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="zaro">
+  <div class="racs fel">
+    <span class="jel" style="color:var(--arany)">Kérdésed van?</span>
+    <h2 style="margin-top:1rem">Hívj nyugodtan</h2>
+    <p style="color:rgba(248,238,218,.85);max-width:40ch;margin-inline:auto;font-weight:300">Nagyobb adagot vinnél, vagy csak megkérdeznéd, mekkora a sor? Egy hívás, és megmondjuk.</p>
+    <a class="tel" href="tel:+36302860119">+36 30 286 0119</a>
+    <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap">
+      <a class="gomb gomb-arany" href="tel:+36302860119">Hívás most</a>
+      <a class="gomb gomb-krem" href="#epito">Kínálat</a>
+    </div>
+  </div>
+</section>
+
+<footer class="lab">
+  <div class="racs">
+    <div class="lab-racs">
+      <div><h4>Hűvösvölgyi lángosos</h4><p>Frissen sütött lángos<br>Budapest, Hűvösvölgyi út 209.</p></div>
+      <div><h4>Kapcsolat</h4><p><a href="tel:+36302860119">+36 30 286 0119</a></p></div>
+      <div><h4>Nyitvatartás</h4><p>Hétköznap 10:00–19:00<br>Hétvégén 9:00–19:00</p></div>
+      <div><h4>Menü</h4><p><a href="#epito">Kínálat</a><br><a href="#tudni">Tudnivalók</a><br><a href="#hol">Hol vagyunk</a></p></div>
+    </div>
+    <div class="lab-also">
+      <span>© <span id="ev"></span> Hűvösvölgyi lángosos</span>
+      <span>Készítette: <a href="https://granivel.hu" target="_blank" rel="noopener">Balogh Dávid — Granivel</a> · +36 30 359 1829</span>
+    </div>
+  </div>
+</footer>
+
+<a class="hivosav" href="tel:+36302860119">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+  Hívás — 30 286 0119
+</a>
+
+<script>
+'use strict';
+
+/* ============================================================
+   ÉLŐ ÁLLAPOT — nyitva? mekkora a sor?
+   ============================================================ */
+(function(){
+  const most = new Date(), nap = most.getDay(), ora = most.getHours(), perc = ora*60 + most.getMinutes();
+  const hetvege = (nap === 0 || nap === 6);
+  const nyit = hetvege ? 540 : 600, zar = 1140;
+  const nyitva = perc >= nyit && perc < zar;
+
+  const pont = document.getElementById('allPont');
+  const szov = document.getElementById('allSzoveg');
+  const mikor = document.getElementById('allMikor');
+  pont.classList.add(nyitva ? 'nyitva' : 'zarva');
+  szov.textContent = nyitva ? 'Most nyitva' : 'Most zárva';
+  if(nyitva)          mikor.textContent = 'Ma ' + (zar/60) + ':00-ig sütünk.';
+  else if(perc < nyit)mikor.textContent = 'Ma ' + (hetvege ? '9:00' : '10:00') + '-kor nyitunk.';
+  else                mikor.textContent = 'Holnap ' + ((nap===5||nap===6) ? '9:00' : '10:00') + '-kor nyitunk.';
+
+  // sor-becslés: hétvége délután a csúcs
+  let szint = 1, szoveg = 'Alig kell várni', magy = 'Ilyenkor pár perc alatt sorra kerülsz.';
+  if(!nyitva){ szint = 0; szoveg = 'Most zárva vagyunk'; magy = 'Nyitás után frissül a becslés.'; }
+  else if(hetvege && ora >= 12 && ora < 16){ szint = 5; szoveg = 'Hosszabb sor'; magy = 'Hétvége délután a csúcsidő — számolj 10–15 perccel.'; }
+  else if(hetvege && ora >= 10){ szint = 4; szoveg = 'Élénk forgalom'; magy = 'Hétvégén sokan jönnek a hegyekből — 5–10 perc.'; }
+  else if(!hetvege && ora >= 11 && ora < 14){ szint = 3; szoveg = 'Ebédidő'; magy = 'Közepes forgalom, pár perc várakozás.'; }
+  else if(hetvege){ szint = 3; szoveg = 'Közepes forgalom'; magy = 'Korán még nyugodtabb.'; }
+
+  document.getElementById('sorBecsles').textContent = szoveg;
+  document.getElementById('sorMagyarazat').textContent = magy;
+  const savok = [...document.querySelectorAll('#sorSavok i')];
+  savok.forEach((s,i) => {
+    if(i < szint) s.classList.add(szint >= 4 ? 'tele' : 'tolt');
+  });
+
+  const nap_sor = document.querySelector('[data-nap="' + nap + '"]');
+  if(nap_sor) nap_sor.classList.add('ma');
+})();
+
+/* ============================================================
+   LÁNGOS-ÉPÍTŐ
+   ============================================================ */
+(function(){
+  const ALAPOK = [
+    {k:'teszta', n:'Lángos',     m:'egy lángost'},
+    {k:'burger', n:'Hamburger',  m:'egy hamburgert'}
+  ];
+  const FELTETEK = [
+    {k:'tejfol',    n:'Tejföl',    m:'tejföllel'},
+    {k:'sajt',      n:'Sajt',      m:'sajttal'},
+    {k:'fokhagyma', n:'Fokhagyma', m:'fokhagymásan'},
+    {k:'sonka',     n:'Sonka',     m:'sonkával'},
+    {k:'kolbasz',   n:'Kolbász',   m:'kolbásszal'}
+  ];
+  let alap = 'teszta';
+  const kivalasztott = new Set(['tejfol','sajt']);
+
+  const aTok = document.getElementById('alapok');
+  const fTok = document.getElementById('feltetek');
+  const mondat = document.getElementById('mondat');
+  const sugo = document.getElementById('sugo');
+  if(!aTok) return;
+
+  ALAPOK.forEach(a => {
+    const b = document.createElement('button');
+    b.className = 'opcio' + (a.k === alap ? ' be' : '');
+    b.textContent = a.n; b.dataset.k = a.k;
+    b.setAttribute('aria-pressed', String(a.k === alap));
+    b.addEventListener('click', () => { alap = a.k; frissit(); });
+    aTok.appendChild(b);
+  });
+  FELTETEK.forEach(f => {
+    const b = document.createElement('button');
+    b.className = 'opcio' + (kivalasztott.has(f.k) ? ' be' : '');
+    b.textContent = f.n; b.dataset.k = f.k;
+    b.setAttribute('aria-pressed', String(kivalasztott.has(f.k)));
+    b.addEventListener('click', () => {
+      kivalasztott.has(f.k) ? kivalasztott.delete(f.k) : kivalasztott.add(f.k);
+      frissit();
+    });
+    fTok.appendChild(b);
+  });
+
+  function frissit(){
+    // gombok állapota
+    [...aTok.children].forEach(b => {
+      const be = b.dataset.k === alap;
+      b.classList.toggle('be', be); b.setAttribute('aria-pressed', String(be));
+    });
+    [...fTok.children].forEach(b => {
+      const be = kivalasztott.has(b.dataset.k);
+      b.classList.toggle('be', be); b.setAttribute('aria-pressed', String(be));
+    });
+    // rétegek
+    document.querySelectorAll('.reteg').forEach(r => {
+      const k = r.dataset.r;
+      if(k === 'teszta') r.classList.remove('el');
+      else r.classList.toggle('el', !kivalasztott.has(k));
+    });
+    // a mondat
+    const a = ALAPOK.find(x => x.k === alap);
+    const valasztott = FELTETEK.filter(f => kivalasztott.has(f.k));
+    let sz = 'Kérek szépen ' + a.m;
+    if(valasztott.length === 0){
+      sz += ' magában.';
+      sugo.textContent = 'Így is tökéletes — de a sajtos-tejfölös a klasszikus.';
+    }else{
+      const nevek = valasztott.map(f => f.m);
+      sz += ' ' + (nevek.length === 1 ? nevek[0] : nevek.slice(0,-1).join(', ') + ' és ' + nevek[nevek.length-1]) + '.';
+      sugo.textContent = valasztott.length >= 4
+        ? 'Ez már komoly adag — lehet, hogy ketten is jóllaktok belőle.'
+        : 'Ezt mondd a pultnál, és már készül is.';
+    }
+    mondat.textContent = sz;
+  }
+  frissit();
+})();
+
+/* ---- Fejléc, menü, feltárás ---- */
+const fej = document.getElementById('fej');
+addEventListener('scroll', () => fej.classList.toggle('tapad', scrollY > 40), {passive:true});
+
+const hamb = document.getElementById('hamb'), fiok = document.getElementById('fiok');
+function menuZar(){ fiok.classList.remove('lat'); hamb.classList.remove('on'); hamb.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+hamb.addEventListener('click', () => {
+  const ny = !fiok.classList.contains('lat');
+  fiok.classList.toggle('lat', ny); hamb.classList.toggle('on', ny);
+  hamb.setAttribute('aria-expanded', String(ny));
+  document.body.style.overflow = ny ? 'hidden' : '';
+});
+fiok.querySelectorAll('a').forEach(a => a.addEventListener('click', menuZar));
+addEventListener('keydown', e => { if(e.key === 'Escape') menuZar(); });
+
+const figy = new IntersectionObserver(es => {
+  es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('lat'); figy.unobserve(e.target); } });
+}, {threshold:.13});
+document.querySelectorAll('.fel').forEach(el => figy.observe(el));
+
+document.getElementById('ev').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

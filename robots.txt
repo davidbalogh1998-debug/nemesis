@@ -1,0 +1,8 @@
+# Granivel — robots.txt
+User-agent: *
+Allow: /
+
+# A portfólió demóoldalak mintaprojektek, nem indexeljük őket.
+Disallow: /munkaink/
+
+Sitemap: https://www.granivel.hu/sitemap.xml

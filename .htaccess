@@ -1,0 +1,70 @@
+# ==========================================================================
+# Granivel — Apache konfiguráció
+# Ez a fájl Apache tárhelyen működik. Nginx esetén lásd a README.md végét.
+# Ha a tárhelyed nem engedélyezi valamelyik modult, az adott <IfModule> blokk
+# egyszerűen kimarad — a weboldal enélkül is hibátlanul működik.
+# ==========================================================================
+
+# ------------------------------------------------------------------- 404
+ErrorDocument 404 /404.html
+
+# ---------------------------------------------------------- alapértelmezés
+DirectoryIndex index.html
+
+# --------------------------------------------------------------- karakterkód
+AddDefaultCharset UTF-8
+<IfModule mod_mime.c>
+  AddCharset UTF-8 .html .css .js .json .xml .svg .webmanifest
+  AddType application/manifest+json .webmanifest
+  AddType image/svg+xml .svg
+</IfModule>
+
+# ------------------------------------------------------------- tömörítés
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml
+  AddOutputFilterByType DEFLATE application/javascript application/x-javascript
+  AddOutputFilterByType DEFLATE application/json application/xml
+  AddOutputFilterByType DEFLATE image/svg+xml application/manifest+json
+</IfModule>
+
+# ------------------------------------------------------------ gyorsítótár
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html                 "access plus 0 seconds"
+  ExpiresByType text/css                  "access plus 7 days"
+  ExpiresByType application/javascript    "access plus 7 days"
+  ExpiresByType image/jpeg                "access plus 6 months"
+  ExpiresByType image/png                 "access plus 6 months"
+  ExpiresByType image/svg+xml             "access plus 6 months"
+  ExpiresByType image/webp                "access plus 6 months"
+  ExpiresByType application/manifest+json "access plus 7 days"
+</IfModule>
+
+# A config.js gyakran változhat — ne maradjon bent a régi a böngészőben.
+<IfModule mod_headers.c>
+  <FilesMatch "config\.js$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>
+
+# ------------------------------------------------------- biztonsági fejlécek
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# ------------------------------------------------------------ HTTPS + www
+# Élesítés után vedd ki a kommentjeleket, ha van érvényes SSL-tanúsítványod.
+# <IfModule mod_rewrite.c>
+#   RewriteEngine On
+#
+#   # HTTP -> HTTPS
+#   RewriteCond %{HTTPS} !=on
+#   RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+#
+#   # granivel.hu -> www.granivel.hu
+#   RewriteCond %{HTTP_HOST} ^granivel\.hu$ [NC]
+#   RewriteRule ^(.*)$ https://www.granivel.hu/$1 [R=301,L]
+# </IfModule>

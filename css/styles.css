@@ -1,0 +1,128 @@
+/* ==========================================================================
+   Granivel — globális stílusok
+   Az elemek egyedi megjelenését a HTML-ben lévő inline style-ok adják;
+   ez a fájl a globális alapokat, az animációkat, a hover-állapotokat és a
+   reszponzív viselkedést tartalmazza.
+   ========================================================================== */
+
+:root { color-scheme: dark; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #0b0b0c;
+  color: #efe7db;
+  font-family: 'Lora', Georgia, serif;
+  overflow-x: hidden;
+}
+
+* { box-sizing: border-box; }
+
+::selection { background: rgba(182, 130, 53, .32); color: #fff; }
+
+a { color: #d8b273; text-decoration: none; }
+a:hover { color: #efd5a6; }
+
+:focus-visible { outline: 2px solid #b68235; outline-offset: 3px; }
+
+input, textarea, select, button { font: inherit; color: inherit; }
+
+/* Vízszintes görgetés kizárása mobilon */
+html, body { max-width: 100%; }
+img, iframe, canvas, svg, video { max-width: 100%; }
+
+/* KIVÉTEL: a demóelőnézetek iframe-jei szándékosan szélesebbek a keretüknél
+   (1440, illetve 390 képpont), és a JavaScript kicsinyíti le őket pontosan a
+   keret méretére. Ha a fenti max-width rájuk is vonatkozna, a böngésző előbb
+   leszorítaná őket a keret szélességére, a kicsinyítés pedig MÉG egyszer
+   csökkentené a méretüket — így a tartalom csak a keret felét töltené ki.
+   Túlcsordulást nem okozhatnak, mert a keretük overflow:hidden. */
+[data-preview] iframe { max-width: none; }
+
+/* --------------------------------------------------------------- animációk */
+@keyframes gv-beam {
+  0%   { transform: scaleY(0); opacity: 0; }
+  30%  { transform: scaleY(1); opacity: 1; }
+  100% { transform: scaleY(1); opacity: .5; }
+}
+@keyframes gv-fade {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes gv-rise {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: none; }
+}
+@keyframes gv-scan {
+  from { transform: translateY(-100%); }
+  to   { transform: translateY(900%); }
+}
+@keyframes gv-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ------------------------------------------------------- hover állapotok
+   (az eredeti style-hover attribútumok valódi CSS megfelelői)              */
+.gv-hv-outline:hover { border-color: #b68235 !important; color: #efd5a6 !important; }
+.gv-hv-fill:hover { background: rgba(182, 130, 53, .22) !important; }
+.gv-hv-fill-strong:hover { background: rgba(182, 130, 53, .24) !important; }
+
+/* --------------------------------------------------------- görgetés-reveal
+   A JS adja hozzá a .gv-reveal-ready osztályt; ha a JS nem fut le, a tartalom
+   alapból látható marad.                                                    */
+.gv-reveal-ready [data-reveal] {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 1.1s cubic-bezier(.2, .7, .2, 1),
+              transform 1.1s cubic-bezier(.2, .7, .2, 1);
+}
+.gv-reveal-ready [data-reveal].gv-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* --------------------------------------------------------------- reszponzív
+   Az eredeti verzióban ezt JavaScript végezte; itt tiszta CSS, így JS nélkül
+   és a betöltés első pillanatától helyes a mobil elrendezés.                */
+@media (max-width: 940px) {
+  [data-stack] { grid-template-columns: minmax(0, 1fr) !important; }
+
+  #gv-desknav { display: none !important; }
+  #gv-burger  { display: flex !important; }
+
+  body.gv-menu-open #gv-mobilenav { display: flex !important; }
+}
+
+@media (min-width: 941px) {
+  #gv-mobilenav { display: none !important; }
+  #gv-burger    { display: none !important; }
+  #gv-desknav   { display: flex !important; }
+}
+
+/* Az űrlap belső kétoszlopos rácsa szűk mobilon egy oszlop */
+@media (max-width: 620px) {
+  #gv-form [data-stack] { grid-template-columns: minmax(0, 1fr) !important; }
+}
+
+/* Az iframe-es demóelőnézetek ne okozzanak vízszintes görgetést */
+[data-preview] { max-width: 100%; overflow: hidden; }
+
+/* ------------------------------------------------------ mozgáscsökkentés */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+  html { scroll-behavior: auto; }
+  .gv-reveal-ready [data-reveal] { opacity: 1; transform: none; }
+}
+
+/* ------------------------------------------------------------ nyomtatás */
+@media print {
+  #gv-loader, #gv-nav, #gv-canvas { display: none !important; }
+  body { background: #fff; color: #000; }
+}

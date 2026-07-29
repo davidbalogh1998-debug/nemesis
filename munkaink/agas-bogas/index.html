@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Ágas-bogas virágműhely — Budakeszi | Kézzel kötött csokrok</title>
+<meta name="description" content="Ágas-bogas virágműhely, Budakeszi, Fő utca 61. Kézzel kötött csokrok abból, ami éppen szezonban van. Hívjon: +36 30 518 0359">
+<meta property="og:title" content="Ágas-bogas virágműhely — Budakeszi">
+<meta property="og:description" content="Kézzel kötött csokrok abból, ami éppen virágzik.">
+<meta name="theme-color" content="#f4efe4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f4efe4'/%3E%3Cpath d='M32 54V22M32 32l-11-9M32 40l12-10' stroke='%231a2a1e' stroke-width='3.4' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='32' cy='17' r='6' fill='%23c4442e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Karla:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Florist","name":"Ágas-bogas virágműhely","telephone":"+36305180359","address":{"@type":"PostalAddress","streetAddress":"Fő utca 61.","addressLocality":"Budakeszi","addressCountry":"HU"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"43"}}
+</script>
+<style>
+/* ============================================================
+   ÁGAS-BOGAS — herbárium: préselt papír, tinta, pipacs
+   Szignatúra: élő évkerék — mi virágzik MOST
+   ============================================================ */
+:root{
+  --papir:#f4efe4; --papir-2:#ebe3d3; --papir-3:#ded3bd;
+  --tinta:#18261c; --tinta-l:#41503f;
+  --pipacs:#c0402b; --pipacs-h:#a63522;
+  --szalma:#b8944e; --moha:#5d7355;
+  --szurke:#7c7666;
+  --vonal:rgba(24,38,28,.15);
+  --disp:"Gloock",Georgia,serif;
+  --torzs:"Karla","Segoe UI",Arial,sans-serif;
+  --e:cubic-bezier(.18,.7,.3,1);
+  --racs:min(1180px,89vw);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--papir);color:var(--tinta);font-family:var(--torzs);font-weight:400;font-size:17px;line-height:1.74;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* préselt papír szemcse */
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.055;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--pipacs);color:var(--papir)}
+:focus-visible{outline:2px solid var(--pipacs);outline-offset:4px}
+.racs{width:var(--racs);margin-inline:auto;position:relative;z-index:2}
+
+h1{font-family:var(--disp);font-weight:400;font-size:clamp(2.9rem,9vw,7rem);line-height:.98;letter-spacing:-.012em}
+h2{font-family:var(--disp);font-weight:400;font-size:clamp(2rem,5.2vw,3.6rem);line-height:1.06;letter-spacing:-.01em}
+h3{font-family:var(--disp);font-weight:400;font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.15}
+.jel{font-family:var(--torzs);font-weight:700;font-size:.66rem;letter-spacing:.32em;text-transform:uppercase;color:var(--pipacs);display:block}
+.halk{color:var(--tinta-l);font-weight:300}
+.kurz{font-style:italic}
+
+.demo-jel{position:fixed;left:14px;bottom:14px;z-index:120;font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--papir);background:var(--tinta);padding:.6em 1.1em;border-radius:2px}
+
+/* ---------- Fejléc ---------- */
+.fej{position:fixed;inset:0 0 auto 0;z-index:90;padding:1.35rem 0;transition:background .35s,padding .35s,box-shadow .35s}
+.fej.tapad{background:rgba(244,239,228,.93);backdrop-filter:blur(12px);padding:.85rem 0;box-shadow:0 1px 0 var(--vonal)}
+.fej-belso{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+.marka{font-family:var(--disp);font-size:1.3rem;line-height:1;flex:none}
+.marka i{display:block;font-family:var(--torzs);font-style:normal;font-weight:700;font-size:.55rem;letter-spacing:.3em;
+  text-transform:uppercase;color:var(--szurke);margin-top:.5em}
+.nav{display:flex;gap:2.2rem}
+.nav a{font-size:.72rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--tinta-l);position:relative;padding:.25em 0;transition:color .3s}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:0;background:var(--pipacs);transition:width .4s var(--e)}
+.nav a:hover{color:var(--tinta)}
+.nav a:hover::after{width:100%}
+.fej-cta{flex:none;font-size:.7rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  background:var(--tinta);color:var(--papir);padding:.9em 1.7em;border-radius:2px;transition:background .35s,transform .25s var(--e)}
+.fej-cta:hover{background:var(--pipacs);transform:translateY(-2px)}
+.hamb{display:none;width:42px;height:42px;background:none;border:0;cursor:pointer;flex-direction:column;justify-content:center;gap:6px;padding:0 6px}
+.hamb i{display:block;height:1.6px;background:var(--tinta);transition:transform .4s var(--e),opacity .3s}
+.hamb.on i:nth-child(1){transform:translateY(7.6px) rotate(45deg)}
+.hamb.on i:nth-child(2){opacity:0}
+.hamb.on i:nth-child(3){transform:translateY(-7.6px) rotate(-45deg)}
+.fiok{position:fixed;inset:0;z-index:88;background:var(--papir);display:flex;flex-direction:column;justify-content:center;
+  padding:2rem 9vw;opacity:0;pointer-events:none;transition:opacity .4s}
+.fiok.lat{opacity:1;pointer-events:auto}
+.fiok a{font-family:var(--disp);font-size:2.3rem;padding:.26em 0;opacity:0;transform:translateY(16px);
+  transition:opacity .45s var(--e),transform .45s var(--e),color .3s}
+.fiok.lat a{opacity:1;transform:none}
+.fiok.lat a:nth-child(1){transition-delay:.05s}.fiok.lat a:nth-child(2){transition-delay:.1s}
+.fiok.lat a:nth-child(3){transition-delay:.15s}.fiok.lat a:nth-child(4){transition-delay:.2s}
+.fiok a:hover{color:var(--pipacs)}
+
+.gomb{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-weight:700;font-size:.74rem;
+  letter-spacing:.2em;text-transform:uppercase;padding:1.15em 2.2em;border-radius:2px;border:1.5px solid transparent;
+  transition:transform .25s var(--e),background .35s,color .35s,border-color .35s}
+.gomb:hover{transform:translateY(-2px)}
+.gomb-tinta{background:var(--tinta);color:var(--papir)}
+.gomb-tinta:hover{background:var(--pipacs)}
+.gomb-vonal{border-color:var(--vonal);color:var(--tinta)}
+.gomb-vonal:hover{border-color:var(--pipacs);color:var(--pipacs)}
+
+/* ============================================================
+   HERO — a hónap virága, élőben
+   ============================================================ */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:9rem 0 5rem;overflow:hidden}
+.hero-racs{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center;width:100%}
+@media(min-width:960px){.hero-racs{grid-template-columns:1.08fr .92fr;gap:4.5rem}}
+.hero h1{margin:1.2rem 0 .5rem}
+.hero h1 .pip{color:var(--pipacs)}
+.hero-le{font-size:1.08rem;color:var(--tinta-l);font-weight:300;max-width:40ch;margin-bottom:2.3rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.6rem}
+.hero-adat{display:flex;gap:2.4rem;flex-wrap:wrap}
+.hero-adat div{border-left:1.5px solid var(--vonal);padding-left:1rem}
+.hero-adat b{display:block;font-family:var(--disp);font-size:1.7rem;font-weight:400;line-height:1.1;color:var(--pipacs)}
+.hero-adat span{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--szurke);font-weight:500}
+/* élő „most ez virágzik" kártya */
+.most-kartya{background:var(--papir-2);border:1.5px solid var(--vonal);border-radius:3px;padding:2.2rem 2rem;position:relative}
+.most-kartya::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--pipacs)}
+.most-fej{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.most-honap{font-family:var(--disp);font-size:1.9rem;line-height:1}
+.most-jel{font-size:.6rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--szalma)}
+.most-lista{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem}
+.most-lista li{font-size:.86rem;font-weight:500;border:1.2px solid var(--vonal);border-radius:99px;padding:.45em 1em;background:var(--papir)}
+.most-lab{margin-top:1.5rem;font-size:.88rem;color:var(--szurke);font-weight:300;font-style:italic}
+.belep{opacity:0;transform:translateY(22px);animation:beuszik 1s var(--e) forwards}
+.belep.k2{animation-delay:.12s}.belep.k3{animation-delay:.24s}.belep.k4{animation-delay:.36s}
+@keyframes beuszik{to{opacity:1;transform:none}}
+
+/* ============================================================
+   SZIGNATÚRA: ÉVKERÉK
+   ============================================================ */
+.kerek-szek{padding:clamp(5rem,10vw,8rem) 0;background:var(--papir-2);border-block:1.5px solid var(--vonal);position:relative}
+.kerek-fej{text-align:center;margin-bottom:3.4rem}
+.kerek-fej h2{margin:1rem auto 1rem;max-width:18ch}
+.kerek-fej p{max-width:46ch;margin-inline:auto}
+.kerek-racs{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}
+@media(min-width:960px){.kerek-racs{grid-template-columns:auto 1fr;gap:4.5rem}}
+.kerek{position:relative;width:min(420px,84vw);aspect-ratio:1;margin-inline:auto;flex:none}
+.kerek-kozep{position:absolute;inset:22%;border-radius:50%;background:var(--papir);border:1.5px solid var(--vonal);
+  display:grid;place-items:center;text-align:center;padding:1.2rem}
+.kerek-kozep b{font-family:var(--disp);font-weight:400;font-size:clamp(1.4rem,3.4vw,2.1rem);line-height:1.05;display:block}
+.kerek-kozep span{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--szurke);font-weight:700;margin-top:.5rem;display:block}
+.honap-gomb{position:absolute;left:50%;top:50%;width:74px;margin:-16px 0 0 -37px;background:none;border:0;cursor:pointer;
+  font-family:var(--torzs);font-weight:700;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--szurke);
+  padding:.4em 0;transition:color .3s}
+.honap-gomb:hover{color:var(--tinta)}
+.honap-gomb.aktiv{color:var(--pipacs)}
+.honap-gomb.most::after{content:"";display:block;width:5px;height:5px;border-radius:50%;background:var(--szalma);margin:.3em auto 0}
+.kerek-korok{position:absolute;inset:0;pointer-events:none}
+.kerek-korok circle{fill:none;stroke:var(--vonal);stroke-width:1.2}
+.kerek-korok .ivelo{stroke:var(--pipacs);stroke-width:2.2;stroke-linecap:round;transition:stroke-dashoffset .7s var(--e)}
+.kerek-info h3{margin-bottom:.9rem}
+.kerek-viragok{list-style:none;display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.kerek-viragok li{font-size:.92rem;font-weight:500;background:var(--papir);border:1.2px solid var(--vonal);border-radius:2px;padding:.5em 1em}
+.kerek-jegyzet{color:var(--tinta-l);font-weight:300;max-width:44ch}
+
+/* ============================================================
+   A KÖTÉS — folyamat, önmagát rajzoló ággal
+   ============================================================ */
+.kotes{padding:clamp(5rem,10vw,8rem) 0;position:relative;overflow:hidden}
+.kotes-racs{display:grid;grid-template-columns:1fr;gap:2.6rem;margin-top:3.4rem}
+@media(min-width:800px){.kotes-racs{grid-template-columns:repeat(3,1fr);gap:2rem}}
+.lepes{position:relative;padding-top:2.4rem}
+.lepes::before{content:"";position:absolute;left:0;top:0;width:34px;height:1.5px;background:var(--pipacs)}
+.lepes .sz{font-family:var(--disp);font-size:1rem;color:var(--pipacs);display:block;margin-bottom:.7rem}
+.lepes h3{margin-bottom:.7rem}
+.lepes p{color:var(--tinta-l);font-weight:300;font-size:.97rem}
+.ag-rajz{position:absolute;right:-4vw;top:8%;width:min(280px,32vw);opacity:.5;pointer-events:none}
+.ag-rajz path{fill:none;stroke:var(--moha);stroke-width:1.6;stroke-linecap:round}
+.ag-rajz .level{fill:var(--moha);opacity:.22}
+
+/* ============================================================
+   ALKALMAK — „mit mondjak?" segéd
+   ============================================================ */
+.alkalom-szek{padding:clamp(5rem,10vw,8rem) 0;background:var(--tinta);color:var(--papir)}
+.alkalom-szek h2{color:var(--papir)}
+.alkalom-szek .jel{color:var(--szalma)}
+.alkalom-fej{max-width:52ch;margin-bottom:3rem}
+.alkalom-fej p{color:rgba(244,239,228,.72);font-weight:300;margin-top:1.1rem}
+.valaszto{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.4rem}
+.valaszto button{font-family:var(--torzs);font-weight:700;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;
+  background:none;border:1.4px solid rgba(244,239,228,.25);color:rgba(244,239,228,.75);padding:.85em 1.5em;border-radius:2px;
+  cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.valaszto button:hover{border-color:var(--szalma);color:var(--papir)}
+.valaszto button.aktiv{background:var(--papir);color:var(--tinta);border-color:var(--papir)}
+.valasz{background:rgba(244,239,228,.06);border:1.4px solid rgba(244,239,228,.16);border-radius:3px;padding:2.4rem 2.2rem;
+  min-height:180px;transition:opacity .4s ease}
+.valasz.valt{opacity:0}
+.valasz h3{color:var(--szalma);margin-bottom:.9rem}
+.valasz p{color:rgba(244,239,228,.82);font-weight:300;max-width:52ch}
+.valasz .tipp{margin-top:1.3rem;font-size:.9rem;color:rgba(244,239,228,.6);font-style:italic}
+
+/* ============================================================
+   BOLT + KAPCSOLAT
+   ============================================================ */
+.bolt{padding:clamp(5rem,10vw,8rem) 0}
+.bolt-racs{display:grid;grid-template-columns:1fr;gap:2.6rem}
+@media(min-width:900px){.bolt-racs{grid-template-columns:1.05fr .95fr;gap:4rem}}
+.adat-lista{border-top:1.5px solid var(--vonal);margin-top:2.2rem}
+.adat-sor{display:flex;justify-content:space-between;align-items:baseline;gap:1.5rem;padding:1.15em 0;border-bottom:1.5px solid var(--vonal)}
+.adat-sor .cimke{font-size:.64rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--szurke)}
+.adat-sor .ert{font-family:var(--disp);font-size:1.2rem;text-align:right}
+.szerk{margin-top:2rem;border-left:2px solid var(--szalma);padding-left:1.2rem;font-size:.86rem;color:var(--szurke);font-weight:300;max-width:52ch}
+.szerk b{color:var(--pipacs);font-weight:700}
+.rendel-doboz{background:var(--papir-2);border:1.5px solid var(--vonal);border-radius:3px;padding:2.6rem 2.2rem;text-align:center}
+.rendel-doboz .tel{font-family:var(--disp);font-size:clamp(1.7rem,4.6vw,2.6rem);color:var(--pipacs);display:inline-block;
+  margin:1rem 0 1.8rem;transition:letter-spacing .5s var(--e)}
+.rendel-doboz .tel:hover{letter-spacing:.03em}
+.rendel-gombok{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+
+/* ---------- Lábléc ---------- */
+.lab{background:var(--tinta);color:var(--papir);padding:3.4rem 0 6.5rem}
+.lab-racs{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:2.2rem;margin-bottom:2.6rem}
+.lab-racs h4{font-size:.62rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--szalma);margin-bottom:.9rem}
+.lab-racs p,.lab-racs a{font-size:.93rem;color:rgba(244,239,228,.72);font-weight:300}
+.lab-racs a:hover{color:var(--szalma)}
+.lab-also{border-top:1px solid rgba(244,239,228,.18);padding-top:1.5rem;display:flex;flex-wrap:wrap;gap:.7em 2rem;
+  justify-content:space-between;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(244,239,228,.5)}
+.lab-also a{color:var(--szalma);font-weight:700}
+
+.hivosav{position:fixed;left:0;right:0;bottom:0;z-index:95;display:flex;align-items:center;justify-content:center;gap:.7em;
+  background:var(--pipacs);color:var(--papir);font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:1.15em}
+.hivosav svg{width:15px;height:15px}
+
+.fel{opacity:0;transform:translateY(30px);transition:opacity .95s ease,transform .95s var(--e)}
+.fel.lat{opacity:1;transform:none}
+
+@media(min-width:861px){.hivosav{display:none}.lab{padding-bottom:3.4rem}}
+@media(max-width:1000px){.nav{display:none}.hamb{display:flex}.fej-cta{display:none}}
+@media(max-width:800px){.ag-rajz{display:none}}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .fel,.belep{opacity:1;transform:none}
+}
+
+
+/* ============================================================
+   PREMIUM 3D FLORAL UPGRADE
+   ============================================================ */
+:root{
+  --rozsa:#e46b84; --rozsa-vil:#f6c1cf; --lila:#8d6fb5; --lila-vil:#d9c8ed;
+  --barack:#f2a26f; --citrom:#f2cf66; --menta:#8fbfa3; --eg:#83b8c9;
+  --arany:#c9a45c; --uveg:rgba(255,255,255,.48);
+}
+body{background:
+  radial-gradient(circle at 12% 8%, rgba(228,107,132,.16), transparent 28%),
+  radial-gradient(circle at 88% 18%, rgba(141,111,181,.13), transparent 30%),
+  radial-gradient(circle at 72% 70%, rgba(143,191,163,.13), transparent 34%),
+  var(--papir)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:
+  radial-gradient(circle at 20% 25%,rgba(255,255,255,.5),transparent 18%),
+  radial-gradient(circle at 75% 35%,rgba(255,255,255,.28),transparent 16%);mix-blend-mode:screen}
+
+.fej.tapad{background:rgba(249,244,234,.78);backdrop-filter:blur(20px) saturate(150%);box-shadow:0 18px 50px rgba(36,48,34,.08)}
+.marka{font-size:1.45rem;text-shadow:0 8px 22px rgba(24,38,28,.08)}
+.fej-cta,.gomb-tinta{background:linear-gradient(135deg,var(--tinta),#304739);box-shadow:0 12px 26px rgba(24,38,28,.18),inset 0 1px rgba(255,255,255,.18)}
+.gomb{border-radius:999px;position:relative;overflow:hidden}
+.gomb::after{content:"";position:absolute;inset:-120% auto -120% -30%;width:30%;transform:rotate(20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transition:left .7s ease}
+.gomb:hover::after{left:110%}
+.gomb-vonal{background:rgba(255,255,255,.42);backdrop-filter:blur(14px);box-shadow:0 12px 30px rgba(24,38,28,.07)}
+
+.hero{min-height:106svh;perspective:1400px;background:
+  radial-gradient(circle at 80% 30%,rgba(246,193,207,.5),transparent 24%),
+  radial-gradient(circle at 72% 66%,rgba(217,200,237,.38),transparent 26%),
+  linear-gradient(180deg,rgba(255,255,255,.2),transparent 70%)}
+.hero::before{content:"";position:absolute;width:440px;height:440px;right:-120px;top:8%;border-radius:50%;background:conic-gradient(from 30deg,rgba(228,107,132,.3),rgba(242,207,102,.22),rgba(143,191,163,.26),rgba(141,111,181,.25),rgba(228,107,132,.3));filter:blur(8px);animation:orb 14s linear infinite;opacity:.75}
+@keyframes orb{to{transform:rotate(360deg)}}
+.hero h1{font-size:clamp(3.2rem,8.6vw,7.6rem);text-shadow:0 24px 70px rgba(43,57,39,.12)}
+.hero h1 .pip{background:linear-gradient(90deg,var(--pipacs),var(--rozsa),var(--lila));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-le{font-size:1.14rem}
+.hero-racs{position:relative}
+.hero-racs>div:first-child{position:relative;z-index:4}
+
+.most-kartya{border:1px solid rgba(255,255,255,.66);background:linear-gradient(145deg,rgba(255,255,255,.68),rgba(235,227,211,.58));backdrop-filter:blur(22px) saturate(140%);border-radius:28px;box-shadow:0 36px 80px rgba(54,52,42,.18),inset 0 1px rgba(255,255,255,.86);transform:rotateY(-7deg) rotateX(2deg);transition:transform .5s var(--e),box-shadow .5s var(--e);overflow:visible}
+.most-kartya:hover{transform:rotateY(0) rotateX(0) translateY(-8px);box-shadow:0 46px 100px rgba(54,52,42,.22),inset 0 1px rgba(255,255,255,.9)}
+.most-kartya::before{width:7px;border-radius:8px;background:linear-gradient(var(--rozsa),var(--pipacs),var(--lila))}
+.most-kartya::after{content:"";position:absolute;inset:auto -34px -34px auto;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff 0 7%,var(--rozsa-vil) 8% 23%,var(--rozsa) 24% 44%,transparent 45%),radial-gradient(circle at 68% 34%,#fff 0 5%,var(--lila-vil) 6% 20%,var(--lila) 21% 42%,transparent 43%),radial-gradient(circle at 50% 72%,#fff 0 5%,#f7d6a4 6% 21%,var(--barack) 22% 40%,transparent 41%);filter:drop-shadow(0 18px 18px rgba(72,45,55,.18));transform:rotate(-12deg);pointer-events:none}
+.most-lista li{background:rgba(255,255,255,.58);box-shadow:0 7px 18px rgba(34,48,38,.06);border-color:rgba(24,38,28,.1)}
+
+.floral-cloud{position:absolute;right:-2vw;top:9%;width:min(570px,48vw);aspect-ratio:1;z-index:1;pointer-events:none;transform-style:preserve-3d;animation:cloudFloat 7s ease-in-out infinite}
+@keyframes cloudFloat{50%{transform:translateY(-18px) rotate(1.5deg)}}
+.flower{position:absolute;border-radius:50%;filter:drop-shadow(0 24px 22px rgba(64,49,55,.18));transform-style:preserve-3d}
+.flower::before,.flower::after{content:"";position:absolute;inset:0;border-radius:50%}
+.flower::before{background:inherit;transform:rotate(60deg)}
+.flower::after{background:inherit;transform:rotate(120deg)}
+.f1{width:130px;height:56px;right:10%;top:5%;background:radial-gradient(circle at center,#f8d66d 0 12%,transparent 13%),radial-gradient(ellipse at center,var(--rozsa-vil) 0 42%,var(--rozsa) 43% 68%,transparent 69%);transform:rotate(18deg) translateZ(80px)}
+.f2{width:160px;height:68px;left:9%;top:25%;background:radial-gradient(circle at center,#f7e58c 0 10%,transparent 11%),radial-gradient(ellipse at center,#c9b4e6 0 40%,var(--lila) 41% 68%,transparent 69%);transform:rotate(-18deg) translateZ(42px)}
+.f3{width:112px;height:50px;right:1%;top:42%;background:radial-gradient(circle at center,#f6df82 0 12%,transparent 13%),radial-gradient(ellipse at center,#f8c4ae 0 40%,var(--barack) 41% 68%,transparent 69%);transform:rotate(12deg) translateZ(110px)}
+.f4{width:96px;height:44px;left:27%;bottom:13%;background:radial-gradient(circle at center,#f7de68 0 12%,transparent 13%),radial-gradient(ellipse at center,#bee0cc 0 40%,var(--menta) 41% 68%,transparent 69%);transform:rotate(-8deg) translateZ(65px)}
+.stem{position:absolute;width:9px;height:340px;right:38%;top:18%;border-radius:50%;background:linear-gradient(#7da47f,#4f7557);transform:rotate(24deg);box-shadow:22px 10px 0 -2px #72966f,-26px 80px 0 -2px #668864;opacity:.82}
+.leaf3d{position:absolute;width:86px;height:42px;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#a8c8a7,#577d5d);box-shadow:0 16px 26px rgba(52,80,57,.17)}
+.l1{right:22%;top:40%;transform:rotate(28deg) translateZ(30px)}.l2{right:47%;top:56%;transform:rotate(-145deg) translateZ(60px)}.l3{right:20%;top:68%;transform:rotate(38deg) translateZ(20px)}
+
+.kerek-szek{background:
+  radial-gradient(circle at 12% 22%,rgba(228,107,132,.13),transparent 20%),
+  radial-gradient(circle at 88% 70%,rgba(131,184,201,.15),transparent 24%),
+  linear-gradient(180deg,var(--papir-2),#f3eadf)}
+.kerek{filter:drop-shadow(0 35px 35px rgba(47,58,45,.15));transform:perspective(1100px) rotateX(8deg);transition:transform .5s var(--e)}
+.kerek:hover{transform:perspective(1100px) rotateX(0) scale(1.03)}
+.kerek-kozep{background:linear-gradient(145deg,rgba(255,255,255,.84),rgba(244,239,228,.9));box-shadow:0 18px 40px rgba(49,60,44,.13),inset 0 1px rgba(255,255,255,.9)}
+.kerek-korok .ivelo{stroke:url(#gradPremium)}
+.honap-gomb{background:rgba(255,255,255,.68);border:1px solid rgba(255,255,255,.75);border-radius:999px;box-shadow:0 8px 20px rgba(31,48,35,.08);backdrop-filter:blur(10px)}
+.honap-gomb.aktiv{background:linear-gradient(135deg,var(--rozsa),var(--pipacs));color:#fff;box-shadow:0 10px 22px rgba(192,64,43,.28)}
+.kerek-viragok li{border-radius:999px;background:rgba(255,255,255,.62);box-shadow:0 9px 22px rgba(28,41,31,.06)}
+
+.lepes{padding:2.2rem;border-radius:24px;background:rgba(255,255,255,.48);border:1px solid rgba(255,255,255,.76);box-shadow:0 24px 50px rgba(41,49,37,.09);backdrop-filter:blur(10px);transition:transform .4s var(--e),box-shadow .4s var(--e)}
+.lepes:hover{transform:translateY(-12px) rotateX(3deg);box-shadow:0 38px 70px rgba(41,49,37,.14)}
+.lepes::before{left:2.2rem;top:1.35rem;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--rozsa),var(--barack),var(--citrom))}
+
+.alkalom-szek{position:relative;overflow:hidden;background:
+  radial-gradient(circle at 15% 20%,rgba(228,107,132,.18),transparent 23%),
+  radial-gradient(circle at 88% 75%,rgba(141,111,181,.2),transparent 27%),
+  linear-gradient(135deg,#14251a,#22382a 55%,#2d2a3c)}
+.alkalom-szek::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 20% 40%,rgba(255,255,255,.11) 0 2px,transparent 3px),radial-gradient(circle at 80% 20%,rgba(255,255,255,.09) 0 2px,transparent 3px);background-size:90px 90px,140px 140px;opacity:.45}
+.valaszto button{border-radius:999px;backdrop-filter:blur(12px)}
+.valasz{border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.04));backdrop-filter:blur(18px);box-shadow:0 32px 80px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.16)}
+
+.rendel-doboz{border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.72),rgba(235,227,211,.7));box-shadow:0 34px 70px rgba(54,52,42,.14),inset 0 1px rgba(255,255,255,.85);transform:perspective(1000px) rotateY(-3deg);transition:transform .5s var(--e)}
+.rendel-doboz:hover{transform:perspective(1000px) rotateY(0) translateY(-8px)}
+.tel{background:linear-gradient(90deg,var(--pipacs),var(--rozsa),var(--lila));-webkit-background-clip:text;background-clip:text;color:transparent!important}
+
+.floating-petal{position:fixed;z-index:1;width:18px;height:28px;border-radius:80% 20% 70% 30%;background:linear-gradient(145deg,var(--rozsa-vil),var(--rozsa));opacity:.5;pointer-events:none;filter:blur(.2px);animation:petalFall linear infinite}
+@keyframes petalFall{0%{transform:translate3d(0,-12vh,0) rotate(0deg)}100%{transform:translate3d(12vw,112vh,0) rotate(540deg)}}
+.p1{left:8%;animation-duration:18s}.p2{left:25%;animation-duration:22s;animation-delay:-8s;background:linear-gradient(145deg,var(--lila-vil),var(--lila))}.p3{left:62%;animation-duration:20s;animation-delay:-13s;background:linear-gradient(145deg,#ffd6b8,var(--barack))}.p4{left:86%;animation-duration:25s;animation-delay:-4s;background:linear-gradient(145deg,#cfe8d8,var(--menta))}
+
+@media(max-width:959px){
+  .floral-cloud{position:relative;right:auto;top:auto;width:min(520px,95vw);margin:-1rem auto 1rem;order:-1;opacity:.78}
+  .most-kartya{transform:none}
+}
+@media(max-width:700px){
+  .floral-cloud{height:300px}
+  .hero{padding-top:7.5rem}
+  .lepes{padding:1.65rem}
+  .floating-petal{display:none}
+}
+
+/* ============================================================
+   MOBILE / TOUCH OPTIMALIZÁLÁS
+   ============================================================ */
+@media (max-width:700px){
+  :root{--racs:min(100% - 32px,1180px)}
+  html{scroll-padding-top:84px}
+  body{font-size:16px;line-height:1.62}
+  body::after{opacity:.5}
+  .fej{padding:.9rem 0}
+  .fej.tapad{padding:.7rem 0}
+  .marka{font-size:1.18rem}
+  .marka i{font-size:.48rem;letter-spacing:.24em}
+  .hamb{width:46px;height:46px;padding:0 8px;touch-action:manipulation}
+  .fiok{padding:7rem 24px 5rem;justify-content:flex-start;overflow:auto}
+  .fiok a{font-size:clamp(2rem,11vw,3.1rem);padding:.35em 0}
+
+  .hero{min-height:auto;padding:6.9rem 0 3.8rem;overflow:hidden}
+  .hero-racs{gap:1.4rem}
+  .hero-racs>div:first-child{order:1}
+  .floral-cloud{order:0;width:min(390px,112vw);height:255px;margin:-.9rem -6vw -1.2rem auto;opacity:.9;transform:scale(.92)}
+  .hero h1{font-size:clamp(2.85rem,14vw,4.45rem);line-height:.96;margin:.75rem 0 1rem;max-width:9ch}
+  .hero-le{font-size:1rem;line-height:1.62;margin-bottom:1.55rem;max-width:none}
+  .jel{font-size:.6rem;letter-spacing:.23em}
+  .hero-cta{display:grid;grid-template-columns:1fr;gap:.7rem;margin-bottom:1.8rem}
+  .gomb{width:100%;min-height:52px;padding:1em 1.3em;font-size:.69rem;letter-spacing:.14em;touch-action:manipulation}
+  .hero-adat{display:grid;grid-template-columns:repeat(3,1fr);gap:.55rem}
+  .hero-adat div{padding:.75rem .45rem;border-left:0;border-top:1px solid var(--vonal);text-align:center}
+  .hero-adat b{font-size:1.35rem}
+  .hero-adat span{font-size:.5rem;letter-spacing:.11em;line-height:1.35}
+  .most-kartya{order:2;margin-top:.6rem;padding:1.55rem 1.35rem;border-radius:22px;box-shadow:0 24px 55px rgba(54,52,42,.14)}
+  .most-kartya::after{width:78px;height:78px;right:-18px;bottom:-18px}
+  .most-fej{margin-bottom:1rem}
+  .most-honap{font-size:1.6rem}
+  .most-lista li{font-size:.78rem;padding:.42em .78em}
+
+  .kerek-szek,.kotes,.alkalom-szek,.bolt{padding:4.2rem 0}
+  .kerek-fej{text-align:left;margin-bottom:2.1rem}
+  .kerek-fej h2{margin:.8rem 0 1rem;max-width:12ch}
+  h2{font-size:clamp(2.15rem,11vw,3.2rem)}
+  .kerek-racs{gap:2.1rem}
+  .kerek{width:min(330px,92vw);transform:none}
+  .honap-gomb{width:58px;margin-left:-29px;font-size:.55rem;letter-spacing:.08em;padding:.48em 0}
+  .kerek-kozep{inset:24%;padding:.7rem}
+  .kerek-kozep b{font-size:1.25rem}
+  .kerek-kozep span{font-size:.48rem;letter-spacing:.15em}
+  .kerek-info h3{font-size:1.55rem}
+  .kerek-viragok{gap:.45rem;margin-bottom:1.1rem}
+  .kerek-viragok li{font-size:.8rem;padding:.45em .78em}
+
+  .kotes-racs{gap:1rem;margin-top:2rem}
+  .lepes{padding:1.6rem 1.35rem;border-radius:20px}
+  .lepes::before{left:1.35rem}
+  .lepes:hover{transform:none}
+  .alkalom-fej{margin-bottom:1.8rem}
+  .valaszto{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin-bottom:1rem}
+  .valaszto button{min-height:46px;padding:.72em .55em;font-size:.62rem;letter-spacing:.08em;touch-action:manipulation}
+  .valasz{padding:1.55rem 1.3rem;min-height:0;border-radius:22px}
+
+  .bolt-racs{gap:1.5rem}
+  .adat-sor{align-items:flex-start;gap:.7rem;flex-direction:column;padding:1rem 0}
+  .adat-sor .ert{text-align:left;font-size:1.08rem;overflow-wrap:anywhere}
+  .rendel-doboz{padding:1.8rem 1.25rem;border-radius:22px;transform:none}
+  .rendel-doboz .tel{font-size:clamp(1.55rem,8vw,2.1rem);margin:.8rem 0 1.3rem}
+  .rendel-gombok{display:grid;grid-template-columns:1fr;width:100%}
+  .lab{padding:3rem 0 6.8rem}
+  .lab-racs{grid-template-columns:1fr 1fr;gap:1.7rem 1rem}
+  .lab-also{display:block;line-height:1.6}
+  .lab-also span{display:block;margin-top:.6rem}
+  .demo-jel{display:none}
+  .hivosav{min-height:56px;padding:1rem calc(1rem + env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom)) calc(1rem + env(safe-area-inset-left));font-size:.68rem;letter-spacing:.13em}
+}
+
+@media (max-width:380px){
+  :root{--racs:min(100% - 24px,1180px)}
+  .hero h1{font-size:2.7rem}
+  .floral-cloud{height:220px}
+  .hero-adat{grid-template-columns:1fr}
+  .hero-adat div{display:flex;align-items:center;justify-content:space-between;text-align:left}
+  .valaszto{grid-template-columns:1fr}
+  .lab-racs{grid-template-columns:1fr}
+}
+
+@media (hover:none),(pointer:coarse){
+  .most-kartya,.rendel-doboz,.lepes,.kerek,.floral-cloud{transform:none!important}
+  .most-kartya:hover,.rendel-doboz:hover,.lepes:hover,.kerek:hover{transform:none!important}
+  .gomb:hover::after{left:-30%}
+}
+
+</style>
+</head>
+<body>
+<div class="floating-petal p1"></div><div class="floating-petal p2"></div><div class="floating-petal p3"></div><div class="floating-petal p4"></div>
+
+<span class="demo-jel">Demó minta</span>
+
+<header class="fej" id="fej">
+  <div class="racs fej-belso">
+    <a class="marka" href="#fent">Ágas-bogas<i>Virágműhely</i></a>
+    <nav class="nav" aria-label="Fő menü">
+      <a href="#evkerek">Évkerék</a>
+      <a href="#kotes">A kötés</a>
+      <a href="#alkalmak">Alkalmak</a>
+      <a href="#bolt">A bolt</a>
+    </nav>
+    <a class="fej-cta" href="tel:+36305180359">Rendelés</a>
+    <button class="hamb" id="hamb" aria-expanded="false" aria-label="Menü"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<nav class="fiok" id="fiok" aria-label="Mobil menü">
+  <a href="#evkerek">Évkerék</a>
+  <a href="#kotes">A kötés</a>
+  <a href="#alkalmak">Alkalmak</a>
+  <a href="#bolt">A bolt</a>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="fent">
+  <div class="floral-cloud" aria-hidden="true">
+    <div class="stem"></div><div class="leaf3d l1"></div><div class="leaf3d l2"></div><div class="leaf3d l3"></div>
+    <div class="flower f1"></div><div class="flower f2"></div><div class="flower f3"></div><div class="flower f4"></div>
+  </div>
+  <div class="racs hero-racs">
+    <div>
+      <span class="jel belep">Budakeszi — Fő utca 61.</span>
+      <h1 class="belep k2">Abból kötünk,<br>ami <span class="pip">épp virágzik.</span></h1>
+      <p class="hero-le belep k3">Nem hűtőből előhúzott, egész évben ugyanolyan csokrokat árulunk. Azt kötjük meg, ami ebben a hónapban a legszebb — kézzel, magának, a helyszínen.</p>
+      <div class="hero-cta belep k3">
+        <a class="gomb gomb-tinta" href="tel:+36305180359">Csokrot rendelek</a>
+        <a class="gomb gomb-vonal" href="#evkerek">Mi van most szezonban</a>
+      </div>
+      <div class="hero-adat belep k4">
+        <div><b>4,8</b><span>Google-értékelés</span></div>
+        <div><b>43</b><span>vendég mondta el</span></div>
+        <div><b>Aznap</b><span>kézzel kötve</span></div>
+      </div>
+    </div>
+
+    <aside class="most-kartya belep k4">
+      <div class="most-fej">
+        <span class="most-honap" id="mostHonap">—</span>
+        <span class="most-jel">Most ez virágzik</span>
+      </div>
+      <ul class="most-lista" id="mostLista"></ul>
+      <p class="most-lab" id="mostLab">—</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ ÉVKERÉK ============ -->
+<section class="kerek-szek" id="evkerek">
+  <div class="racs">
+    <div class="kerek-fej fel">
+      <span class="jel">Az évkerék</span>
+      <h2>A virágnak is van menetrendje</h2>
+      <p class="halk">Forgassa körbe: melyik hónapban mire számíthat nálunk. Ami szezonban van, az szebb, tovább tart és olcsóbb.</p>
+    </div>
+
+    <div class="kerek-racs">
+      <div class="kerek" id="kerek">
+        <svg class="kerek-korok" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><linearGradient id="gradPremium" x1="0" x2="1"><stop offset="0" stop-color="#e46b84"/><stop offset=".5" stop-color="#f2a26f"/><stop offset="1" stop-color="#8d6fb5"/></linearGradient></defs>
+          <circle cx="100" cy="100" r="78"/>
+          <circle class="ivelo" id="ivelo" cx="100" cy="100" r="78"
+                  stroke-dasharray="40.8 449" transform="rotate(-105 100 100)"/>
+        </svg>
+        <div class="kerek-kozep">
+          <b id="kerekHonap">—</b>
+          <span id="kerekEvszak">—</span>
+        </div>
+      </div>
+
+      <div class="kerek-info fel">
+        <h3 id="kerekCim">—</h3>
+        <ul class="kerek-viragok" id="kerekViragok"></ul>
+        <p class="kerek-jegyzet" id="kerekJegyzet">—</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ A KÖTÉS ============ -->
+<section class="kotes" id="kotes">
+  <svg class="ag-rajz" viewBox="0 0 200 420" aria-hidden="true">
+    <path id="agTorzs" d="M96 420C96 320 84 250 100 170C112 110 96 60 104 0"/>
+    <path id="agOldal1" d="M92 300C66 288 48 264 40 236"/>
+    <path id="agOldal2" d="M100 200C126 190 146 166 152 138"/>
+    <path id="agOldal3" d="M100 110C78 100 62 78 56 52"/>
+    <ellipse class="level" cx="40" cy="236" rx="17" ry="8" transform="rotate(-32 40 236)"/>
+    <ellipse class="level" cx="152" cy="138" rx="17" ry="8" transform="rotate(28 152 138)"/>
+    <ellipse class="level" cx="56" cy="52" rx="15" ry="7" transform="rotate(-38 56 52)"/>
+  </svg>
+
+  <div class="racs">
+    <div class="fel" style="max-width:52ch">
+      <span class="jel">A kötés</span>
+      <h2 style="margin:1rem 0">Ahogy egy csokor <span class="kurz">készül</span></h2>
+      <p class="halk">Négy perc, három kérdés — és olyan csokrot visz haza, ami tényleg annak szól, akinek szánja.</p>
+    </div>
+    <div class="kotes-racs">
+      <div class="lepes fel"><span class="sz">i</span><h3>Elmondja, kinek</h3><p>Nem azt kérdezzük, mennyit szán rá, hanem hogy kinek és miért. Anyának, bocsánatkérésnek, első randira — teljesen más csokor való mindegyikre.</p></div>
+      <div class="lepes fel"><span class="sz">ii</span><h3>Kiválasztjuk együtt</h3><p>Megmutatjuk, mi friss aznap. Ha valamit nagyon szeret vagy nem bír, szóljon — köré építjük a többit.</p></div>
+      <div class="lepes fel"><span class="sz">iii</span><h3>Megkötjük, míg vár</h3><p>Kézzel, a pult mögött, a szeme előtt. Elmondjuk, hogyan tartsa el, és mikor kell vizet cserélni.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ALKALMAK ============ -->
+<section class="alkalom-szek" id="alkalmak">
+  <div class="racs">
+    <div class="alkalom-fej fel">
+      <span class="jel">Alkalmak</span>
+      <h2 style="margin-top:1rem">Nem tudja, mit mondjon?</h2>
+      <p>Válassza ki, milyen alkalomra jön — megmondjuk, mit szoktunk ilyenkor ajánlani.</p>
+    </div>
+    <div class="valaszto" id="valaszto" role="tablist" aria-label="Alkalmak"></div>
+    <div class="valasz" id="valasz">
+      <h3 id="valaszCim">—</h3>
+      <p id="valaszSzoveg">—</p>
+      <p class="tipp" id="valaszTipp">—</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BOLT ============ -->
+<section class="bolt" id="bolt">
+  <div class="racs bolt-racs">
+    <div class="fel">
+      <span class="jel">A bolt</span>
+      <h2 style="margin:1rem 0">A Fő utcán, <span class="kurz">a szomszédban</span></h2>
+      <p class="halk">Budakeszi központjában. Ha nem tud beugrani, hívjon — összekészítjük, és csak átveszi.</p>
+      <div class="adat-lista">
+        <div class="adat-sor"><span class="cimke">Cím</span><span class="ert">Fő utca 61., Budakeszi</span></div>
+        <div class="adat-sor"><span class="cimke">Telefon</span><a class="ert" href="tel:+36305180359">+36 30 518 0359</a></div>
+        <div class="adat-sor"><span class="cimke">Értékelés</span><span class="ert">4,8 · 43 vélemény</span></div>
+      </div>
+      <p class="szerk"><b>Szerkeszthető rész:</b> ide kerül a pontos nyitvatartás, a szállítási információ és a bolt saját fotói. A demóban szándékosan nincs kitalált adat.</p>
+    </div>
+
+    <aside class="rendel-doboz fel">
+      <span class="jel" style="text-align:center">Rendelés</span>
+      <h3 style="margin-top:1rem">Mondja el, kinek</h3>
+      <a class="tel" href="tel:+36305180359">+36 30 518 0359</a>
+      <div class="rendel-gombok">
+        <a class="gomb gomb-tinta" href="tel:+36305180359">Hívás most</a>
+        <a class="gomb gomb-vonal" href="sms:+36305180359">SMS-t küldök</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<footer class="lab">
+  <div class="racs">
+    <div class="lab-racs">
+      <div><h4>Ágas-bogas</h4><p>Virágműhely<br>Budakeszi, Fő utca 61.</p></div>
+      <div><h4>Kapcsolat</h4><p><a href="tel:+36305180359">+36 30 518 0359</a></p></div>
+      <div><h4>Amit vállalunk</h4><p>Csokor · alkalmi virág<br>koszorú · cserepes növény</p></div>
+      <div><h4>Menü</h4><p><a href="#evkerek">Évkerék</a><br><a href="#alkalmak">Alkalmak</a><br><a href="#bolt">A bolt</a></p></div>
+    </div>
+    <div class="lab-also">
+      <span>© <span id="ev"></span> Ágas-bogas virágműhely</span>
+      <span>Készítette: <a href="https://granivel.hu" target="_blank" rel="noopener">Balogh Dávid — Granivel</a> · +36 30 359 1829</span>
+    </div>
+  </div>
+</footer>
+
+<a class="hivosav" href="tel:+36305180359">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+  Rendelés — 30 518 0359
+</a>
+
+<script>
+'use strict';
+const KM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ============================================================
+   SZEZON-ADATOK — mi virágzik melyik hónapban
+   ============================================================ */
+const HONAPOK = [
+  {n:'Január',   e:'Tél',   v:['Amarillisz','Jácint','Hajtatott tulipán','Fenyőág'], j:'A tél a hajtatott hagymások ideje — erős szín a szürkeségbe.'},
+  {n:'Február',  e:'Tél',   v:['Tulipán','Nárcisz','Jácint','Mimóza'],               j:'A mimóza rövid ideig kapható, de akkor az egész boltot bevilágítja.'},
+  {n:'Március',  e:'Tavasz',v:['Nárcisz','Tulipán','Jácint','Kankalin'],             j:'Az első igazi tavaszi hét — ilyenkor a legolcsóbb a tulipán.'},
+  {n:'Április',  e:'Tavasz',v:['Tulipán','Orgona','Gyöngyvirág','Nefelejcs'],        j:'Az orgona pár hétig van csak. Aki szereti, ilyenkor jöjjön.'},
+  {n:'Május',    e:'Tavasz',v:['Bazsarózsa','Orgona','Gyöngyvirág','Rózsa'],         j:'A bazsarózsa szezonja — a legkeresettebb esküvői virág nálunk.'},
+  {n:'Június',   e:'Nyár',  v:['Bazsarózsa','Rózsa','Jázmin','Margaréta','Levendula'],j:'Kerti hangulatú, laza csokrok ideje. Sok zölddel a legszebb.'},
+  {n:'Július',   e:'Nyár',  v:['Napraforgó','Rózsa','Levendula','Dália'],            j:'A napraforgó nyáron mindent visz — egy szál is elég ajándéknak.'},
+  {n:'Augusztus',e:'Nyár',  v:['Dália','Napraforgó','Kardvirág','Zinnia'],           j:'A dália most a legerősebb: sok szín, nagy fejek, hosszú váza-élet.'},
+  {n:'Szeptember',e:'Ősz',  v:['Dália','Őszirózsa','Kardvirág','Hortenzia'],         j:'Kezdődik a meleg színek évszaka — bordó, rozsda, mustár.'},
+  {n:'Október',  e:'Ősz',   v:['Krizantém','Őszirózsa','Dália','Termések'],          j:'Termésekkel, tökkel, ágakkal kötünk — ez a legágasabb-bogasabb hónap.'},
+  {n:'November', e:'Ősz',   v:['Krizantém','Örökzöld','Hanga','Termések'],           j:'Sírcsokrok és koszorúk fő időszaka. Előre szólni érdemes.'},
+  {n:'December', e:'Tél',   v:['Fenyő','Amarillisz','Magyal','Hunyor'],              j:'Adventi koszorú és asztaldísz — rendelést december elején érdemes leadni.'}
+];
+
+/* ---- HERO: az aktuális hónap élőben ---- */
+(function(){
+  const m = new Date().getMonth();
+  const h = HONAPOK[m];
+  document.getElementById('mostHonap').textContent = h.n;
+  document.getElementById('mostLab').textContent = h.j;
+  const lista = document.getElementById('mostLista');
+  h.v.forEach(v => { const li = document.createElement('li'); li.textContent = v; lista.appendChild(li); });
+})();
+
+/* ---- ÉVKERÉK ---- */
+(function(){
+  const kerek = document.getElementById('kerek');
+  if(!kerek) return;
+  const mostIdx = new Date().getMonth();
+  const gombok = [];
+
+  HONAPOK.forEach((h,i) => {
+    const b = document.createElement('button');
+    b.className = 'honap-gomb' + (i === mostIdx ? ' most' : '');
+    b.textContent = h.n.slice(0,3);
+    b.setAttribute('aria-label', h.n);
+    const szog = i * 30 - 90;                       // 12 × 30°, felülről indul
+    const r = 42;                                   // sugár %-ban
+    const rad = szog * Math.PI / 180;
+    b.style.transform = 'translate(' + (Math.cos(rad)*r) + '%, ' + (Math.sin(rad)*r*3.1) + 'px)';
+    b.style.left = (50 + Math.cos(rad)*42) + '%';
+    b.style.top  = (50 + Math.sin(rad)*42) + '%';
+    b.style.transform = 'translate(-50%,-50%)';
+    b.addEventListener('click', () => valaszt(i));
+    kerek.appendChild(b);
+    gombok.push(b);
+  });
+
+  const ivelo = document.getElementById('ivelo');
+  const cHonap = document.getElementById('kerekHonap');
+  const cEvszak = document.getElementById('kerekEvszak');
+  const cCim = document.getElementById('kerekCim');
+  const cViragok = document.getElementById('kerekViragok');
+  const cJegyzet = document.getElementById('kerekJegyzet');
+  const KERULET = 2 * Math.PI * 78;
+
+  function valaszt(i){
+    const h = HONAPOK[i];
+    gombok.forEach((b,j) => b.classList.toggle('aktiv', j === i));
+    cHonap.textContent = h.n;
+    cEvszak.textContent = h.e;
+    cCim.textContent = h.n + ' — ' + (i === mostIdx ? 'ez a mostani hónap' : 'ilyenkor ezt kötjük');
+    cViragok.innerHTML = '';
+    h.v.forEach(v => { const li = document.createElement('li'); li.textContent = v; cViragok.appendChild(li); });
+    cJegyzet.textContent = h.j;
+    if(ivelo){
+      ivelo.style.strokeDasharray = (KERULET/12).toFixed(1) + ' ' + KERULET.toFixed(1);
+      ivelo.setAttribute('transform', 'rotate(' + (i*30 - 105) + ' 100 100)');
+    }
+  }
+  valaszt(mostIdx);
+})();
+
+/* ============================================================
+   ALKALOM-SEGÉD
+   ============================================================ */
+(function(){
+  const ADAT = [
+    {k:'Csak úgy',   c:'A legjobb ok',            sz:'Erre van a legtöbb virágunk, és őszintén: ezeket kötjük a legszívesebben. Nem kell alkalom hozzá — pont ez teszi emlékezetessé.', t:'Tipp: egy szál is elég, ha szépen van becsomagolva.'},
+    {k:'Születésnap',c:'Amit tudni érdemes',      sz:'Mondja meg, hány éves és mit szeret — abból már tudunk dolgozni. Ha fogalma sincs, a szezonvirág mindig biztos befutó.',       t:'Tipp: kerek évfordulóra nagyobb, szellősebb csokrot szoktunk ajánlani.'},
+    {k:'Esküvő',     c:'Előre egyeztetve',        sz:'Menyasszonyi csokor, kitűzők, asztaldísz. Érdemes hetekkel előbb szólni, hogy a kívánt virág biztosan legyen.',                 t:'Tipp: hozzon egy fotót a ruháról — sokat segít a színek eltalálásában.'},
+    {k:'Búcsúzás',   c:'Csendben, pontosan',      sz:'Koszorú és sírcsokor. Diszkréten intézzük, a megbeszélt időpontra készen áll, és ha kell, szállítjuk is.',                       t:'Tipp: elég telefonon egyeztetni, nem kell bejönnie.'},
+    {k:'Céges',      c:'Rendszeresen is',         sz:'Rendezvényre, irodába, recepcióra. Vállalunk rendszeres, heti vagy kétheti szállítást is, mindig az aktuális szezonból.',        t:'Tipp: számlát természetesen adunk.'}
+  ];
+  const tok = document.getElementById('valaszto');
+  const doboz = document.getElementById('valasz');
+  const cim = document.getElementById('valaszCim');
+  const szov = document.getElementById('valaszSzoveg');
+  const tipp = document.getElementById('valaszTipp');
+  if(!tok) return;
+  const gombok = ADAT.map((a,i) => {
+    const b = document.createElement('button');
+    b.textContent = a.k; b.setAttribute('role','tab');
+    b.addEventListener('click', () => mutat(i));
+    tok.appendChild(b); return b;
+  });
+  function mutat(i){
+    gombok.forEach((b,j) => b.classList.toggle('aktiv', j === i));
+    doboz.classList.add('valt');
+    setTimeout(() => {
+      cim.textContent = ADAT[i].c; szov.textContent = ADAT[i].sz; tipp.textContent = ADAT[i].t;
+      doboz.classList.remove('valt');
+    }, 220);
+  }
+  mutat(0);
+})();
+
+/* ============================================================
+   AZ ÁG KIRAJZOLÁSA GÖRGETÉSRE
+   ============================================================ */
+(function(){
+  const utak = ['agTorzs','agOldal1','agOldal2','agOldal3'].map(i => document.getElementById(i)).filter(Boolean);
+  const levelek = [...document.querySelectorAll('.ag-rajz .level')];
+  const szak = document.getElementById('kotes');
+  if(!utak.length || !szak) return;
+  const H = utak.map(p => p.getTotalLength());
+  utak.forEach((p,i) => { p.style.strokeDasharray = H[i]; p.style.strokeDashoffset = KM ? 0 : H[i]; });
+  if(KM) return;
+  levelek.forEach(l => { l.style.opacity = 0; l.style.transition = 'opacity .6s ease'; });
+  let var2 = false;
+  function rajzol(){
+    const r = szak.getBoundingClientRect();
+    const h = Math.min(Math.max(1 - (r.top - innerHeight*0.15) / (r.height + innerHeight*0.5), 0), 1);
+    utak.forEach((p,i) => {
+      const kezd = i === 0 ? 0 : 0.18 + (i-1)*0.22;
+      const veg  = i === 0 ? 0.9 : kezd + 0.22;
+      const t = Math.min(Math.max((h - kezd)/(veg - kezd), 0), 1);
+      p.style.strokeDashoffset = H[i] * (1 - t);
+      if(i > 0 && levelek[i-1]) levelek[i-1].style.opacity = t > 0.85 ? 0.22 : 0;
+    });
+  }
+  addEventListener('scroll', () => { if(!var2){ requestAnimationFrame(()=>{ rajzol(); var2=false; }); var2=true; } }, {passive:true});
+  addEventListener('resize', rajzol);
+  rajzol();
+})();
+
+/* ---- Fejléc, menü, feltárás ---- */
+const fej = document.getElementById('fej');
+addEventListener('scroll', () => fej.classList.toggle('tapad', scrollY > 40), {passive:true});
+
+const hamb = document.getElementById('hamb'), fiok = document.getElementById('fiok');
+function menuZar(){ fiok.classList.remove('lat'); hamb.classList.remove('on'); hamb.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+hamb.addEventListener('click', () => {
+  const ny = !fiok.classList.contains('lat');
+  fiok.classList.toggle('lat', ny); hamb.classList.toggle('on', ny);
+  hamb.setAttribute('aria-expanded', String(ny));
+  document.body.style.overflow = ny ? 'hidden' : '';
+});
+fiok.querySelectorAll('a').forEach(a => a.addEventListener('click', menuZar));
+addEventListener('keydown', e => { if(e.key === 'Escape') menuZar(); });
+
+const figy = new IntersectionObserver(es => {
+  es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('lat'); figy.unobserve(e.target); } });
+}, {threshold:.13});
+document.querySelectorAll('.fel').forEach(el => figy.observe(el));
+
+document.getElementById('ev').textContent = new Date().getFullYear();
+
+
+/* ---- finom 3D parallax ---- */
+if(!KM && matchMedia('(hover:hover) and (pointer:fine)').matches){
+  const tiltEls=[...document.querySelectorAll('.most-kartya,.rendel-doboz,.lepes')];
+  tiltEls.forEach(el=>{
+    el.addEventListener('pointermove',e=>{
+      const r=el.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      el.style.transform=`perspective(1000px) rotateX(${(-y*5).toFixed(2)}deg) rotateY(${(x*7).toFixed(2)}deg) translateY(-4px)`;
+    });
+    el.addEventListener('pointerleave',()=>el.style.transform='');
+  });
+  addEventListener('pointermove',e=>{
+    const c=document.querySelector('.floral-cloud'); if(!c) return;
+    const x=(e.clientX/innerWidth-.5)*12, y=(e.clientY/innerHeight-.5)*10;
+    c.style.transform=`translate3d(${x}px,${y}px,0) rotate(${x*.08}deg)`;
+  },{passive:true});
+}
+
+</script>
+</body>
+</html>

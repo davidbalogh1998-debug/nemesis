@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Granivel — Egyedi, prémium weboldalak vállalkozásoknak</title>
+<meta name="description" content="Egyedi, gyors és prémium weboldalakat készítünk vállalkozásoknak. Webdesign, fejlesztés, domain, tárhely, céges e-mail, SEO és Google Ads egy helyen.">
+<meta name="author" content="Balogh Dávid — Granivel">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.granivel.hu/">
+
+<!-- Open Graph -->
+<meta property="og:site_name" content="Granivel">
+<meta property="og:title" content="Granivel — Egyedi, prémium weboldalak vállalkozásoknak">
+<meta property="og:description" content="Egyedi, gyors és prémium weboldalakat készítünk vállalkozásoknak.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.granivel.hu/">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:image" content="https://www.granivel.hu/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Granivel — egyedi, prémium weboldalak vállalkozásoknak">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Granivel — Egyedi, prémium weboldalak vállalkozásoknak">
+<meta name="twitter:description" content="Egyedi, gyors és prémium weboldalakat készítünk vállalkozásoknak.">
+<meta name="twitter:image" content="https://www.granivel.hu/assets/og-image.jpg">
+
+<meta name="theme-color" content="#0b0b0c">
+
+<!-- Favicon / ikonok -->
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+
+<!-- Betűtípusok -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+
+<!-- Stílus -->
+<link rel="stylesheet" href="css/styles.css">
+
+<!-- Strukturált adatok -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.granivel.hu/#organization",
+      "name": "Granivel",
+      "url": "https://www.granivel.hu/",
+      "logo": "https://www.granivel.hu/assets/icon-512.png",
+      "image": "https://www.granivel.hu/assets/og-image.jpg",
+      "description": "Egyedi, prémium weboldalak vállalkozásoknak.",
+      "founder": [
+        { "@type": "Person", "name": "Balogh Dávid", "jobTitle": "Alapító" },
+        { "@type": "Person", "name": "Sárközi Balázs", "jobTitle": "Alapító" }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.granivel.hu/#website",
+      "url": "https://www.granivel.hu/",
+      "name": "Granivel",
+      "inLanguage": "hu-HU",
+      "publisher": { "@id": "https://www.granivel.hu/#organization" }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.granivel.hu/#service",
+      "name": "Granivel",
+      "url": "https://www.granivel.hu/",
+      "image": "https://www.granivel.hu/assets/og-image.jpg",
+      "areaServed": "HU",
+      "serviceType": "Webdesign és webfejlesztés",
+      "priceRange": "69900-179900 HUF",
+      "provider": { "@id": "https://www.granivel.hu/#organization" },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Weboldal csomagok",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Start",
+            "price": "69900",
+            "priceCurrency": "HUF",
+            "itemOffered": { "@type": "Service", "name": "Start weboldal csomag" }
+          },
+          {
+            "@type": "Offer",
+            "name": "Business",
+            "price": "99900",
+            "priceCurrency": "HUF",
+            "itemOffered": { "@type": "Service", "name": "Business weboldal csomag" }
+          },
+          {
+            "@type": "Offer",
+            "name": "Prémium",
+            "price": "179900",
+            "priceCurrency": "HUF",
+            "itemOffered": { "@type": "Service", "name": "Prémium weboldal csomag" }
+          }
+        ]
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Konfiguráció és logika -->
+<script src="config.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<div id="gv-root" style="position:relative; background:#0b0b0c; font-family:'Lora',Georgia,serif; color:#efe7db;">
+
+  <div id="gv-loader" style="position:fixed; inset:0; z-index:200; background:#08080a; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:28px; transition:opacity 1s cubic-bezier(.2,.7,.2,1), visibility 1s;">
+    <div style="position:absolute; top:0; left:50%; width:1px; height:100%; background:linear-gradient(180deg,transparent,rgba(182,130,53,.85),transparent); transform-origin:top; animation:gv-beam 1.6s cubic-bezier(.2,.7,.2,1) forwards;"></div>
+    <div style="position:relative; display:flex; flex-direction:column; align-items:center; gap:18px; animation:gv-fade 1.4s .5s both;">
+      <div style="width:64px; height:64px; border:1px solid rgba(182,130,53,.55); transform:rotate(45deg); position:relative;">
+        <div style="position:absolute; inset:11px; border:1px solid rgba(239,231,219,.22);"></div>
+      </div>
+      <div style="font-family:'Cormorant Garamond',serif; font-size:clamp(30px,7vw,52px); letter-spacing:.42em; padding-left:.42em; font-weight:300; color:#f3ece1;">GRANIVEL</div>
+    </div>
+    <p style="max-width:min(88vw,520px); text-align:center; font-size:15px; line-height:1.7; color:rgba(239,231,219,.62); margin:0; animation:gv-fade 1.4s 1.2s both;">Nem weboldalakat készítünk. Digitális benyomásokat tervezünk.</p>
+    <button type="button" data-gv-action="skip-loader" style="position:absolute; bottom:36px; right:28px; min-height:44px; padding:10px 18px; background:transparent; border:1px solid rgba(239,231,219,.2); color:rgba(239,231,219,.6); font-size:12px; letter-spacing:.16em; text-transform:uppercase; cursor:pointer;">Kihagyom</button>
+  </div>
+
+  <header id="gv-nav" style="position:fixed; top:0; left:0; right:0; z-index:120; transition:background .5s, border-color .5s, backdrop-filter .5s; border-bottom:1px solid transparent;">
+    <div style="max-width:1360px; margin:0 auto; padding:16px clamp(18px,4vw,48px); display:flex; align-items:center; gap:24px;">
+      <a href="#kezdolap" style="display:flex; align-items:center; gap:10px; font-family:'Cormorant Garamond',serif; font-size:22px; letter-spacing:.32em; padding-left:.32em; color:#f3ece1; font-weight:400;">
+        <img src="assets/granivel-cimer.png" alt="" width="28" height="28" style="width:28px; height:28px; object-fit:contain; display:block;">
+        GRANIVEL
+      </a>
+      <nav id="gv-desknav" style="margin-left:auto; display:flex; align-items:center; gap:clamp(14px,1.7vw,28px);">
+        <a href="#kezdolap" style="font-size:13.5px; letter-spacing:.06em; color:rgba(239,231,219,.72);">Kezdőlap</a>
+        <a href="#munkaink" style="font-size:13.5px; letter-spacing:.06em; color:rgba(239,231,219,.72);">Munkáink</a>
+        <a href="#miert-mi" style="font-size:13.5px; letter-spacing:.06em; color:rgba(239,231,219,.72);">Miért mi?</a>
+        <a href="#folyamat" style="font-size:13.5px; letter-spacing:.06em; color:rgba(239,231,219,.72);">Folyamat</a>
+        <a href="#csomagok" style="font-size:13.5px; letter-spacing:.06em; color:rgba(239,231,219,.72);">Csomagok</a>
+        <a href="#alapito" style="font-size:13.5px; letter-spacing:.06em; color:rgba(239,231,219,.72);">Alapítók</a>
+        <a href="#kapcsolat" style="font-size:13.5px; letter-spacing:.06em; color:rgba(239,231,219,.72);">Kapcsolat</a>
+        <a href="#kapcsolat" style="min-height:44px; display:inline-flex; align-items:center; padding:0 20px; border:1px solid rgba(182,130,53,.75); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Ingyenes minta</a>
+      </nav>
+      <button type="button" id="gv-burger" data-gv-action="toggle-menu" aria-label="Menü" style="display:none; margin-left:auto; width:48px; height:48px; align-items:center; justify-content:center; background:transparent; border:1px solid rgba(239,231,219,.22); cursor:pointer;">
+        <span style="display:block; width:20px; height:1px; background:#efe7db; box-shadow:0 -6px 0 #efe7db, 0 6px 0 #efe7db;"></span>
+      </button>
+    </div>
+    <div id="gv-mobilenav" style="display:none; background:rgba(8,8,10,.97); border-top:1px solid rgba(239,231,219,.09); padding:8px clamp(18px,4vw,48px) 24px; flex-direction:column;">
+      <a href="#kezdolap" data-gv-action="close-menu" style="padding:14px 0; min-height:48px; display:flex; align-items:center; border-bottom:1px solid rgba(239,231,219,.07); color:#efe7db; font-size:16px;">Kezdőlap</a>
+      <a href="#munkaink" data-gv-action="close-menu" style="padding:14px 0; min-height:48px; display:flex; align-items:center; border-bottom:1px solid rgba(239,231,219,.07); color:#efe7db; font-size:16px;">Munkáink</a>
+      <a href="#miert-mi" data-gv-action="close-menu" style="padding:14px 0; min-height:48px; display:flex; align-items:center; border-bottom:1px solid rgba(239,231,219,.07); color:#efe7db; font-size:16px;">Miért mi?</a>
+      <a href="#folyamat" data-gv-action="close-menu" style="padding:14px 0; min-height:48px; display:flex; align-items:center; border-bottom:1px solid rgba(239,231,219,.07); color:#efe7db; font-size:16px;">Folyamat</a>
+      <a href="#csomagok" data-gv-action="close-menu" style="padding:14px 0; min-height:48px; display:flex; align-items:center; border-bottom:1px solid rgba(239,231,219,.07); color:#efe7db; font-size:16px;">Csomagok</a>
+      <a href="#alapito" data-gv-action="close-menu" style="padding:14px 0; min-height:48px; display:flex; align-items:center; border-bottom:1px solid rgba(239,231,219,.07); color:#efe7db; font-size:16px;">Alapítók</a>
+      <a href="#kapcsolat" data-gv-action="close-menu" style="margin-top:14px; min-height:48px; display:flex; align-items:center; justify-content:center; border:1px solid rgba(182,130,53,.75); color:#e2bd7f; font-size:14px; letter-spacing:.12em; text-transform:uppercase;">Ingyenes minta</a>
+    </div>
+  </header>
+
+  <section id="kezdolap" style="position:relative; min-height:100svh; display:flex; align-items:center; overflow:hidden; padding:120px clamp(18px,4vw,48px) 0;">
+    <canvas id="gv-canvas" aria-hidden="true" style="position:absolute; inset:0; width:100%; height:100%; display:block;"></canvas>
+    <div style="position:absolute; inset:0; background:radial-gradient(120% 90% at 70% 40%, rgba(182,130,53,.10), transparent 55%), linear-gradient(180deg, rgba(8,8,10,.55) 0%, transparent 35%, rgba(8,8,10,.92) 100%); pointer-events:none;"></div>
+    <div style="position:relative; max-width:1360px; margin:0 auto; width:100%; display:grid; grid-template-columns:minmax(0,1fr); gap:40px;">
+      <div style="max-width:880px;">
+        <div data-reveal style="display:flex; align-items:center; gap:14px; margin-bottom:28px;">
+          <span style="width:44px; height:1px; background:rgba(182,130,53,.8); display:block;"></span>
+          <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Egyedi weboldalak</span>
+        </div>
+        <h1 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(38px,6.4vw,86px); line-height:1.03; letter-spacing:-.015em; margin:0 0 26px; color:#f6efe4; text-wrap:pretty;">Weboldalak, amelyek mellett<br style="display:none">nem lehet csak úgy elmenni.</h1>
+        <p data-reveal style="font-family:'Cormorant Garamond',serif; font-size:clamp(19px,2.3vw,29px); line-height:1.4; font-style:italic; color:rgba(239,231,219,.78); margin:0 0 26px; max-width:24ch;">Egyedi digitális élményeket készítünk olyan vállalkozásoknak, amelyek többet akarnak mutatni magukból.</p>
+        <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.62); margin:0 0 38px; max-width:60ch;">A Granivel prémium, egyedi weboldalakat tervez és épít. Nem sablonokban gondolkodunk. Minden vállalkozás számára saját vizuális világot, történetet és működő értékesítési rendszert hozunk létre.</p>
+        <div data-reveal style="display:flex; flex-wrap:wrap; gap:14px;">
+          <a href="#kapcsolat" style="min-height:52px; display:inline-flex; align-items:center; padding:0 30px; border:1px solid #b68235; background:rgba(182,130,53,.08); color:#efd5a6; font-size:14px; letter-spacing:.1em; text-transform:uppercase;">Kérek egy ingyenes mintát</a>
+          <a href="#munkaink" style="min-height:52px; display:inline-flex; align-items:center; padding:0 30px; border:1px solid rgba(239,231,219,.24); color:#efe7db; font-size:14px; letter-spacing:.1em; text-transform:uppercase;">Megnézem a munkákat</a>
+        </div>
+      </div>
+    </div>
+    <div style="position:absolute; left:0; right:0; bottom:0; border-top:1px solid rgba(239,231,219,.1); background:rgba(8,8,10,.5); backdrop-filter:blur(6px);">
+      <div style="max-width:1360px; margin:0 auto; padding:16px clamp(18px,4vw,48px); display:flex; flex-wrap:wrap; gap:10px 34px; align-items:center; justify-content:space-between;">
+        <span style="font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Egyedi tervezés</span>
+        <span style="font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Mobilra optimalizálva</span>
+        <span style="font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Teljes technikai beállítás</span>
+        <span style="font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Személyes kapcsolattartás</span>
+        <span style="font-size:12.5px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Átlátható árak</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="problema" style="position:relative; padding:clamp(90px,12vw,170px) clamp(18px,4vw,48px); border-top:1px solid rgba(239,231,219,.08); background:#0e0d0f;">
+    <div style="max-width:1360px; margin:0 auto;">
+      <div data-reveal style="display:flex; align-items:center; gap:14px; margin-bottom:44px;">
+        <span style="width:44px; height:1px; background:rgba(182,130,53,.8); display:block;"></span>
+        <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Első fejezet — a láthatatlanság</span>
+      </div>
+      <div data-stack="1.05fr .95fr" style="display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(40px,6vw,90px); align-items:start;">
+        <div>
+          <p data-reveal style="font-family:'Cormorant Garamond',serif; font-size:clamp(27px,3.6vw,50px); line-height:1.22; font-weight:300; color:rgba(239,231,219,.42); margin:0 0 22px; letter-spacing:-.01em;">Egy lassú weboldal bizalmat veszít.</p>
+          <p data-reveal style="font-family:'Cormorant Garamond',serif; font-size:clamp(27px,3.6vw,50px); line-height:1.22; font-weight:300; color:rgba(239,231,219,.55); margin:0 0 22px; letter-spacing:-.01em;">Egy sablonos weboldal nem különböztet meg.</p>
+          <p data-reveal style="font-family:'Cormorant Garamond',serif; font-size:clamp(27px,3.6vw,50px); line-height:1.22; font-weight:300; color:rgba(239,231,219,.72); margin:0 0 22px; letter-spacing:-.01em;">Egy zavaros weboldal érdeklődőket veszít.</p>
+          <p data-reveal style="font-family:'Cormorant Garamond',serif; font-size:clamp(27px,3.6vw,50px); line-height:1.22; font-weight:400; color:#f6efe4; margin:0; letter-spacing:-.01em;">Egy elavult weboldal azt sugallja, hogy a vállalkozás is elavult.</p>
+        </div>
+        <div>
+          <div data-reveal style="position:relative; height:clamp(240px,34vw,380px); border:1px solid rgba(239,231,219,.1); overflow:hidden; background:linear-gradient(160deg,#131215,#0a0a0c);">
+            <div style="position:absolute; inset:0; opacity:.5; background-image:repeating-linear-gradient(90deg, rgba(239,231,219,.07) 0 1px, transparent 1px 46px), repeating-linear-gradient(0deg, rgba(239,231,219,.07) 0 1px, transparent 1px 46px);"></div>
+            <div style="position:absolute; left:10%; top:18%; width:46%; height:10px; background:rgba(239,231,219,.16); transform:rotate(-2.4deg);"></div>
+            <div style="position:absolute; left:10%; top:29%; width:66%; height:10px; background:rgba(239,231,219,.1); transform:rotate(1.1deg);"></div>
+            <div style="position:absolute; left:10%; top:40%; width:33%; height:10px; background:rgba(239,231,219,.08); transform:rotate(-1.6deg);"></div>
+            <div style="position:absolute; left:10%; bottom:16%; width:130px; height:38px; border:1px solid rgba(182,130,53,.5); transform:rotate(.8deg);"></div>
+            <div style="position:absolute; left:0; right:0; height:120px; background:linear-gradient(180deg,transparent,rgba(182,130,53,.07),transparent); animation:gv-scan 7s linear infinite;"></div>
+          </div>
+          <p data-reveal style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.55); margin:22px 0 0;">A látogató nyolc másodperc alatt eldönti, hogy komolyan vesz-e egy vállalkozást. Ez a döntés nem a szolgáltatásról szól, hanem arról, ahogy a vállalkozás megjelenik.</p>
+        </div>
+      </div>
+      <div data-reveal style="margin-top:clamp(56px,8vw,110px); padding-top:44px; border-top:1px solid rgba(239,231,219,.1);">
+        <p style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:clamp(24px,3.2vw,44px); line-height:1.32; color:#f6efe4; margin:0; max-width:24ch;">Mi nem egyszerűen szebbé tesszük a weboldalt. Megváltoztatjuk azt, amit az emberek a vállalkozásról gondolnak.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="munkaink" style="position:relative; padding:clamp(80px,10vw,140px) clamp(18px,4vw,48px) 0; border-top:1px solid rgba(239,231,219,.08);">
+    <div style="max-width:1360px; margin:0 auto;">
+      <div data-reveal style="display:flex; align-items:center; gap:14px; margin-bottom:34px;">
+        <span style="width:44px; height:1px; background:rgba(182,130,53,.8); display:block;"></span>
+        <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Második fejezet — a világok</span>
+      </div>
+      <h2 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(34px,5.4vw,72px); line-height:1.06; margin:0 0 24px; color:#f6efe4; max-width:18ch; letter-spacing:-.015em;">Három iparág. Három külön vizuális világ.</h2>
+      <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.6); margin:0 0 12px; max-width:62ch;">Az alábbi oldalak mintaprojektek: valódi budapesti és budakeszi vállalkozásokra szabott demók, amelyeket a Granivel készített annak bemutatására, hogyan néz ki egy iparágra épített, nem sablonos weboldal. Mindegyik megnyitható és végigböngészhető.</p>
+    </div>
+  </section>
+
+  <article hidden style="position:relative; padding:clamp(60px,9vw,120px) clamp(18px,4vw,48px);">
+    <div data-stack=".95fr 1.05fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(34px,5vw,74px); align-items:center;">
+      <div>
+        <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">01</span>
+          <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#8fa06f; border:1px solid rgba(143,160,111,.45); padding:6px 12px;">Virágműhely</span>
+        </div>
+        <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Ágas-bogas virágműhely</h3>
+        <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.66); margin:0 0 18px; max-width:52ch;">Egy virágműhelynek nem egy általános üzleti sablonra van szüksége. Olyan digitális térre, amelyben szinte érezni lehet a papír, a növények és a kézzel kötött csokrok karakterét.</p>
+        <p data-reveal style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.5); margin:0 0 26px; max-width:52ch;">Ezért szerkesztőségi tördelést, herbáriumszerű részleteket és szezonális ritmust építettünk az oldalba: a kínálat nem terméklista, hanem az, ami éppen a műhelyben van. A megrendelés egyetlen hívásra egyszerűsödik.</p>
+        <ul data-reveal style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-wrap:wrap; gap:8px 10px;">
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(143,160,111,.4); padding-bottom:4px;">Természetes, meleg színvilág</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(143,160,111,.4); padding-bottom:4px;">Szerkesztőségi tipográfia</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(143,160,111,.4); padding-bottom:4px;">Lassú, feltáruló mozgás</li>
+        </ul>
+        <a data-reveal href="munkaink/agas-bogas/index.html" target="_blank" rel="noopener" style="min-height:48px; display:inline-flex; align-items:center; gap:12px; padding:0 24px; border:1px solid rgba(182,130,53,.7); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Demó megnyitása <span aria-hidden="true">→</span></a>
+      </div>
+      <div data-reveal style="position:relative;">
+        <div style="border:1px solid rgba(239,231,219,.14); background:#121114; box-shadow:0 40px 80px -40px rgba(0,0,0,.9);">
+          <div style="display:flex; align-items:center; gap:7px; padding:10px 14px; border-bottom:1px solid rgba(239,231,219,.1);">
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.22); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.16); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.12); display:block;"></span>
+            <span style="margin-left:12px; font-size:11px; letter-spacing:.08em; color:rgba(239,231,219,.4);">agas-bogas.demo</span>
+          </div>
+          <div data-preview="1440x1180" style="position:relative; height:clamp(240px,29vw,400px); overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/agas-bogas/index.html" loading="lazy" title="Ágas-bogas virágműhely demó" tabindex="-1" style="position:absolute; top:0; left:0; width:1440px; height:1180px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+        <div style="position:absolute; right:-6px; bottom:-34px; width:148px; height:296px; border:1px solid rgba(239,231,219,.2); border-radius:20px; overflow:hidden; background:#000; box-shadow:0 30px 60px -25px rgba(0,0,0,.95);">
+          <div data-preview="390x780" style="position:relative; width:100%; height:100%; overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/agas-bogas/index.html" loading="lazy" title="Ágas-bogas mobil nézet" tabindex="-1" style="position:absolute; top:0; left:0; width:390px; height:780px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article hidden style="position:relative; padding:clamp(60px,9vw,120px) clamp(18px,4vw,48px); background:#0e0d0f; border-top:1px solid rgba(239,231,219,.07); border-bottom:1px solid rgba(239,231,219,.07);">
+    <div data-stack="1.05fr .95fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(34px,5vw,74px); align-items:center;">
+      <div data-reveal style="position:relative;">
+        <div style="border:1px solid rgba(239,231,219,.14); background:#121114; box-shadow:0 40px 80px -40px rgba(0,0,0,.9);">
+          <div style="display:flex; align-items:center; gap:7px; padding:10px 14px; border-bottom:1px solid rgba(239,231,219,.1);">
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.22); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.16); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.12); display:block;"></span>
+            <span style="margin-left:12px; font-size:11px; letter-spacing:.08em; color:rgba(239,231,219,.4);">power4u.demo</span>
+          </div>
+          <div data-preview="1440x1180" style="position:relative; height:clamp(240px,29vw,400px); overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/power4u/index.html" loading="lazy" title="Power4U villanyszerelő demó" tabindex="-1" style="position:absolute; top:0; left:0; width:1440px; height:1180px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+        <div style="position:absolute; left:-6px; bottom:-34px; width:148px; height:296px; border:1px solid rgba(239,231,219,.2); border-radius:20px; overflow:hidden; background:#000; box-shadow:0 30px 60px -25px rgba(0,0,0,.95);">
+          <div data-preview="390x780" style="position:relative; width:100%; height:100%; overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/power4u/index.html" loading="lazy" title="Power4U mobil nézet" tabindex="-1" style="position:absolute; top:0; left:0; width:390px; height:780px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">02</span>
+          <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#7fa5d8; border:1px solid rgba(127,165,216,.45); padding:6px 12px;">Villanyszerelés</span>
+        </div>
+        <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Power4U villanyszerelő</h3>
+        <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.66); margin:0 0 18px; max-width:52ch;">A villanyszerelésnél a bizalom, a biztonság és a pontosság a legfontosabb. Ezért a digitális világot áramköri motívumokra, műszaki felületekre és irányított fényre építettük.</p>
+        <p data-reveal style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.5); margin:0 0 26px; max-width:52ch;">A szolgáltatások műszaki logikával, nem marketingsorrendben állnak. A hibaelhárítás és az ingyenes felmérés minden képernyőn egy mozdulatra van — mert ezt keresi az, aki éppen áram nélkül maradt.</p>
+        <ul data-reveal style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-wrap:wrap; gap:8px 10px;">
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(127,165,216,.4); padding-bottom:4px;">Hideg, technikai paletta</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(127,165,216,.4); padding-bottom:4px;">Áramköri vonalrendszer</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(127,165,216,.4); padding-bottom:4px;">Azonnali hívás-CTA</li>
+        </ul>
+        <a data-reveal href="munkaink/power4u/index.html" target="_blank" rel="noopener" style="min-height:48px; display:inline-flex; align-items:center; gap:12px; padding:0 24px; border:1px solid rgba(182,130,53,.7); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Demó megnyitása <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+
+  <article hidden style="position:relative; padding:clamp(60px,9vw,120px) clamp(18px,4vw,48px);">
+    <div data-stack=".95fr 1.05fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(34px,5vw,74px); align-items:center;">
+      <div>
+        <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">03</span>
+          <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#d4b46a; border:1px solid rgba(212,180,106,.45); padding:6px 12px;">Szalon &amp; barber</span>
+        </div>
+        <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Fantasy Salon &amp; Barber</h3>
+        <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.66); margin:0 0 18px; max-width:52ch;">Egy prémium szalon weboldala nem lehet hétköznapi. A látogatónak már az első másodpercben éreznie kell az eleganciát, a stílust és a személyre szabott élményt.</p>
+        <p data-reveal style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.5); margin:0 0 26px; max-width:52ch;">Sötét alapra épített, hajszálvékony vonalvezetés, selymes fények és lassú átmenetek. A női fodrászat és a férfi barber két külön hangulatot kap, mégis egyetlen márka marad — az időpontfoglalás pedig végig kéznél van.</p>
+        <ul data-reveal style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-wrap:wrap; gap:8px 10px;">
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(212,180,106,.4); padding-bottom:4px;">Sötét, luxus alaphang</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(212,180,106,.4); padding-bottom:4px;">Divatmagazin-tipográfia</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(212,180,106,.4); padding-bottom:4px;">Filmes átmenetek</li>
+        </ul>
+        <a data-reveal href="munkaink/fantasy-salon/index.html" target="_blank" rel="noopener" style="min-height:48px; display:inline-flex; align-items:center; gap:12px; padding:0 24px; border:1px solid rgba(182,130,53,.7); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Demó megnyitása <span aria-hidden="true">→</span></a>
+      </div>
+      <div data-reveal style="position:relative;">
+        <div style="border:1px solid rgba(239,231,219,.14); background:#121114; box-shadow:0 40px 80px -40px rgba(0,0,0,.9);">
+          <div style="display:flex; align-items:center; gap:7px; padding:10px 14px; border-bottom:1px solid rgba(239,231,219,.1);">
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.22); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.16); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.12); display:block;"></span>
+            <span style="margin-left:12px; font-size:11px; letter-spacing:.08em; color:rgba(239,231,219,.4);">fantasy-salon.demo</span>
+          </div>
+          <div data-preview="1440x1180" style="position:relative; height:clamp(240px,29vw,400px); overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/fantasy-salon/index.html" loading="lazy" title="Fantasy Salon and Barber demó" tabindex="-1" style="position:absolute; top:0; left:0; width:1440px; height:1180px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+        <div style="position:absolute; right:-6px; bottom:-34px; width:148px; height:296px; border:1px solid rgba(239,231,219,.2); border-radius:20px; overflow:hidden; background:#000; box-shadow:0 30px 60px -25px rgba(0,0,0,.95);">
+          <div data-preview="390x780" style="position:relative; width:100%; height:100%; overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/fantasy-salon/index.html" loading="lazy" title="Fantasy Salon mobil nézet" tabindex="-1" style="position:absolute; top:0; left:0; width:390px; height:780px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article style="position:relative; padding:clamp(60px,9vw,120px) clamp(18px,4vw,48px); background:#0e0d0f; border-top:1px solid rgba(239,231,219,.07); border-bottom:1px solid rgba(239,231,219,.07);">
+    <div data-stack="1.05fr .95fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(34px,5vw,74px); align-items:center;">
+      <div data-reveal style="position:relative;">
+        <div style="border:1px solid rgba(239,231,219,.14); background:#121114; box-shadow:0 40px 80px -40px rgba(0,0,0,.9);">
+          <div style="display:flex; align-items:center; gap:7px; padding:10px 14px; border-bottom:1px solid rgba(239,231,219,.1);">
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.22); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.16); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.12); display:block;"></span>
+            <span style="margin-left:12px; font-size:11px; letter-spacing:.08em; color:rgba(239,231,219,.4);">allatorvos.demo</span>
+          </div>
+          <div data-preview="1440x1180" style="position:relative; height:clamp(240px,29vw,400px); overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/allatorvos/index.html" loading="lazy" title="Állatorvosi rendelő demó" tabindex="-1" style="position:absolute; top:0; left:0; width:1440px; height:1180px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+        <div style="position:absolute; left:-6px; bottom:-34px; width:148px; height:296px; border:1px solid rgba(239,231,219,.2); border-radius:20px; overflow:hidden; background:#000; box-shadow:0 30px 60px -25px rgba(0,0,0,.95);">
+          <div data-preview="390x780" style="position:relative; width:100%; height:100%; overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/allatorvos/index.html" loading="lazy" title="Állatorvosi rendelő mobil nézet" tabindex="-1" style="position:absolute; top:0; left:0; width:390px; height:780px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">01</span>
+          <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#dda98a; border:1px solid rgba(221,169,138,.45); padding:6px 12px;">Állatorvos</span>
+        </div>
+        <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Állatorvosi rendelő, Pesthidegkút</h3>
+        <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.66); margin:0 0 18px; max-width:52ch;">Egy állatorvosi weboldal elsődleges feladata nem a látványosság, hanem a megnyugtatás. A látogató azt szeretné érezni, hogy kedvence jó kezekbe kerül.</p>
+        <p data-reveal style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.5); margin:0 0 26px; max-width:52ch;">Meleg tónusok, lassú, lélegző mozgás, nagy sortávolság. A sürgős esetek hívószáma minden nézetben rögzített, mert az ideges gazdi nem böngészik — keres.</p>
+        <ul data-reveal style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-wrap:wrap; gap:8px 10px;">
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(221,169,138,.4); padding-bottom:4px;">Meleg, nyugtató paletta</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(221,169,138,.4); padding-bottom:4px;">Lélegző mikroanimációk</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(221,169,138,.4); padding-bottom:4px;">Rögzített sürgősségi sáv</li>
+        </ul>
+        <a data-reveal href="munkaink/allatorvos/index.html" target="_blank" rel="noopener" style="min-height:48px; display:inline-flex; align-items:center; gap:12px; padding:0 24px; border:1px solid rgba(182,130,53,.7); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Demó megnyitása <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+
+  <article style="position:relative; padding:clamp(60px,9vw,120px) clamp(18px,4vw,48px);">
+    <div data-stack=".95fr 1.05fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(34px,5vw,74px); align-items:center;">
+      <div>
+        <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">02</span>
+          <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#e0855f; border:1px solid rgba(224,133,95,.45); padding:6px 12px;">Vendéglátás</span>
+        </div>
+        <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Hűvösvölgyi lángosos</h3>
+        <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.66); margin:0 0 18px; max-width:52ch;">Egy ikonikus helyi vendéglátóhely esetében a weboldalnak meg kell őriznie a hely közvetlenségét, miközben modern és könnyen használható marad.</p>
+        <p data-reveal style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.5); margin:0 0 26px; max-width:52ch;">Zománctábla-tipográfia, festett feliratok, étvágygerjesztő kontrasztok — a hangulat a büfé sajátja. Az árak és a nyitvatartás viszont a legelső képernyőn olvashatók, mert a Gyermekvasút végállomásán ez a két kérdés van.</p>
+        <ul data-reveal style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-wrap:wrap; gap:8px 10px;">
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(224,133,95,.4); padding-bottom:4px;">Zománctábla-motívumok</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(224,133,95,.4); padding-bottom:4px;">Étlap-logikájú szerkezet</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(224,133,95,.4); padding-bottom:4px;">Mobil-első használat</li>
+        </ul>
+        <a data-reveal href="munkaink/langosos/index.html" target="_blank" rel="noopener" style="min-height:48px; display:inline-flex; align-items:center; gap:12px; padding:0 24px; border:1px solid rgba(182,130,53,.7); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Demó megnyitása <span aria-hidden="true">→</span></a>
+      </div>
+      <div data-reveal style="position:relative;">
+        <div style="border:1px solid rgba(239,231,219,.14); background:#121114; box-shadow:0 40px 80px -40px rgba(0,0,0,.9);">
+          <div style="display:flex; align-items:center; gap:7px; padding:10px 14px; border-bottom:1px solid rgba(239,231,219,.1);">
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.22); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.16); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.12); display:block;"></span>
+            <span style="margin-left:12px; font-size:11px; letter-spacing:.08em; color:rgba(239,231,219,.4);">langosos.demo</span>
+          </div>
+          <div data-preview="1440x1180" style="position:relative; height:clamp(240px,29vw,400px); overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/langosos/index.html" loading="lazy" title="Hűvösvölgyi lángosos demó" tabindex="-1" style="position:absolute; top:0; left:0; width:1440px; height:1180px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+        <div style="position:absolute; right:-6px; bottom:-34px; width:148px; height:296px; border:1px solid rgba(239,231,219,.2); border-radius:20px; overflow:hidden; background:#000; box-shadow:0 30px 60px -25px rgba(0,0,0,.95);">
+          <div data-preview="390x780" style="position:relative; width:100%; height:100%; overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/langosos/index.html" loading="lazy" title="Lángosos mobil nézet" tabindex="-1" style="position:absolute; top:0; left:0; width:390px; height:780px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article hidden style="position:relative; padding:clamp(60px,9vw,120px) clamp(18px,4vw,48px); background:#0e0d0f; border-top:1px solid rgba(239,231,219,.07); border-bottom:1px solid rgba(239,231,219,.07);">
+    <div data-stack="1.05fr .95fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(34px,5vw,74px); align-items:center;">
+      <div data-reveal style="position:relative;">
+        <div style="border:1px solid rgba(239,231,219,.14); background:#121114; box-shadow:0 40px 80px -40px rgba(0,0,0,.9);">
+          <div style="display:flex; align-items:center; gap:7px; padding:10px 14px; border-bottom:1px solid rgba(239,231,219,.1);">
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.22); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.16); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.12); display:block;"></span>
+            <span style="margin-left:12px; font-size:11px; letter-spacing:.08em; color:rgba(239,231,219,.4);">bege-asztalos.demo</span>
+          </div>
+          <div data-preview="1440x1180" style="position:relative; height:clamp(240px,29vw,400px); overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/bege-asztalos/index.html" loading="lazy" title="Bege és Társa asztalosműhely demó" tabindex="-1" style="position:absolute; top:0; left:0; width:1440px; height:1180px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+        <div style="position:absolute; left:-6px; bottom:-34px; width:148px; height:296px; border:1px solid rgba(239,231,219,.2); border-radius:20px; overflow:hidden; background:#000; box-shadow:0 30px 60px -25px rgba(0,0,0,.95);">
+          <div data-preview="390x780" style="position:relative; width:100%; height:100%; overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/bege-asztalos/index.html" loading="lazy" title="Bege és Társa mobil nézet" tabindex="-1" style="position:absolute; top:0; left:0; width:390px; height:780px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">06</span>
+          <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#c39a6b; border:1px solid rgba(195,154,107,.45); padding:6px 12px;">Asztalosműhely</span>
+        </div>
+        <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Bege és Társa asztalosműhely</h3>
+        <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.66); margin:0 0 18px; max-width:52ch;">Az asztalosmunka a részletekről, az anyagismeretről és a pontosságról szól. A weboldal vizuális rendszere ezért a fa erezetéből, az illesztésekből és a műhelyrajzokból épül fel.</p>
+        <p data-reveal style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.5); margin:0 0 26px; max-width:52ch;">A munkák nem galériaként, hanem méret és anyag szerint jelennek meg — így az érdeklődő azt látja, amit valójában rendel. Az árajánlatkérés a műhely tempójához igazodik: néhány kérdés, semmi felesleges.</p>
+        <ul data-reveal style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-wrap:wrap; gap:8px 10px;">
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(195,154,107,.4); padding-bottom:4px;">Faerezet és anyagtextúrák</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(195,154,107,.4); padding-bottom:4px;">Műszaki rajz-részletek</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(195,154,107,.4); padding-bottom:4px;">Illesztésszerű animációk</li>
+        </ul>
+        <a data-reveal href="munkaink/bege-asztalos/index.html" target="_blank" rel="noopener" style="min-height:48px; display:inline-flex; align-items:center; gap:12px; padding:0 24px; border:1px solid rgba(182,130,53,.7); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Demó megnyitása <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+
+  <article hidden style="position:relative; padding:clamp(60px,9vw,120px) clamp(18px,4vw,48px);">
+    <div data-stack=".95fr 1.05fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(34px,5vw,74px); align-items:center;">
+      <div>
+        <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">07</span>
+          <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#8fb4c9; border:1px solid rgba(143,180,201,.45); padding:6px 12px;">Autószerviz</span>
+        </div>
+        <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Mal-Car autószerviz</h3>
+        <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.66); margin:0 0 18px; max-width:52ch;">Egy autószerviz esetében az ügyfél elsősorban átláthatóságot és megbízhatóságot keres. Ezért a dizájn a pontos diagnosztikát, a világos kommunikációt és a technikai precizitást hangsúlyozza.</p>
+        <p data-reveal style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.5); margin:0 0 26px; max-width:52ch;">Műszerfal- és blueprint-motívumok, tiszta rácsszerkezet, félreérthetetlen szolgáltatásnevek. A hangnem végig őszinte: a látogató azt olvassa, mit néznek meg, mennyiért, és mikor kapja vissza az autót.</p>
+        <ul data-reveal style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-wrap:wrap; gap:8px 10px;">
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(143,180,201,.4); padding-bottom:4px;">Blueprint-rács</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(143,180,201,.4); padding-bottom:4px;">Diagnosztikai adatnyelv</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(143,180,201,.4); padding-bottom:4px;">Időpontkérés két lépésben</li>
+        </ul>
+        <a data-reveal href="munkaink/malcar/index.html" target="_blank" rel="noopener" style="min-height:48px; display:inline-flex; align-items:center; gap:12px; padding:0 24px; border:1px solid rgba(182,130,53,.7); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Demó megnyitása <span aria-hidden="true">→</span></a>
+      </div>
+      <div data-reveal style="position:relative;">
+        <div style="border:1px solid rgba(239,231,219,.14); background:#121114; box-shadow:0 40px 80px -40px rgba(0,0,0,.9);">
+          <div style="display:flex; align-items:center; gap:7px; padding:10px 14px; border-bottom:1px solid rgba(239,231,219,.1);">
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.22); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.16); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.12); display:block;"></span>
+            <span style="margin-left:12px; font-size:11px; letter-spacing:.08em; color:rgba(239,231,219,.4);">mal-car.demo</span>
+          </div>
+          <div data-preview="1440x1180" style="position:relative; height:clamp(240px,29vw,400px); overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/malcar/index.html" loading="lazy" title="Mal-Car autószerviz demó" tabindex="-1" style="position:absolute; top:0; left:0; width:1440px; height:1180px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+        <div style="position:absolute; right:-6px; bottom:-34px; width:148px; height:296px; border:1px solid rgba(239,231,219,.2); border-radius:20px; overflow:hidden; background:#000; box-shadow:0 30px 60px -25px rgba(0,0,0,.95);">
+          <div data-preview="390x780" style="position:relative; width:100%; height:100%; overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/malcar/index.html" loading="lazy" title="Mal-Car mobil nézet" tabindex="-1" style="position:absolute; top:0; left:0; width:390px; height:780px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article style="position:relative; padding:clamp(60px,9vw,120px) clamp(18px,4vw,48px) clamp(80px,10vw,150px); background:#0e0d0f; border-top:1px solid rgba(239,231,219,.07);">
+    <div data-stack="1.05fr .95fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:1.05fr .95fr; gap:clamp(34px,5vw,74px); align-items:center;">
+      <div data-reveal style="position:relative;">
+        <div style="border:1px solid rgba(239,231,219,.14); background:#121114; box-shadow:0 40px 80px -40px rgba(0,0,0,.9);">
+          <div style="display:flex; align-items:center; gap:7px; padding:10px 14px; border-bottom:1px solid rgba(239,231,219,.1);">
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.22); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.16); display:block;"></span>
+            <span style="width:8px; height:8px; border-radius:50%; background:rgba(239,231,219,.12); display:block;"></span>
+            <span style="margin-left:12px; font-size:11px; letter-spacing:.08em; color:rgba(239,231,219,.4);">boka-tetofedo.demo</span>
+          </div>
+          <div data-preview="1440x1180" style="position:relative; height:clamp(240px,29vw,400px); overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/boka-tetofedo/index.html" loading="lazy" title="Boka Zoltán tetőfedő demó" tabindex="-1" style="position:absolute; top:0; left:0; width:1440px; height:1180px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+        <div style="position:absolute; left:-6px; bottom:-34px; width:148px; height:296px; border:1px solid rgba(239,231,219,.2); border-radius:20px; overflow:hidden; background:#000; box-shadow:0 30px 60px -25px rgba(0,0,0,.95);">
+          <div data-preview="390x780" style="position:relative; width:100%; height:100%; overflow:hidden; background:#0a0908;">
+            <iframe src="munkaink/boka-tetofedo/index.html" loading="lazy" title="Boka Zoltán mobil nézet" tabindex="-1" style="position:absolute; top:0; left:0; width:390px; height:780px; border:0; transform-origin:top left; pointer-events:none;"></iframe>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">03</span>
+          <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#a99a86; border:1px solid rgba(169,154,134,.45); padding:6px 12px;">Tetőfedés</span>
+        </div>
+        <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Boka Zoltán tetőfedő</h3>
+        <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.66); margin:0 0 18px; max-width:52ch;">Egy tetőfedő weboldalának azt kell sugallnia, hogy a munka stabil, átlátható és hosszú távra készül. A vizuális rendszer ezért az anyagokra, szerkezeti rétegekre és határozott geometriára épül.</p>
+        <p data-reveal style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.5); margin:0 0 26px; max-width:52ch;">Erős, ferde síkok, rétegződő felületek, súlyos tipográfia. A beázás-elhárítás külön belépési pont, mert az a sürgős eset — az írásos árajánlat ígérete pedig végig ott van a szem előtt.</p>
+        <ul data-reveal style="list-style:none; padding:0; margin:0 0 28px; display:flex; flex-wrap:wrap; gap:8px 10px;">
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(169,154,134,.4); padding-bottom:4px;">Tetősík-geometria</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(169,154,134,.4); padding-bottom:4px;">Rétegzett anyagfelületek</li>
+          <li style="font-size:12.5px; letter-spacing:.08em; color:rgba(239,231,219,.55); border-bottom:1px solid rgba(169,154,134,.4); padding-bottom:4px;">Sürgősségi belépési pont</li>
+        </ul>
+        <a data-reveal href="munkaink/boka-tetofedo/index.html" target="_blank" rel="noopener" style="min-height:48px; display:inline-flex; align-items:center; gap:12px; padding:0 24px; border:1px solid rgba(182,130,53,.7); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Demó megnyitása <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </article>
+
+  <section id="miert-mi" style="position:relative; padding:clamp(90px,12vw,170px) clamp(18px,4vw,48px); border-top:1px solid rgba(239,231,219,.08);">
+    <div style="max-width:1360px; margin:0 auto;">
+      <div data-reveal style="display:flex; align-items:center; gap:14px; margin-bottom:34px;">
+        <span style="width:44px; height:1px; background:rgba(182,130,53,.8); display:block;"></span>
+        <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Harmadik fejezet — a különbség</span>
+      </div>
+      <h2 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(34px,5.4vw,72px); line-height:1.06; margin:0 0 58px; color:#f6efe4; max-width:16ch; letter-spacing:-.015em;">Nem ugyanazt az oldalt adjuk el mindenkinek.</h2>
+      <div data-stack="repeat(3,minmax(0,1fr))" style="display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1px; background:rgba(239,231,219,.1); border:1px solid rgba(239,231,219,.1);">
+        <div data-reveal style="background:#0b0b0c; padding:clamp(26px,3vw,42px);">
+          <span style="display:block; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:rgba(226,189,127,.75); margin-bottom:16px;">01</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0 0 12px; color:#f6efe4;">Egyedi kreatív irány</h3>
+          <p style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.58); margin:0;">Minden projektet az adott vállalkozás, célközönség és iparág alapján tervezünk meg.</p>
+        </div>
+        <div data-reveal style="background:#0b0b0c; padding:clamp(26px,3vw,42px);">
+          <span style="display:block; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:rgba(226,189,127,.75); margin-bottom:16px;">02</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0 0 12px; color:#f6efe4;">Nem sablonból dolgozunk</h3>
+          <p style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.58); margin:0;">Nem cseréljük ki ugyanabban a sablonban a logót és a színeket. Saját vizuális rendszert építünk.</p>
+        </div>
+        <div data-reveal style="background:#0b0b0c; padding:clamp(26px,3vw,42px);">
+          <span style="display:block; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:rgba(226,189,127,.75); margin-bottom:16px;">03</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0 0 12px; color:#f6efe4;">Üzleti célokra tervezünk</h3>
+          <p style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.58); margin:0;">A weboldalnak nemcsak szépnek kell lennie. Érdeklődőket, hívásokat és ajánlatkéréseket kell generálnia.</p>
+        </div>
+        <div data-reveal style="background:#0b0b0c; padding:clamp(26px,3vw,42px);">
+          <span style="display:block; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:rgba(226,189,127,.75); margin-bottom:16px;">04</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0 0 12px; color:#f6efe4;">Mindent beállítunk</h3>
+          <p style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.58); margin:0;">Igény esetén segítünk a domain, tárhely, céges e-mail, keresőoptimalizálás és hirdetések beállításában.</p>
+        </div>
+        <div data-reveal style="background:#0b0b0c; padding:clamp(26px,3vw,42px);">
+          <span style="display:block; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:rgba(226,189,127,.75); margin-bottom:16px;">05</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0 0 12px; color:#f6efe4;">Személyes együttműködés</h3>
+          <p style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.58); margin:0;">Az ügyfél nem egy névtelen rendszerrel kommunikál. A projekt során közvetlen kapcsolatot és érthető tájékoztatást kap.</p>
+        </div>
+        <div data-reveal style="background:#0b0b0c; padding:clamp(26px,3vw,42px);">
+          <span style="display:block; font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:rgba(226,189,127,.75); margin-bottom:16px;">06</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0 0 12px; color:#f6efe4;">Mobilon is prémium</h3>
+          <p style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.58); margin:0;">Nem csak az asztali verziót tervezzük meg. A mobilélmény ugyanolyan fontos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="folyamat" style="position:relative; padding:clamp(90px,12vw,170px) clamp(18px,4vw,48px); background:#0e0d0f; border-top:1px solid rgba(239,231,219,.08);">
+    <div style="max-width:1100px; margin:0 auto;">
+      <div data-reveal style="display:flex; align-items:center; gap:14px; margin-bottom:34px;">
+        <span style="width:44px; height:1px; background:rgba(182,130,53,.8); display:block;"></span>
+        <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Negyedik fejezet — az út</span>
+      </div>
+      <h2 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(34px,5.4vw,72px); line-height:1.06; margin:0 0 64px; color:#f6efe4; max-width:16ch; letter-spacing:-.015em;">Az első beszélgetéstől az indulásig.</h2>
+      <div style="position:relative; padding-left:clamp(34px,6vw,72px);">
+        <div style="position:absolute; left:clamp(6px,1.4vw,17px); top:6px; bottom:6px; width:1px; background:rgba(239,231,219,.13);"></div>
+        <div id="gv-progress" style="position:absolute; left:clamp(6px,1.4vw,17px); top:6px; width:1px; height:0; background:linear-gradient(180deg,#b68235,#e2bd7f); transition:height .25s linear;"></div>
+        <div data-reveal data-step style="position:relative; padding-bottom:clamp(38px,5vw,58px);">
+          <span data-dot style="position:absolute; left:calc(clamp(6px,1.4vw,17px) - clamp(34px,6vw,72px) - 4px); top:8px; width:9px; height:9px; border-radius:50%; background:#0e0d0f; border:1px solid rgba(182,130,53,.7); display:block; transition:background .4s, box-shadow .4s;"></span>
+          <span style="display:block; font-family:'Cormorant Garamond',serif; font-size:15px; letter-spacing:.2em; color:rgba(226,189,127,.85); font-variant-numeric:tabular-nums; margin-bottom:8px;">01</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(24px,3vw,38px); margin:0 0 10px; color:#f6efe4;">Megismerjük a vállalkozást</h3>
+          <p style="font-size:15.5px; line-height:1.85; color:rgba(239,231,219,.58); margin:0; max-width:60ch;">Megértjük a szolgáltatást, a célközönséget, a versenytársakat és az üzleti célokat.</p>
+        </div>
+        <div data-reveal data-step style="position:relative; padding-bottom:clamp(38px,5vw,58px);">
+          <span data-dot style="position:absolute; left:calc(clamp(6px,1.4vw,17px) - clamp(34px,6vw,72px) - 4px); top:8px; width:9px; height:9px; border-radius:50%; background:#0e0d0f; border:1px solid rgba(182,130,53,.7); display:block; transition:background .4s, box-shadow .4s;"></span>
+          <span style="display:block; font-family:'Cormorant Garamond',serif; font-size:15px; letter-spacing:.2em; color:rgba(226,189,127,.85); font-variant-numeric:tabular-nums; margin-bottom:8px;">02</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(24px,3vw,38px); margin:0 0 10px; color:#f6efe4;">Kialakítjuk az irányt</h3>
+          <p style="font-size:15.5px; line-height:1.85; color:rgba(239,231,219,.58); margin:0; max-width:60ch;">Meghatározzuk a weboldal stílusát, hangulatát, színeit, tipográfiáját és történetét.</p>
+        </div>
+        <div data-reveal data-step style="position:relative; padding-bottom:clamp(38px,5vw,58px);">
+          <span data-dot style="position:absolute; left:calc(clamp(6px,1.4vw,17px) - clamp(34px,6vw,72px) - 4px); top:8px; width:9px; height:9px; border-radius:50%; background:#0e0d0f; border:1px solid rgba(182,130,53,.7); display:block; transition:background .4s, box-shadow .4s;"></span>
+          <span style="display:block; font-family:'Cormorant Garamond',serif; font-size:15px; letter-spacing:.2em; color:rgba(226,189,127,.85); font-variant-numeric:tabular-nums; margin-bottom:8px;">03</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(24px,3vw,38px); margin:0 0 10px; color:#f6efe4;">Elkészítjük a látványt</h3>
+          <p style="font-size:15.5px; line-height:1.85; color:rgba(239,231,219,.58); margin:0; max-width:60ch;">Felépítjük az egyedi felületet, az animációkat és a teljes felhasználói élményt.</p>
+        </div>
+        <div data-reveal data-step style="position:relative; padding-bottom:clamp(38px,5vw,58px);">
+          <span data-dot style="position:absolute; left:calc(clamp(6px,1.4vw,17px) - clamp(34px,6vw,72px) - 4px); top:8px; width:9px; height:9px; border-radius:50%; background:#0e0d0f; border:1px solid rgba(182,130,53,.7); display:block; transition:background .4s, box-shadow .4s;"></span>
+          <span style="display:block; font-family:'Cormorant Garamond',serif; font-size:15px; letter-spacing:.2em; color:rgba(226,189,127,.85); font-variant-numeric:tabular-nums; margin-bottom:8px;">04</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(24px,3vw,38px); margin:0 0 10px; color:#f6efe4;">Fejlesztünk és optimalizálunk</h3>
+          <p style="font-size:15.5px; line-height:1.85; color:rgba(239,231,219,.58); margin:0; max-width:60ch;">Elkészítjük a gyors, reszponzív és technikailag stabil weboldalt.</p>
+        </div>
+        <div data-reveal data-step style="position:relative; padding-bottom:clamp(38px,5vw,58px);">
+          <span data-dot style="position:absolute; left:calc(clamp(6px,1.4vw,17px) - clamp(34px,6vw,72px) - 4px); top:8px; width:9px; height:9px; border-radius:50%; background:#0e0d0f; border:1px solid rgba(182,130,53,.7); display:block; transition:background .4s, box-shadow .4s;"></span>
+          <span style="display:block; font-family:'Cormorant Garamond',serif; font-size:15px; letter-spacing:.2em; color:rgba(226,189,127,.85); font-variant-numeric:tabular-nums; margin-bottom:8px;">05</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(24px,3vw,38px); margin:0 0 10px; color:#f6efe4;">Beállítunk mindent</h3>
+          <p style="font-size:15.5px; line-height:1.85; color:rgba(239,231,219,.58); margin:0; max-width:60ch;">Csomagtól függően segítünk a domain, tárhely, céges e-mail és SEO beállításában.</p>
+        </div>
+        <div data-reveal data-step style="position:relative;">
+          <span data-dot style="position:absolute; left:calc(clamp(6px,1.4vw,17px) - clamp(34px,6vw,72px) - 4px); top:8px; width:9px; height:9px; border-radius:50%; background:#0e0d0f; border:1px solid rgba(182,130,53,.7); display:block; transition:background .4s, box-shadow .4s;"></span>
+          <span style="display:block; font-family:'Cormorant Garamond',serif; font-size:15px; letter-spacing:.2em; color:rgba(226,189,127,.85); font-variant-numeric:tabular-nums; margin-bottom:8px;">06</span>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(24px,3vw,38px); margin:0 0 10px; color:#f6efe4;">Elindítjuk az oldalt</h3>
+          <p style="font-size:15.5px; line-height:1.85; color:rgba(239,231,219,.58); margin:0; max-width:60ch;">Az ellenőrzések után publikáljuk a weboldalt, és szükség esetén karbantartást is biztosítunk.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="csomagok" style="position:relative; padding:clamp(90px,12vw,170px) clamp(18px,4vw,48px); border-top:1px solid rgba(239,231,219,.08);">
+    <div style="max-width:1360px; margin:0 auto;">
+      <div data-reveal style="display:flex; align-items:center; gap:14px; margin-bottom:34px;">
+        <span style="width:44px; height:1px; background:rgba(182,130,53,.8); display:block;"></span>
+        <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Ötödik fejezet — a csomagok</span>
+      </div>
+      <h2 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(34px,5.4vw,72px); line-height:1.06; margin:0 0 20px; color:#f6efe4; max-width:16ch; letter-spacing:-.015em;">Három belépési pont, egy színvonal.</h2>
+      <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.6); margin:0 0 56px; max-width:58ch;">A csomagok kiindulópontok. Az árak a projekt pontos tartalmától — az oldalak számától, a funkcióktól és a szükséges technikai beállításoktól — függően változhatnak.</p>
+
+      <div data-stack="repeat(3,minmax(0,1fr))" style="display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(18px,2vw,28px); align-items:stretch;">
+        <div data-reveal style="border:1px solid rgba(239,231,219,.14); padding:clamp(28px,3vw,42px); display:flex; flex-direction:column; background:#0b0b0c;">
+          <span style="font-size:12px; letter-spacing:.26em; text-transform:uppercase; color:rgba(239,231,219,.6);">Start</span>
+          <div style="margin:22px 0 6px; font-family:'Cormorant Garamond',serif; font-size:clamp(38px,4.6vw,56px); line-height:1; color:#f6efe4; font-variant-numeric:tabular-nums;">69 900 Ft</div>
+          <p style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.58); margin:14px 0 26px;">Azoknak, akiknek egy letisztult, professzionális online jelenlétre van szükségük.</p>
+          <ul style="list-style:none; padding:0; margin:0 0 30px; display:flex; flex-direction:column; gap:11px; border-top:1px solid rgba(239,231,219,.1); padding-top:22px;">
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">1–3 oldalas weboldal</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Mobilbarát kialakítás</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Kapcsolatfelvételi űrlap</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Alapvető technikai beállítások</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Gyors és átlátható felépítés</li>
+          </ul>
+          <button type="button" data-package="Start" data-gv-action="pick-package" style="margin-top:auto; min-height:50px; background:transparent; border:1px solid rgba(239,231,219,.28); color:#efe7db; font-size:13px; letter-spacing:.12em; text-transform:uppercase; cursor:pointer; transition:border-color .3s, color .3s;" class="gv-hv-outline">Start csomagot kérek</button>
+        </div>
+
+        <div data-reveal style="border:1px solid rgba(182,130,53,.55); padding:clamp(28px,3vw,42px); display:flex; flex-direction:column; background:linear-gradient(180deg, rgba(182,130,53,.07), rgba(11,11,12,0) 55%); position:relative;">
+          <span style="position:absolute; top:-1px; right:-1px; background:rgba(182,130,53,.16); border:1px solid rgba(182,130,53,.55); color:#efd5a6; font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; padding:7px 12px;">Legnépszerűbb választás</span>
+          <span style="font-size:12px; letter-spacing:.26em; text-transform:uppercase; color:rgba(226,189,127,.9);">Business</span>
+          <div style="margin:22px 0 6px; font-family:'Cormorant Garamond',serif; font-size:clamp(38px,4.6vw,56px); line-height:1; color:#f6efe4; font-variant-numeric:tabular-nums;">99 900 Ft</div>
+          <p style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.62); margin:14px 0 26px;">Azoknak a vállalkozásoknak, amelyek teljesebb, komolyabb és üzletileg erősebb weboldalt szeretnének.</p>
+          <ul style="list-style:none; padding:0; margin:0 0 30px; display:flex; flex-direction:column; gap:11px; border-top:1px solid rgba(182,130,53,.28); padding-top:22px;">
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.78);">4–6 oldalas weboldal</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.78);">Mobilbarát kialakítás</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.78);">Kapcsolatfelvételi űrlap</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.78);">Céges e-mail beállítása</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.78);">Domain beállítása</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.78);">Tárhely beállítása</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.78);">Alap SEO</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.78);">Átgondolt szolgáltatásbemutatás</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.78);">Erősebb konverziós felépítés</li>
+          </ul>
+          <button type="button" data-package="Business" data-gv-action="pick-package" style="margin-top:auto; min-height:50px; background:rgba(182,130,53,.12); border:1px solid #b68235; color:#efd5a6; font-size:13px; letter-spacing:.12em; text-transform:uppercase; cursor:pointer; transition:background .3s;" class="gv-hv-fill">Business csomagot kérek</button>
+        </div>
+
+        <div data-reveal style="border:1px solid rgba(239,231,219,.14); padding:clamp(28px,3vw,42px); display:flex; flex-direction:column; background:#0b0b0c;">
+          <span style="font-size:12px; letter-spacing:.26em; text-transform:uppercase; color:rgba(239,231,219,.6);">Prémium</span>
+          <div style="margin:22px 0 6px; font-family:'Cormorant Garamond',serif; font-size:clamp(38px,4.6vw,56px); line-height:1; color:#f6efe4; font-variant-numeric:tabular-nums;">179 900 Ft</div>
+          <p style="font-size:15px; line-height:1.8; color:rgba(239,231,219,.58); margin:14px 0 26px;">Azoknak, akik valóban egyedi és látványos digitális megjelenést szeretnének.</p>
+          <ul style="list-style:none; padding:0; margin:0 0 30px; display:flex; flex-direction:column; gap:11px; border-top:1px solid rgba(239,231,219,.1); padding-top:22px;">
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Teljesen egyedi dizájn</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Prémium animációk</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Egyedi vizuális koncepció</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Részletesebb felhasználói élmény</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Domain, tárhely, céges e-mail beállítása</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Alap SEO és mobiloptimalizálás</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Egyedi interakciók</li>
+            <li style="font-size:14.5px; line-height:1.6; color:rgba(239,231,219,.72);">Teljes indulási segítség</li>
+          </ul>
+          <button type="button" data-package="Prémium" data-gv-action="pick-package" style="margin-top:auto; min-height:50px; background:transparent; border:1px solid rgba(239,231,219,.28); color:#efe7db; font-size:13px; letter-spacing:.12em; text-transform:uppercase; cursor:pointer; transition:border-color .3s, color .3s;" class="gv-hv-outline">Prémium csomagot kérek</button>
+        </div>
+      </div>
+
+      <p data-reveal style="margin:26px 0 0; font-size:13.5px; line-height:1.8; color:rgba(239,231,219,.45);">Az árak tájékoztató jellegűek, és a projekt pontos tartalmától függően változhatnak. A pontos ajánlatot a beszélgetés után, írásban küldjük.</p>
+    </div>
+  </section>
+
+  <section id="kiegeszitok" style="position:relative; padding:clamp(70px,9vw,130px) clamp(18px,4vw,48px); background:#0e0d0f; border-top:1px solid rgba(239,231,219,.08);">
+    <div style="max-width:1360px; margin:0 auto;">
+      <h2 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(28px,4vw,52px); line-height:1.1; margin:0 0 40px; color:#f6efe4;">Kiegészítő szolgáltatások</h2>
+      <div data-stack="repeat(2,minmax(0,1fr))" style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1px; background:rgba(239,231,219,.1); border:1px solid rgba(239,231,219,.1);">
+        <div data-reveal style="background:#0e0d0f; padding:clamp(26px,3vw,40px); display:flex; flex-direction:column; gap:16px;">
+          <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+            <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0; color:#f6efe4;">Karbantartás</h3>
+            <span style="font-size:15px; color:#e2bd7f; font-variant-numeric:tabular-nums;">10 000 Ft/hó</span>
+          </div>
+          <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px;">
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Technikai ellenőrzés</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Kisebb tartalmi módosítások</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Biztonsági frissítések, hibajavítás</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Általános támogatás</li>
+          </ul>
+          <button type="button" data-extra="Karbantartás" data-gv-action="pick-extra" style="align-self:flex-start; margin-top:6px; min-height:44px; padding:0 20px; background:transparent; border:1px solid rgba(182,130,53,.6); color:#e2bd7f; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; cursor:pointer;">Érdekel</button>
+        </div>
+        <div data-reveal style="background:#0e0d0f; padding:clamp(26px,3vw,40px); display:flex; flex-direction:column; gap:16px;">
+          <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+            <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0; color:#f6efe4;">Google Ads beállítás</h3>
+            <span style="font-size:15px; color:#e2bd7f; font-variant-numeric:tabular-nums;">20 000–30 000 Ft</span>
+          </div>
+          <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px;">
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Hirdetési fiók beállítása</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Kampánystruktúra kialakítása</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Kulcsszavak összeállítása</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Konverziómérés alapbeállítása</li>
+          </ul>
+          <button type="button" data-extra="Google Ads beállítás" data-gv-action="pick-extra" style="align-self:flex-start; margin-top:6px; min-height:44px; padding:0 20px; background:transparent; border:1px solid rgba(182,130,53,.6); color:#e2bd7f; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; cursor:pointer;">Érdekel</button>
+        </div>
+        <div data-reveal style="background:#0e0d0f; padding:clamp(26px,3vw,40px); display:flex; flex-direction:column; gap:16px;">
+          <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+            <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0; color:#f6efe4;">Google Ads havi kezelés</h3>
+            <span style="font-size:15px; color:#e2bd7f; font-variant-numeric:tabular-nums;">15 000–25 000 Ft/hó</span>
+          </div>
+          <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px;">
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Kampányok ellenőrzése</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Keresési kifejezések vizsgálata</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Ajánlatok és költségkeretek optimalizálása</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Hirdetésszövegek finomítása, havi követés</li>
+          </ul>
+          <p style="font-size:13px; line-height:1.7; color:rgba(239,231,219,.42); margin:0;">A hirdetési költséget közvetlenül a Google felé fizeted — az nincs benne a kezelési díjban.</p>
+          <button type="button" data-extra="Google Ads havi kezelés" data-gv-action="pick-extra" style="align-self:flex-start; margin-top:6px; min-height:44px; padding:0 20px; background:transparent; border:1px solid rgba(182,130,53,.6); color:#e2bd7f; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; cursor:pointer;">Érdekel</button>
+        </div>
+        <div data-reveal style="background:#0e0d0f; padding:clamp(26px,3vw,40px); display:flex; flex-direction:column; gap:16px;">
+          <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap;">
+            <h3 style="font-family:'Cormorant Garamond',serif; font-weight:500; font-size:26px; margin:0; color:#f6efe4;">Alap SEO</h3>
+            <span style="font-size:15px; color:#e2bd7f; font-variant-numeric:tabular-nums;">15 000–30 000 Ft</span>
+          </div>
+          <ul style="list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:8px;">
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Kulcsszó-alapú oldalcímek</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Meta leírások</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Címsorstruktúra</li>
+            <li style="font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);">Technikai alapbeállítások, keresőbarát szerkezet</li>
+          </ul>
+          <button type="button" data-extra="Alap SEO" data-gv-action="pick-extra" style="align-self:flex-start; margin-top:6px; min-height:44px; padding:0 20px; background:transparent; border:1px solid rgba(182,130,53,.6); color:#e2bd7f; font-size:12.5px; letter-spacing:.14em; text-transform:uppercase; cursor:pointer;">Érdekel</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="alapito" style="position:relative; padding:clamp(90px,12vw,170px) clamp(18px,4vw,48px); border-top:1px solid rgba(239,231,219,.08);">
+
+    <div style="max-width:1220px; margin:0 auto;">
+      <div data-reveal style="display:flex; align-items:center; gap:14px; margin-bottom:30px;">
+        <span style="width:44px; height:1px; background:rgba(182,130,53,.8); display:block;"></span>
+        <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Hatodik fejezet — az emberek</span>
+      </div>
+      <h2 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(34px,5vw,64px); line-height:1.06; margin:0 0 34px; color:#f6efe4; max-width:18ch;">Két alapító, egy szemlélet.</h2>
+      <p data-reveal style="font-family:'Cormorant Garamond',serif; font-style:italic; font-size:clamp(20px,2.4vw,30px); line-height:1.5; color:rgba(239,231,219,.82); margin:0 0 26px; max-width:60ch;">A Granivelt azért hoztuk létre, mert túl sok jó vállalkozást láttunk gyenge, elavult vagy teljesen személytelen weboldallal.</p>
+      <p data-reveal style="font-size:16px; line-height:1.9; color:rgba(239,231,219,.62); margin:0 0 20px; max-width:64ch;">Hiszünk abban, hogy egy vállalkozás digitális megjelenése nem lehet mellékes. Egy jól megtervezett weboldal bizalmat épít, megkülönböztet és új lehetőségeket teremt.</p>
+      <p data-reveal style="font-size:16px; line-height:1.9; color:rgba(239,231,219,.62); margin:0 0 54px; max-width:64ch;">A célunk nem az, hogy minden ügyfélnek ugyanazt adjuk. Minden projekt mögött más történet, más közönség és más karakter áll. A Granivel feladata, hogy ezt a karaktert digitális formában is láthatóvá tegye.</p>
+
+      <div data-stack="1fr 1fr" style="display:grid; grid-template-columns:1fr 1fr; gap:clamp(36px,6vw,80px);">
+        <div data-reveal>
+          <div style="position:relative; aspect-ratio:4/5; border:1px solid rgba(239,231,219,.14); background:linear-gradient(165deg,#141316,#0a0a0c); overflow:hidden;">
+            <img src="assets/alapito.jpg" alt="Alapítói portré — Balogh Dávid" width="1000" height="1250" loading="lazy" decoding="async" data-gv-portrait="gv-portre-david" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;">
+            <div id="gv-portre-david" aria-hidden="true" style="position:absolute; inset:0; display:none; flex-direction:column; align-items:center; justify-content:center; gap:18px; text-align:center; padding:24px;">
+              <span style="width:64px; height:64px; border:1px solid rgba(182,130,53,.5); transform:rotate(45deg); display:block; position:relative;"></span>
+              <span style="font-family:'Cormorant Garamond',serif; font-size:15px; letter-spacing:.26em; text-transform:uppercase; color:rgba(239,231,219,.42);">Alapítói portré</span>
+              <span style="font-size:13px; line-height:1.7; color:rgba(239,231,219,.3); max-width:26ch;">Balogh Dávid — a kép helye: assets/alapito.jpg</span>
+            </div>
+          </div>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(26px,3vw,36px); line-height:1.1; margin:22px 0 6px; color:#f6efe4;">Balogh Dávid</h3>
+          <p style="font-size:13px; letter-spacing:.2em; text-transform:uppercase; color:rgba(226,189,127,.85); margin:0;">Alapító</p>
+        </div>
+        <div data-reveal>
+          <div style="position:relative; aspect-ratio:4/5; border:1px solid rgba(239,231,219,.14); background:linear-gradient(165deg,#141316,#0a0a0c); overflow:hidden;">
+            <img src="assets/alapito-balazs.jpg" alt="Alapítói portré — Sárközi Balázs" width="1000" height="1250" loading="lazy" decoding="async" data-gv-portrait="gv-portre-balazs" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;">
+            <div id="gv-portre-balazs" aria-hidden="true" style="position:absolute; inset:0; display:none; flex-direction:column; align-items:center; justify-content:center; gap:18px; text-align:center; padding:24px;">
+              <span style="width:64px; height:64px; border:1px solid rgba(182,130,53,.5); transform:rotate(45deg); display:block; position:relative;"></span>
+              <span style="font-family:'Cormorant Garamond',serif; font-size:15px; letter-spacing:.26em; text-transform:uppercase; color:rgba(239,231,219,.42);">Alapítói portré</span>
+              <span style="font-size:13px; line-height:1.7; color:rgba(239,231,219,.3); max-width:26ch;">Sárközi Balázs — a kép helye: assets/alapito-balazs.jpg</span>
+            </div>
+          </div>
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(26px,3vw,36px); line-height:1.1; margin:22px 0 6px; color:#f6efe4;">Sárközi Balázs</h3>
+          <p style="font-size:13px; letter-spacing:.2em; text-transform:uppercase; color:rgba(226,189,127,.85); margin:0;">Alapító</p>
+        </div>
+      </div>
+
+      <div data-reveal style="margin-top:clamp(48px,6vw,70px);">
+        <a href="#kapcsolat" style="min-height:50px; display:inline-flex; align-items:center; padding:0 28px; border:1px solid rgba(182,130,53,.7); color:#e2bd7f; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Beszéljünk a projektedről</a>
+      </div>
+    </div>
+
+  </section>
+
+  <section id="kapcsolat" style="position:relative; padding:clamp(90px,12vw,170px) clamp(18px,4vw,48px); background:#0e0d0f; border-top:1px solid rgba(239,231,219,.08);">
+    <div style="max-width:1220px; margin:0 auto;">
+      <div data-reveal style="display:flex; align-items:center; gap:14px; margin-bottom:30px;">
+        <span style="width:44px; height:1px; background:rgba(182,130,53,.8); display:block;"></span>
+        <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Utolsó fejezet — a kezdet</span>
+      </div>
+      <h2 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(34px,5.4vw,72px); line-height:1.06; margin:0 0 18px; color:#f6efe4; max-width:16ch; letter-spacing:-.015em;">Építsünk valamit, amire büszke leszel.</h2>
+      <p data-reveal style="font-size:16.5px; line-height:1.85; color:rgba(239,231,219,.65); margin:0 0 52px; max-width:56ch;">Írj néhány mondatot a vállalkozásodról, és megnézzük, milyen weboldal illene hozzád.</p>
+
+      <form id="gv-form" novalidate data-stack="1.35fr .65fr" style="display:grid; grid-template-columns:1.35fr .65fr; gap:clamp(30px,4vw,64px); align-items:start;">
+        <div style="display:flex; flex-direction:column; gap:22px;">
+          <div data-stack="repeat(2,minmax(0,1fr))" style="display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px;">
+            <label style="display:flex; flex-direction:column; gap:8px;">
+              <span style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Név *</span>
+              <input name="nev" type="text" required autocomplete="name" style="min-height:48px; background:transparent; border:0; border-bottom:1px solid rgba(239,231,219,.22); padding:8px 2px; font-size:16px; color:#f6efe4; outline:none;">
+            </label>
+            <label style="display:flex; flex-direction:column; gap:8px;">
+              <span style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Vállalkozás neve</span>
+              <input name="vallalkozas" type="text" autocomplete="organization" style="min-height:48px; background:transparent; border:0; border-bottom:1px solid rgba(239,231,219,.22); padding:8px 2px; font-size:16px; color:#f6efe4; outline:none;">
+            </label>
+            <label style="display:flex; flex-direction:column; gap:8px;">
+              <span style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">E-mail-cím *</span>
+              <input name="email" type="email" required autocomplete="email" style="min-height:48px; background:transparent; border:0; border-bottom:1px solid rgba(239,231,219,.22); padding:8px 2px; font-size:16px; color:#f6efe4; outline:none;">
+            </label>
+            <label style="display:flex; flex-direction:column; gap:8px;">
+              <span style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Telefonszám</span>
+              <input name="telefon" type="tel" autocomplete="tel" style="min-height:48px; background:transparent; border:0; border-bottom:1px solid rgba(239,231,219,.22); padding:8px 2px; font-size:16px; color:#f6efe4; outline:none;">
+            </label>
+            <label style="display:flex; flex-direction:column; gap:8px;">
+              <span style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Jelenlegi weboldal, ha van</span>
+              <input name="weboldal" type="text" inputmode="url" style="min-height:48px; background:transparent; border:0; border-bottom:1px solid rgba(239,231,219,.22); padding:8px 2px; font-size:16px; color:#f6efe4; outline:none;">
+            </label>
+            <label style="display:flex; flex-direction:column; gap:8px;">
+              <span style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Mivel foglalkozik a vállalkozás?</span>
+              <input name="tevekenyseg" type="text" style="min-height:48px; background:transparent; border:0; border-bottom:1px solid rgba(239,231,219,.22); padding:8px 2px; font-size:16px; color:#f6efe4; outline:none;">
+            </label>
+          </div>
+
+          <fieldset style="border:0; padding:0; margin:12px 0 0;">
+            <legend style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55); padding:0; margin-bottom:14px;">Melyik csomag érdekli?</legend>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <label style="min-height:46px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border:1px solid rgba(239,231,219,.2); cursor:pointer; font-size:14.5px; color:rgba(239,231,219,.8);"><input type="radio" name="csomag" value="Start" style="accent-color:#b68235; width:16px; height:16px;">Start</label>
+              <label style="min-height:46px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border:1px solid rgba(239,231,219,.2); cursor:pointer; font-size:14.5px; color:rgba(239,231,219,.8);"><input type="radio" name="csomag" value="Business" style="accent-color:#b68235; width:16px; height:16px;">Business</label>
+              <label style="min-height:46px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border:1px solid rgba(239,231,219,.2); cursor:pointer; font-size:14.5px; color:rgba(239,231,219,.8);"><input type="radio" name="csomag" value="Prémium" style="accent-color:#b68235; width:16px; height:16px;">Prémium</label>
+              <label style="min-height:46px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border:1px solid rgba(239,231,219,.2); cursor:pointer; font-size:14.5px; color:rgba(239,231,219,.8);"><input type="radio" name="csomag" value="Még nem tudom" style="accent-color:#b68235; width:16px; height:16px;">Még nem tudom</label>
+            </div>
+          </fieldset>
+
+          <fieldset style="border:0; padding:0; margin:6px 0 0;">
+            <legend style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55); padding:0; margin-bottom:14px;">Milyen plusz szolgáltatás érdekli?</legend>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <label style="min-height:46px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border:1px solid rgba(239,231,219,.2); cursor:pointer; font-size:14.5px; color:rgba(239,231,219,.8);"><input type="checkbox" name="extra" value="Karbantartás" style="accent-color:#b68235; width:16px; height:16px;">Karbantartás</label>
+              <label style="min-height:46px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border:1px solid rgba(239,231,219,.2); cursor:pointer; font-size:14.5px; color:rgba(239,231,219,.8);"><input type="checkbox" name="extra" value="Google Ads beállítás" style="accent-color:#b68235; width:16px; height:16px;">Google Ads beállítás</label>
+              <label style="min-height:46px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border:1px solid rgba(239,231,219,.2); cursor:pointer; font-size:14.5px; color:rgba(239,231,219,.8);"><input type="checkbox" name="extra" value="Google Ads havi kezelés" style="accent-color:#b68235; width:16px; height:16px;">Google Ads havi kezelés</label>
+              <label style="min-height:46px; display:inline-flex; align-items:center; gap:10px; padding:0 18px; border:1px solid rgba(239,231,219,.2); cursor:pointer; font-size:14.5px; color:rgba(239,231,219,.8);"><input type="checkbox" name="extra" value="Alap SEO" style="accent-color:#b68235; width:16px; height:16px;">Alap SEO</label>
+            </div>
+          </fieldset>
+
+          <label style="display:flex; flex-direction:column; gap:8px; margin-top:6px;">
+            <span style="font-size:12px; letter-spacing:.16em; text-transform:uppercase; color:rgba(239,231,219,.55);">Üzenet</span>
+            <textarea name="uzenet" rows="5" placeholder="Néhány mondat a vállalkozásodról és arról, mit szeretnél elérni." style="background:transparent; border:1px solid rgba(239,231,219,.18); padding:14px; font-size:16px; line-height:1.7; color:#f6efe4; outline:none; resize:vertical; font-family:'Lora',Georgia,serif;"></textarea>
+          </label>
+
+          <div style="position:absolute; left:-9999px; opacity:0;" aria-hidden="true"><label>Ne töltsd ki<input name="botcheck" type="text" tabindex="-1" autocomplete="off"></label></div>
+
+          <label style="display:flex; align-items:flex-start; gap:12px; margin-top:4px; cursor:pointer;">
+            <input name="gdpr" type="checkbox" required style="accent-color:#b68235; width:18px; height:18px; margin-top:3px; flex:0 0 auto;">
+            <span style="font-size:14px; line-height:1.7; color:rgba(239,231,219,.6);">Hozzájárulok, hogy a megadott adatokat a Granivel a megkeresésem megválaszolása céljából kezelje. <a href="adatkezeles/index.html" target="_blank" rel="noopener">Adatkezelési tájékoztató</a></span>
+          </label>
+
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:18px; margin-top:10px;">
+            <button id="gv-submit" type="submit" style="min-height:54px; padding:0 34px; background:rgba(182,130,53,.12); border:1px solid #b68235; color:#efd5a6; font-size:13.5px; letter-spacing:.12em; text-transform:uppercase; cursor:pointer; transition:background .3s;" class="gv-hv-fill-strong">Elküldöm az érdeklődést</button>
+            <p id="gv-status" role="status" aria-live="polite" style="margin:0; font-size:14.5px; line-height:1.7; color:rgba(239,231,219,.6);"></p>
+          </div>
+        </div>
+
+        <aside style="border-left:1px solid rgba(239,231,219,.12); padding-left:clamp(20px,3vw,40px);">
+          <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:28px; margin:0 0 16px; color:#f6efe4;">Inkább írnál?</h3>
+          <p style="font-size:15px; line-height:1.85; color:rgba(239,231,219,.58); margin:0 0 22px;">Egy rövid levél is elég. Néhány kérdéssel visszaírunk, és küldünk egy ingyenes mintát arról, hogyan nézne ki a te oldalad.</p>
+          <a id="gv-phone" href="#kapcsolat" hidden style="min-height:48px; display:none; align-items:center; padding:0 22px; margin-left:10px; border:1px solid rgba(239,231,219,.24); color:#efe7db; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Telefon</a>
+          <a id="gv-mail" href="#kapcsolat" style="min-height:48px; display:inline-flex; align-items:center; padding:0 22px; border:1px solid rgba(239,231,219,.24); color:#efe7db; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">E-mail írása</a>
+          <div style="margin-top:34px; padding-top:24px; border-top:1px solid rgba(239,231,219,.1);">
+            <p style="font-size:14px; line-height:1.85; color:rgba(239,231,219,.5); margin:0;">Válaszidő: általában egy munkanapon belül. A minta elkészítése nem kötelezettség, és nem kerül semmibe.</p>
+          </div>
+        </aside>
+      </form>
+    </div>
+  </section>
+
+  <footer style="border-top:1px solid rgba(239,231,219,.1); padding:clamp(44px,6vw,70px) clamp(18px,4vw,48px) 40px;">
+    <div data-stack="1.2fr .8fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:1.2fr .8fr; gap:34px; align-items:start;">
+      <div>
+        <div style="font-family:'Cormorant Garamond',serif; font-size:22px; letter-spacing:.32em; padding-left:.32em; color:#f3ece1; margin-bottom:14px;">GRANIVEL</div>
+        <p style="font-size:14.5px; line-height:1.8; color:rgba(239,231,219,.5); margin:0; max-width:46ch;">Egyedi, prémium weboldalak vállalkozásoknak. Tervezés, fejlesztés, domain, tárhely, céges e-mail, SEO és Google Ads egy helyen.</p>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:10px 28px; align-items:flex-start;">
+        <a href="#munkaink" style="font-size:14px; color:rgba(239,231,219,.6);">Munkáink</a>
+        <a href="#csomagok" style="font-size:14px; color:rgba(239,231,219,.6);">Csomagok</a>
+        <a href="#kapcsolat" style="font-size:14px; color:rgba(239,231,219,.6);">Kapcsolat</a>
+        <a href="adatkezeles/index.html" style="font-size:14px; color:rgba(239,231,219,.6);">Adatkezelés</a>
+        <a href="impresszum/index.html" style="font-size:14px; color:rgba(239,231,219,.6);">Impresszum</a>
+      </div>
+    </div>
+    <div style="max-width:1360px; margin:34px auto 0; padding-top:20px; border-top:1px solid rgba(239,231,219,.08); display:flex; flex-wrap:wrap; gap:10px 24px; justify-content:space-between;">
+      <span style="font-size:12.5px; color:rgba(239,231,219,.38);">© 2026 Granivel. Minden jog fenntartva.</span>
+      <span style="font-size:12.5px; color:rgba(239,231,219,.38);">A portfólióban szereplő oldalak mintaprojektek.</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

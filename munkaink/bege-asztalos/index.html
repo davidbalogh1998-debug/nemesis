@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bege és Társa Bt. — Asztalosműhely Budakeszin | Egyedi bútor, nyílászáró</title>
+<meta name="description" content="Egyedi bútorkészítés Budakeszin: konyhabútor, beépített szekrény, belső ajtók, javítás — saját műhelyben, méretpontosan. Hívjon: +36 23 452 217">
+<!-- DEMÓ VÉDELEM: a keresők nem indexelik a mintát — élesítéskor töröld ezt a sort -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   BEGE ÉS TÁRSA — PRÉMIUM | tokenek az asztalosműhelyből
+   gyalult · furnér · dió · tölgy · ceruza
+   ============================================================ */
+:root{
+  --gyalult:#f6f0e6; --furner:#efe6d5; --furner-2:#e9dcc6;
+  --dio:#33261a; --tolgy:#8a5a2b; --tolgy-vil:#a06c36; --tolgy-mely:#6f4620;
+  --ceruza:#7d7264; --vonal:rgba(51,38,26,.14); --kartyafeher:#fcf8f0;
+  --display:"Bitter",Georgia,serif;
+  --body:"Karla","Segoe UI",Arial,sans-serif;
+  --r:12px; --konv:0 18px 44px rgba(51,38,26,.16);
+  --atmenet:cubic-bezier(.22,.61,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--gyalult);color:var(--dio);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--tolgy);color:var(--gyalult)}
+:focus-visible{outline:3px solid var(--tolgy);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+section[id]{scroll-margin-top:84px}
+
+/* ---------- Tipográfia ---------- */
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.08}
+h1{font-size:clamp(2.6rem,7.5vw,4.6rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.9rem,5vw,3rem);margin-bottom:.35em}
+h3{font-size:1.28rem;font-weight:700}
+.szam-ertek{font-family:var(--display);font-weight:800}
+.szemold{font-weight:700;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--tolgy);display:flex;align-items:center;gap:.7em;margin-bottom:1.1em}
+.szemold::before{content:"";width:26px;height:2px;background:var(--tolgy)}
+.leiras{color:var(--ceruza);max-width:56ch}
+
+/* ---------- Fa-erezet ---------- */
+.erezet{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='60' viewBox='0 0 120 60'%3E%3Cg fill='none' stroke='%2333261a' stroke-opacity='.08' stroke-width='1.3'%3E%3Cpath d='M0 8c20-4 40 4 60 0s40-4 60 0M0 22c25-4 45 4 70-1s35-3 50 1M0 38c15-4 50 6 80 0s30-4 40 0M0 52c30-4 55 4 85-1s25-3 35 1'/%3E%3Cellipse cx='58' cy='30' rx='7' ry='3.4'/%3E%3Cellipse cx='58' cy='30' rx='3.4' ry='1.5'/%3E%3C/g%3E%3C/svg%3E")}
+
+/* ---------- Fecskefarok-illesztés (szignó) ---------- */
+.fecskefarok{height:22px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='22' viewBox='0 0 88 22'%3E%3Cpath fill='%23efe6d5' d='M0 22V16H26L20 0H68L62 16H88V22Z'/%3E%3C/svg%3E");background-repeat:repeat-x;background-size:88px 22px}
+
+/* ---------- Demó jelvény ---------- */
+.demo-jelveny{position:fixed;bottom:86px;right:14px;z-index:70;background:var(--dio);color:var(--gyalult);font-weight:700;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:.45em .9em;border-radius:99px;box-shadow:var(--konv)}
+
+/* ---------- Fejléc + haladás ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:60;padding:.85rem 0;transition:background .3s,box-shadow .3s}
+header.tomor{background:rgba(246,240,230,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--vonal)}
+#halad{position:absolute;left:0;top:0;height:2.5px;width:0;background:linear-gradient(90deg,var(--tolgy),var(--tolgy-vil));z-index:61}
+.fejlec-belso{display:flex;align-items:center;justify-content:space-between;gap:1.2rem}
+.logo{font-family:var(--display);font-weight:800;font-size:1.35rem;line-height:1;flex:none}
+.logo small{display:block;font-family:var(--body);font-weight:700;font-size:.58rem;letter-spacing:.26em;text-transform:uppercase;color:var(--ceruza);margin-top:.35em}
+.logo b{color:var(--tolgy)}
+.menu{display:flex;align-items:center;gap:1.6rem}
+.menu a{font-weight:600;font-size:.95rem;color:var(--ceruza);position:relative;padding:.3em 0;transition:color .2s}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--tolgy);transition:width .25s var(--atmenet)}
+.menu a:hover{color:var(--dio)}
+.menu a:hover::after{width:100%}
+.menu .menu-cta{color:var(--dio);border:1px solid rgba(51,38,26,.25);border-radius:99px;padding:.5em 1.2em;transition:border-color .2s,background .2s}
+.menu .menu-cta:hover{border-color:var(--tolgy);background:rgba(138,90,43,.1)}
+.menu .menu-cta::after{display:none}
+.fej-tel{display:inline-flex;align-items:center;gap:.55em;font-weight:700;font-size:.95rem;border:1px solid var(--vonal);border-radius:99px;padding:.55em 1.1em;background:rgba(246,240,230,.6);transition:border-color .2s,background .2s;flex:none}
+.fej-tel:hover{border-color:var(--tolgy);background:rgba(138,90,43,.1)}
+.fej-tel svg{width:15px;height:15px}
+#menugomb{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;background:none;border:1px solid rgba(51,38,26,.25);border-radius:10px;cursor:pointer;padding:0 11px;z-index:72}
+#menugomb span{display:block;height:2px;background:var(--dio);border-radius:2px;transition:transform .3s var(--atmenet),opacity .2s}
+#menugomb.aktiv span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#menugomb.aktiv span:nth-child(2){opacity:0}
+#menugomb.aktiv span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Mobil fiókmenü ---------- */
+.fiok{position:fixed;inset:0;z-index:65;background:rgba(246,240,230,.97);backdrop-filter:blur(16px);display:flex;flex-direction:column;justify-content:center;padding:2rem 8vw;opacity:0;pointer-events:none;transition:opacity .35s}
+.fiok.nyitva{opacity:1;pointer-events:auto}
+.fiok a{font-family:var(--display);font-weight:800;font-size:2.1rem;padding:.35em 0;color:var(--dio);opacity:0;transform:translateY(18px);transition:opacity .4s var(--atmenet),transform .4s var(--atmenet),color .2s}
+.fiok a:hover{color:var(--tolgy)}
+.fiok.nyitva a{opacity:1;transform:none}
+.fiok.nyitva a:nth-child(1){transition-delay:.05s}.fiok.nyitva a:nth-child(2){transition-delay:.1s}
+.fiok.nyitva a:nth-child(3){transition-delay:.15s}.fiok.nyitva a:nth-child(4){transition-delay:.2s}
+.fiok.nyitva a:nth-child(5){transition-delay:.25s}.fiok.nyitva a:nth-child(6){transition-delay:.3s}
+.fiok .fiok-tel{font-family:var(--body);font-weight:700;font-size:1.1rem;color:var(--tolgy);margin-top:1.5rem}
+
+/* ---------- Gombok ---------- */
+.gomb{display:inline-flex;align-items:center;justify-content:center;gap:.6em;font-family:var(--body);font-weight:700;font-size:1.02rem;padding:.95em 1.8em;border-radius:var(--r);border:1px solid transparent;cursor:pointer;transition:transform .2s var(--atmenet),box-shadow .25s,background .25s,border-color .2s}
+.gomb:active{transform:translateY(1px)}
+.gomb-tolgy{background:linear-gradient(135deg,var(--tolgy),var(--tolgy-vil));color:var(--gyalult);box-shadow:0 8px 22px rgba(138,90,43,.32)}
+.gomb-tolgy:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(138,90,43,.42)}
+.gomb-korvonal{border-color:rgba(51,38,26,.28);color:var(--dio)}
+.gomb-korvonal:hover{border-color:var(--dio);transform:translateY(-2px)}
+.gomb svg{width:18px;height:18px}
+
+/* ---------- Hero: műhelyfény, fűrészpor, palánkok ---------- */
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:8.5rem 0 10rem;overflow:hidden;background:radial-gradient(1000px 540px at 80% -10%,rgba(160,108,54,.18),transparent 62%),var(--gyalult)}
+.hero .erezet{position:absolute;inset:0;mask-image:linear-gradient(180deg,transparent 2%,#000 45%,transparent 96%);pointer-events:none}
+.por{position:absolute;border-radius:50%;background:rgba(138,90,43,.32);pointer-events:none;animation:porlebeg 9s ease-in-out infinite}
+.por:nth-child(1){width:6px;height:6px;top:22%;left:12%;animation-delay:0s}
+.por:nth-child(2){width:4px;height:4px;top:34%;left:28%;animation-delay:1.4s;animation-duration:11s}
+.por:nth-child(3){width:7px;height:7px;top:18%;left:58%;animation-delay:2.8s}
+.por:nth-child(4){width:5px;height:5px;top:46%;left:70%;animation-delay:.9s;animation-duration:12s}
+.por:nth-child(5){width:4px;height:4px;top:28%;left:84%;animation-delay:3.6s}
+.por:nth-child(6){width:6px;height:6px;top:56%;left:20%;animation-delay:2.1s;animation-duration:10s}
+.por:nth-child(7){width:5px;height:5px;top:62%;left:52%;animation-delay:4.4s}
+@keyframes porlebeg{0%,100%{transform:translate(0,0);opacity:.25}25%{opacity:.55}50%{transform:translate(14px,-26px);opacity:.4}75%{opacity:.55}}
+.hero-tart{position:relative;z-index:2}
+.hero h1{max-width:15ch}
+.hero h1 .kiem{color:var(--tolgy)}
+.hero-al{margin:1.4rem 0 2.2rem;font-size:1.14rem;color:var(--ceruza);max-width:52ch}
+.hero-al b{color:var(--dio);font-weight:700}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:2.4rem}
+.bizalom{display:flex;flex-wrap:wrap;gap:.6rem}
+.chip{display:inline-flex;align-items:center;gap:.5em;font-size:.86rem;font-weight:600;color:var(--ceruza);border:1px solid var(--vonal);border-radius:99px;padding:.45em 1em;background:rgba(252,248,240,.6);backdrop-filter:blur(6px)}
+.chip .csillag{color:var(--tolgy);font-weight:700}
+.lebego{position:absolute;top:23%;right:6%;z-index:2;background:rgba(255,253,248,.8);backdrop-filter:blur(10px);border:1px solid var(--vonal);border-radius:14px;padding:.9em 1.2em;display:flex;align-items:center;gap:.8em;box-shadow:var(--konv);animation:lebeg 6s ease-in-out infinite}
+.lebego .nagy{font-family:var(--display);font-weight:800;font-size:1.8rem;color:var(--tolgy);line-height:1}
+.lebego small{font-size:.78rem;color:var(--ceruza);line-height:1.3}
+@keyframes lebeg{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.retegek{position:absolute;left:0;right:0;bottom:-2px;pointer-events:none}
+.retegek svg{position:absolute;bottom:0;left:0;width:100%;height:auto;min-width:900px}
+.belep{opacity:0;transform:translateY(28px);animation:belepes .9s var(--atmenet) forwards}
+.belep.b2{animation-delay:.15s}.belep.b3{animation-delay:.3s}.belep.b4{animation-delay:.45s}
+@keyframes belepes{to{opacity:1;transform:none}}
+
+/* ---------- Futószalag ---------- */
+.szalag{overflow:hidden;background:linear-gradient(135deg,var(--tolgy-mely),var(--tolgy));padding:.85rem 0;transform:rotate(-.6deg) scale(1.02);position:relative;z-index:3}
+.szalag-belso{display:flex;gap:2.5rem;width:max-content;animation:szalagfut 28s linear infinite;font-family:var(--display);font-weight:700;font-size:1.1rem;letter-spacing:.04em;color:var(--gyalult);white-space:nowrap}
+.szalag:hover .szalag-belso{animation-play-state:paused}
+@keyframes szalagfut{to{transform:translateX(-50%)}}
+
+/* ---------- Szekciók ---------- */
+section{padding:clamp(4.5rem,9vw,7.2rem) 0}
+.szekcio-fej{margin-bottom:3rem}
+.furner-sav{background:var(--furner)}
+
+/* ---------- Kártyák ---------- */
+.szolg-racs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.kartya{position:relative;background:var(--kartyafeher);border:1px solid var(--vonal);border-radius:var(--r);transition:transform .3s var(--atmenet),box-shadow .3s}
+.kartya::after{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(135deg,var(--tolgy-vil),transparent 45%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .3s;pointer-events:none}
+.kartya:hover{transform:translateY(-6px);box-shadow:var(--konv)}
+.kartya:hover::after{opacity:1}
+.szolg{padding:1.8rem 1.5rem;display:flex;flex-direction:column;gap:.8rem}
+.szolg .ikon{width:46px;height:46px;border-radius:11px;flex:none;display:grid;place-items:center;background:rgba(138,90,43,.12);color:var(--tolgy);transition:transform .3s var(--atmenet)}
+.kartya:hover .ikon{transform:scale(1.1) rotate(-4deg)}
+.szolg .ikon svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.szolg p{font-size:.95rem;color:var(--ceruza)}
+
+/* ---------- Folyamat idővonal ---------- */
+.idov{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2.5rem 1.5rem;counter-reset:lepes;position:relative}
+.idov::before{content:"";position:absolute;top:9px;left:2%;right:2%;height:2px;background:linear-gradient(90deg,var(--tolgy),rgba(138,90,43,.12))}
+.lepes{position:relative;padding-top:2rem;counter-increment:lepes}
+.lepes::after{content:"";position:absolute;top:0;left:0;width:20px;height:20px;border-radius:50%;background:var(--gyalult);border:3px solid var(--tolgy);box-shadow:0 0 0 5px rgba(138,90,43,.14)}
+.lepes::before{content:"0" counter(lepes);font-family:var(--display);font-weight:800;font-size:2.9rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(51,38,26,.3);display:block;margin-bottom:.5rem}
+.lepes h3{margin-bottom:.4rem}
+.lepes p{font-size:.95rem;color:var(--ceruza)}
+.lepes .ido{display:inline-block;margin-top:.7rem;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--tolgy)}
+
+/* ---------- Számsor ---------- */
+.szamsor{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:center}
+.szam-ertek{font-size:clamp(2.6rem,6vw,3.8rem);color:var(--dio);display:block}
+.szamsor .cimke{font-size:.85rem;color:var(--ceruza);letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+
+/* ---------- Referenciák ---------- */
+.ref-racs{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem}
+.ref{overflow:hidden;min-height:235px;display:flex;flex-direction:column;justify-content:flex-end;padding:1.6rem;background:var(--furner)}
+.ref .erezet{position:absolute;inset:0;mask-image:linear-gradient(200deg,#000 25%,transparent 80%);transition:transform .6s var(--atmenet)}
+.kartya:hover .erezet{transform:scale(1.08) rotate(1deg)}
+.ref-cimke{position:relative;font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--tolgy);margin-bottom:.5rem}
+.ref h3{position:relative;font-size:1.45rem;margin-bottom:.6rem}
+.ref-lanc{position:relative;display:flex;flex-wrap:wrap;gap:.4rem}
+.ref-lanc span{font-size:.78rem;font-weight:600;color:var(--ceruza);border:1px solid var(--vonal);border-radius:99px;padding:.25em .8em;background:rgba(246,240,230,.6)}
+.foto-jegyzet{margin-top:1.3rem;font-size:.9rem;color:var(--ceruza);display:flex;align-items:center;gap:.6em}
+.foto-jegyzet svg{width:17px;height:17px;flex:none;stroke:currentColor;fill:none;stroke-width:1.7}
+
+/* ---------- Miért mi ---------- */
+.miert-racs{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.miert{padding:1.8rem 1.5rem}
+.miert h3{margin-bottom:.5rem}
+.miert p{font-size:.95rem;color:var(--ceruza)}
+.google-cimke{display:inline-flex;align-items:center;gap:.6em;margin-top:2rem;font-size:.9rem;color:var(--ceruza)}
+.google-cimke .pont{font-family:var(--display);font-weight:800;font-size:1.6rem;color:var(--dio)}
+
+/* ---------- GYIK ---------- */
+.gyik{max-width:820px;margin-inline:auto}
+.gyik-t{border:1px solid var(--vonal);border-radius:var(--r);background:var(--kartyafeher);margin-bottom:.8rem;overflow:hidden;transition:border-color .25s}
+.gyik-t.nyitva{border-color:rgba(138,90,43,.5)}
+.gyik-k{width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:none;border:none;color:var(--dio);font-family:var(--body);font-weight:700;font-size:1.05rem;text-align:left;padding:1.2rem 1.4rem;cursor:pointer}
+.gyik-k .jel{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--vonal);display:grid;place-items:center;font-weight:600;color:var(--tolgy);transition:transform .3s var(--atmenet),background .25s}
+.gyik-t.nyitva .jel{transform:rotate(45deg);background:rgba(138,90,43,.12)}
+.gyik-p{max-height:0;overflow:hidden;transition:max-height .4s var(--atmenet)}
+.gyik-p p{padding:0 1.4rem 1.3rem;color:var(--ceruza);font-size:.98rem}
+
+/* ---------- Ajánlatkérő varázsló ---------- */
+.ajanlat-racs{display:grid;grid-template-columns:1fr;gap:3rem;align-items:start}
+.varazslo{background:#fffdf8;border:1px solid var(--vonal);border-radius:18px;padding:2.2rem;box-shadow:var(--konv);position:relative;overflow:hidden}
+.varazslo::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--tolgy),var(--tolgy-vil))}
+.v-pontsor{display:flex;align-items:center;gap:.6rem;margin-bottom:1.8rem}
+.v-pont{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--vonal);display:grid;place-items:center;font-weight:700;font-size:.85rem;color:var(--ceruza);transition:all .3s;flex:none}
+.v-pont.kesz{border-color:var(--tolgy);background:rgba(138,90,43,.12);color:var(--tolgy)}
+.v-vonal{flex:1;height:1.5px;background:var(--vonal)}
+.v-lepes{display:none;animation:vjon .45s var(--atmenet)}
+.v-lepes.aktiv{display:block}
+@keyframes vjon{from{opacity:0;transform:translateX(22px)}to{opacity:1;transform:none}}
+.v-cim{font-family:var(--display);font-weight:800;font-size:1.4rem;margin-bottom:1.2rem}
+.v-opciok{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem}
+.v-opcio input{position:absolute;opacity:0;pointer-events:none}
+.v-opcio .v-opcio-tart{display:flex;flex-direction:column;gap:.5em;border:1.5px solid var(--vonal);border-radius:12px;padding:1.1em 1em;cursor:pointer;transition:all .25s;font-weight:600;font-size:.95rem;color:var(--ceruza);height:100%;background:var(--gyalult)}
+.v-opcio .v-opcio-tart svg{width:24px;height:24px;stroke:var(--tolgy);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.v-opcio input:checked+.v-opcio-tart{border-color:var(--tolgy);background:rgba(138,90,43,.1);color:var(--dio);transform:translateY(-2px)}
+.v-opcio input:focus-visible+.v-opcio-tart{outline:3px solid var(--tolgy);outline-offset:2px}
+.mezo{margin-bottom:1.1rem}
+.mezo label{display:block;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ceruza);margin-bottom:.45em}
+.mezo input,.mezo select,.mezo textarea{width:100%;background:var(--gyalult);border:1.5px solid var(--vonal);border-radius:9px;color:var(--dio);font-family:var(--body);font-size:1rem;padding:.85em 1em;transition:border-color .2s}
+.mezo input:focus,.mezo select:focus,.mezo textarea:focus{outline:none;border-color:var(--tolgy)}
+.mezo input.hibas{border-color:#b3502a}
+.mezo textarea{min-height:100px;resize:vertical}
+.mezo select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%237d7264' stroke-width='2.5'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1em center}
+.v-lab{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.6rem}
+#v-hiba{color:#b3502a;font-size:.88rem;min-height:1.2em;margin-top:.8rem;font-weight:600}
+.v-siker{display:none;text-align:center;padding:2.5rem 1rem}
+.v-siker .pipa{width:64px;height:64px;margin:0 auto 1.2rem;border-radius:50%;background:rgba(138,90,43,.12);display:grid;place-items:center;color:var(--tolgy);animation:pipaugrik .6s var(--atmenet)}
+@keyframes pipaugrik{0%{transform:scale(.4);opacity:0}60%{transform:scale(1.15)}100%{transform:scale(1);opacity:1}}
+.v-siker .pipa svg{width:30px;height:30px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.aprobetu{font-size:.8rem;color:var(--ceruza);margin-top:1rem}
+
+/* ---------- Lábléc + extrák ---------- */
+.lablec{border-top:1px solid var(--vonal);padding:3.5rem 0 8rem;background:var(--furner)}
+.lablec-racs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem;margin-bottom:2.5rem}
+.lablec h4{font-family:var(--display);font-weight:800;font-size:1.05rem;margin-bottom:.7rem}
+.lablec p,.lablec a{font-size:.95rem;color:var(--ceruza)}
+.lablec a:hover{color:var(--dio)}
+.lablec .tel-nagy{font-family:var(--display);font-size:1.6rem;font-weight:800;color:var(--dio)}
+.lablec-also{border-top:1px solid var(--vonal);padding-top:1.5rem;font-size:.8rem;color:var(--ceruza);display:flex;flex-wrap:wrap;gap:.5em 2em;justify-content:space-between}
+.hivosav{position:fixed;left:0;right:0;bottom:0;z-index:66;display:flex;align-items:center;justify-content:center;gap:.7em;background:linear-gradient(135deg,var(--tolgy),var(--tolgy-vil));color:var(--gyalult);font-weight:700;font-size:1.05rem;padding:1em;box-shadow:0 -8px 24px rgba(51,38,26,.3)}
+.hivosav svg{width:19px;height:19px}
+#vissza-fel{position:fixed;right:16px;bottom:70px;z-index:64;width:46px;height:46px;border-radius:50%;border:1px solid var(--vonal);background:rgba(252,248,240,.85);backdrop-filter:blur(8px);color:var(--dio);cursor:pointer;display:none;place-items:center;opacity:0;transform:translateY(10px);transition:opacity .3s,transform .3s}
+#vissza-fel.lathato{opacity:1;transform:none}
+#vissza-fel svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- Felfedés ---------- */
+.felfed{opacity:0;transform:translateY(28px);transition:opacity .75s var(--atmenet),transform .75s var(--atmenet)}
+.felfed.lathato{opacity:1;transform:none}
+
+/* ---------- Reszponzív ---------- */
+@media(min-width:761px){.hivosav{display:none}.lablec{padding-bottom:3.5rem}.demo-jelveny{bottom:20px}#vissza-fel{display:grid;bottom:20px;right:76px}}
+@media(min-width:900px){.ajanlat-racs{grid-template-columns:1fr 1.2fr;gap:4rem}}
+@media(max-width:899px){.menu{display:none}#menugomb{display:flex}}
+@media(max-width:760px){.lebego{display:none}}
+
+/* ---------- PRÉMIUM+ : élő háttér, betűk, extrák ---------- */
+.aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.aurora span{position:absolute;border-radius:50%;filter:blur(85px);opacity:.6;animation:auroramozgas ease-in-out infinite alternate}
+.aurora .au1{width:46vw;height:46vw;left:-12vw;top:-14vw;background:rgba(160,108,54,.26);animation-duration:19s}
+.aurora .au2{width:38vw;height:38vw;right:-10vw;top:8vw;background:rgba(138,90,43,.18);animation-duration:24s;animation-delay:-6s}
+.aurora .au3{width:30vw;height:30vw;left:28vw;bottom:-16vw;background:rgba(214,183,138,.4);animation-duration:28s;animation-delay:-12s}
+@keyframes auroramozgas{from{transform:translate(0,0) scale(1)}to{transform:translate(6vw,4vw) scale(1.18)}}
+#fenykor{position:fixed;left:0;top:0;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(160,108,54,.11),transparent 65%);opacity:0;transition:transform .18s ease-out,opacity .4s}
+body.egerrel #fenykor{opacity:1}
+.hero .kiem{background:linear-gradient(90deg,#8a5a2b,#c08a4a,#8a5a2b);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:csillan 3.5s linear infinite}
+@keyframes csillan{to{background-position:200% 0}}
+.betu{display:inline-block;opacity:0;transform:translateY(.55em) rotate(5deg);animation:betujon .65s var(--atmenet) forwards;animation-delay:calc(var(--i)*.035s)}
+@keyframes betujon{to{opacity:1;transform:none}}
+.forgo-sor{display:flex;align-items:baseline;margin-top:1.1rem;font-weight:700;color:var(--ceruza);font-size:1.05rem}
+.forgo-tok{display:inline-grid;overflow:hidden;height:1.55em}
+#forgo{font-family:var(--display);font-weight:800;font-size:1.3em;color:var(--tolgy);line-height:1.2em;transition:transform .5s var(--atmenet),opacity .4s}
+#forgo.valt{transform:translateY(-.8em);opacity:0;transition:transform .35s ease-in,opacity .3s}
+.gorgesjelzo{position:absolute;left:50%;bottom:2.2rem;transform:translateX(-50%);z-index:2;width:26px;height:42px;border:2px solid rgba(51,38,26,.4);border-radius:14px;opacity:.7}
+.gorgesjelzo::before{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:3px;background:var(--tolgy);animation:gorgespont 1.8s ease-in-out infinite}
+@keyframes gorgespont{0%{transform:translateY(0);opacity:1}70%{transform:translateY(14px);opacity:0}100%{opacity:0}}
+.orias{overflow:hidden;padding:1.2rem 0;background:var(--gyalult)}
+.orias-belso{display:flex;width:max-content;font-family:var(--display);font-weight:800;font-size:clamp(3rem,9vw,6.6rem);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(138,90,43,.4);white-space:nowrap;animation:szalagfut 45s linear infinite reverse}
+.hero .erezet{animation:mintafut 80s linear infinite}
+@keyframes mintafut{to{background-position:1200px 600px}}
+.gomb-tolgy{animation:gombfeny 3.2s ease-in-out infinite}
+@keyframes gombfeny{0%,100%{box-shadow:0 8px 22px rgba(138,90,43,.32)}50%{box-shadow:0 12px 34px rgba(160,108,54,.52)}}
+@media(max-width:760px){.gorgesjelzo,#fenykor{display:none}}
+
+/* ---------- Csökkentett mozgás ---------- */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  .felfed,.belep{opacity:1;transform:none}
+  .szalag-belso{animation:none}
+}
+</style>
+</head>
+<body>
+
+<!-- Demó jelvény — élesítéskor töröld ezt az egy sort -->
+<div class="demo-jelveny">Demó minta</div>
+<div id="fenykor" aria-hidden="true"></div>
+
+<header id="fejlec">
+  <div id="halad"></div>
+  <div class="wrap fejlec-belso">
+    <a class="logo" href="#kezdet">Bege és Társa <b>Bt.</b><small>Asztalosműhely · Budakeszi</small></a>
+    <nav class="menu" aria-label="Fő navigáció">
+      <a href="#szolgaltatasok">Szolgáltatások</a>
+      <a href="#folyamat">Folyamat</a>
+      <a href="#referenciak">Munkáink</a>
+      <a href="#miert">Miért mi</a>
+      <a href="#gyik">GYIK</a>
+      <a class="menu-cta" href="#ajanlat">Ajánlatkérés</a>
+    </nav>
+    <a class="fej-tel" href="tel:+3623452217" aria-label="Hívás: +36 23 452 217">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      +36 23 452 217
+    </a>
+    <button id="menugomb" aria-expanded="false" aria-label="Menü megnyitása"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav id="fiok" class="fiok" aria-label="Mobil navigáció">
+  <a href="#szolgaltatasok">Szolgáltatások</a>
+  <a href="#folyamat">Folyamat</a>
+  <a href="#referenciak">Munkáink</a>
+  <a href="#miert">Miért mi</a>
+  <a href="#gyik">GYIK</a>
+  <a href="#ajanlat">Ajánlatkérés</a>
+  <span class="fiok-tel">Hívjon: <a href="tel:+3623452217" style="font-size:1.1rem;opacity:1;transform:none;display:inline">+36 23 452 217</a></span>
+</nav>
+
+<!-- ======================= HERO ======================= -->
+<section class="hero" id="kezdet">
+  <div class="aurora" aria-hidden="true"><span class="au1"></span><span class="au2"></span><span class="au3"></span></div>
+  <div class="erezet" aria-hidden="true"></div>
+  <span class="por" aria-hidden="true"></span><span class="por" aria-hidden="true"></span><span class="por" aria-hidden="true"></span><span class="por" aria-hidden="true"></span><span class="por" aria-hidden="true"></span><span class="por" aria-hidden="true"></span><span class="por" aria-hidden="true"></span>
+
+  <div class="wrap hero-tart">
+    <p class="szemold belep">Saját műhely · Budakeszi</p>
+    <h1 class="belep b2">Bútor, ami <span class="kiem">milliméterre</span> oda való.</h1>
+    <p class="forgo-sor belep b3" aria-hidden="true">A műhelyből:&nbsp;<span class="forgo-tok"><span id="forgo" data-szavak='["konyhabútor","gardrób","belső ajtó","egyedi bútor","tömörfa asztal"]'>konyhabútor</span></span></p>
+    <p class="hero-al belep b3">Konyhabútor, beépített szekrény, belső ajtók és egyedi bútorok — tervezéstől a beépítésig, egy műhelyből. <b>Díjmentes felmérés, pontos árajánlat.</b></p>
+    <div class="hero-cta belep b4">
+      <a class="gomb gomb-tolgy" href="tel:+3623452217">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        Hívás most
+      </a>
+      <a class="gomb gomb-korvonal" href="#ajanlat">Árajánlatot kérek</a>
+    </div>
+    <div class="bizalom belep b4">
+      <span class="chip"><span class="csillag">★ 5,0</span> Google-értékelés</span>
+      <span class="chip">Saját műhely Budakeszin</span>
+      <span class="chip">Felmérés díjmentesen</span>
+    </div>
+  </div>
+
+  <div class="lebego" aria-hidden="true"><span class="nagy">★ 5,0</span><small>Google-átlag<br>helyi műhely</small></div>
+  <div class="gorgesjelzo" aria-hidden="true"></div>
+
+  <div class="retegek" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" data-melyseg="-0.04"><path fill="#ece1cb" d="M0 60V22c120-8 260 6 400 2s300-12 460-6 340 14 580 4v38z"/></svg>
+    <svg viewBox="0 0 1440 96" preserveAspectRatio="none" data-melyseg="-0.09">
+      <rect y="0" width="1440" height="30" fill="#dccbab"/>
+      <rect y="33" width="1440" height="30" fill="#d2bf9c"/>
+      <rect y="66" width="1440" height="30" fill="#c9b48e"/>
+      <g stroke="#33261a" stroke-opacity=".18" stroke-width="2"><path d="M240 0v30M820 0v30M1220 0v30M90 33v30M560 33v30M1040 33v30M360 66v30M760 66v30M1330 66v30"/></g>
+      <g fill="none" stroke="#33261a" stroke-opacity=".1" stroke-width="1.4"><path d="M0 14c160-5 320 6 480 2s360-6 520 0 300 4 440-2M0 48c200-6 380 6 560 1s340-5 520 1 260 3 360-1M0 82c180-5 360 5 540 1s380-5 540 1 240 2 360-2"/></g>
+    </svg>
+  </div>
+</section>
+
+<!-- ======================= FUTÓSZALAG ======================= -->
+<div class="szalag" aria-hidden="true">
+  <div class="szalag-belso">
+    <span>Konyhabútor</span><span>•</span><span>Gardrób</span><span>•</span><span>Beépített szekrény</span><span>•</span><span>Belső ajtók</span><span>•</span><span>Egyedi bútor</span><span>•</span><span>Lépcső, korlát</span><span>•</span><span>Javítás</span><span>•</span>
+    <span>Konyhabútor</span><span>•</span><span>Gardrób</span><span>•</span><span>Beépített szekrény</span><span>•</span><span>Belső ajtók</span><span>•</span><span>Egyedi bútor</span><span>•</span><span>Lépcső, korlát</span><span>•</span><span>Javítás</span><span>•</span>
+  </div>
+</div>
+
+<div class="fecskefarok" aria-hidden="true"></div>
+
+<!-- ======================= SZOLGÁLTATÁSOK ======================= -->
+<!-- MEGJEGYZÉS: a szolgáltatáslistát élesítés előtt egyeztesd a mesterrel -->
+<section class="furner-sav" id="szolgaltatasok">
+  <div class="wrap">
+    <div class="szekcio-fej felfed">
+      <p class="szemold">Mivel foglalkozunk</p>
+      <h2>A tervrajztól a kész bútorig</h2>
+      <p class="leiras">Nem katalógusból választ — azt gyártjuk le, ami az Ön teréhez, méreteihez és ízléséhez készül.</p>
+    </div>
+    <div class="szolg-racs">
+      <article class="kartya szolg felfed"><span class="ikon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 12h18M12 5v7M8 15h2m4 0h2"/></svg></span><h3>Konyhabútor méretre</h3><p>Egyedi konyhák tervezése és gyártása — a gépek helyével, fiókokkal, okos tárolással.</p></article>
+      <article class="kartya szolg felfed" data-keses="80"><span class="ikon"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M9.5 11v2m5-2v2"/></svg></span><h3>Beépített szekrény, gardrób</h3><p>Faltól falig, plafonig — tolóajtós és nyílóajtós megoldások, belső elrendezéssel.</p></article>
+      <article class="kartya szolg felfed" data-keses="160"><span class="ikon"><svg viewBox="0 0 24 24"><path d="M4 21V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v17"/><path d="M4 21h16M12 11h.01"/><path d="M15 8h5v13"/></svg></span><h3>Belső ajtók, nyílászárók</h3><p>Ajtók készítése, cseréje és javítása — régi tokokhoz igazítva is.</p></article>
+      <article class="kartya szolg felfed" data-keses="240"><span class="ikon"><svg viewBox="0 0 24 24"><path d="M3 20h4v-4h4v-4h4V8h4V4"/><path d="M3 20V4"/></svg></span><h3>Lépcső, korlát, lambéria</h3><p>Belső falépcsők, korlátok és burkolatok gyártása, felújítása.</p></article>
+      <article class="kartya szolg felfed"><span class="ikon"><svg viewBox="0 0 24 24"><rect x="3" y="10" width="18" height="4" rx="1"/><path d="M6 14v6m12-6v6M8 10V7h8v3"/></svg></span><h3>Egyedi bútorok</h3><p>Étkezőasztal, polcrendszer, komód, íróasztal — ahogy elképzelte.</p></article>
+      <article class="kartya szolg felfed" data-keses="80"><span class="ikon"><svg viewBox="0 0 24 24"><path d="m14 5 5 5-9 9H5v-5z"/><path d="m13 6 3-3 5 5-3 3"/></svg></span><h3>Javítás, felújítás</h3><p>Megkopott bútorok újraélesztése, zsanér- és fiókcserék, igazítások.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FOLYAMAT ======================= -->
+<section id="folyamat">
+  <div class="wrap">
+    <div class="szekcio-fej felfed">
+      <p class="szemold">Így készül</p>
+      <h2>Négy lépés a kész bútorig</h2>
+    </div>
+    <div class="idov">
+      <div class="lepes felfed"><h3>Beszéljük meg</h3><p>Telefonon vagy az ajánlatkérőn elmondja, mire van szüksége.</p><span class="ido">2 perc</span></div>
+      <div class="lepes felfed" data-keses="100"><h3>Felmérés és terv</h3><p>Helyszíni mérés milliméterre, anyag- és színminták, javaslatok.</p><span class="ido">Díjmentes</span></div>
+      <div class="lepes felfed" data-keses="200"><h3>Gyártás a műhelyben</h3><p>Budakeszi műhelyünkben készül minden elem — egyeztetett határidőre.</p><span class="ido">Pontos határidő</span></div>
+      <div class="lepes felfed" data-keses="300"><h3>Beépítés</h3><p>Helyszíni szerelés tisztán, az utolsó fogantyúig — garanciával.</p><span class="ido">Garanciával</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="fecskefarok" aria-hidden="true"></div>
+
+<!-- ======================= SZÁMOK ======================= -->
+<section class="furner-sav">
+  <div class="wrap szamsor">
+    <div class="felfed"><span class="szam-ertek" data-cel="5" data-tiz="1">0,0</span><span class="cimke">Google-átlag</span></div>
+    <div class="felfed" data-keses="100"><span class="szam-ertek" data-cel="100" data-uto="%">0</span><span class="cimke">Méretre gyártva</span></div>
+    <div class="felfed" data-keses="200"><span class="szam-ertek" data-cel="4">0</span><span class="cimke">Lépés a kész bútorig</span></div>
+    <div class="felfed" data-keses="300"><span class="szam-ertek" data-cel="1">0</span><span class="cimke">Kézben: terv → beépítés</span></div>
+  </div>
+</section>
+
+<div class="orias" aria-hidden="true"><div class="orias-belso"><span>Fa • Méret • Műhely • Precízió •&nbsp;</span><span>Fa • Méret • Műhely • Precízió •&nbsp;</span></div></div>
+
+<!-- ======================= REFERENCIÁK ======================= -->
+<section id="referenciak">
+  <div class="wrap">
+    <div class="szekcio-fej felfed">
+      <p class="szemold">Munkáink</p>
+      <h2>Ami a műhelyből kikerült</h2>
+    </div>
+    <div class="ref-racs">
+      <article class="kartya ref felfed"><div class="erezet" aria-hidden="true"></div><p class="ref-cimke">Családi ház · Budakeszi</p><h3>Konyhabútor, L-alakban</h3><div class="ref-lanc"><span>tervezés</span><span>gyártás</span><span>gépbeépítés</span><span>szerelés</span></div></article>
+      <article class="kartya ref felfed" data-keses="90"><div class="erezet" aria-hidden="true"></div><p class="ref-cimke">Hálószoba</p><h3>Tolóajtós gardrób</h3><div class="ref-lanc"><span>faltól falig</span><span>belső elrendezés</span></div></article>
+      <article class="kartya ref felfed" data-keses="180"><div class="erezet" aria-hidden="true"></div><p class="ref-cimke">Lakásfelújítás</p><h3>Belső ajtók cseréje</h3><div class="ref-lanc"><span>bontás</span><span>tokok igazítása</span><span>új ajtólapok</span></div></article>
+      <article class="kartya ref felfed" data-keses="270"><div class="erezet" aria-hidden="true"></div><p class="ref-cimke">Étkező</p><h3>Tömörfa asztal + pad</h3><div class="ref-lanc"><span>egyedi méret</span><span>felületkezelés</span></div></article>
+    </div>
+    <p class="foto-jegyzet felfed"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>A kártyák helyére a műhely valódi munkafotói kerülnek — a fa önmagáért beszél.</p>
+  </div>
+</section>
+
+<div class="fecskefarok" aria-hidden="true"></div>
+
+<!-- ======================= MIÉRT MI ======================= -->
+<!-- MEGJEGYZÉS: ha lesznek Google-vélemények, ez a blokk cserélhető véleményekre -->
+<section class="furner-sav" id="miert">
+  <div class="wrap">
+    <div class="szekcio-fej felfed">
+      <p class="szemold">Miért helyi műhely?</p>
+      <h2>Amit egy bútoráruház nem tud</h2>
+    </div>
+    <div class="miert-racs">
+      <article class="kartya miert felfed"><h3>Méretre, nem majdnem</h3><p>Nem a lakást igazítjuk a bútorhoz, hanem a bútort a lakáshoz — ferde falhoz, régi tokhoz, kihasználatlan sarokhoz is.</p></article>
+      <article class="kartya miert felfed" data-keses="100"><h3>Egy kéz, végig</h3><p>Aki felméri, az tervezi, gyártja és szereli is be. Nincs alvállalkozói lánc, nincs mutogatás.</p></article>
+      <article class="kartya miert felfed" data-keses="200"><h3>Itt vagyunk a szomszédban</h3><p>Budakeszi műhely: gyors egyeztetés, elérhető mester — és ha évek múlva igazítani kell, akkor is megtalál minket.</p></article>
+    </div>
+    <p class="google-cimke felfed"><span class="pont">5,0</span> értékelés a Google-ön</p>
+  </div>
+</section>
+
+<!-- ======================= GYIK ======================= -->
+<section id="gyik">
+  <div class="wrap">
+    <div class="szekcio-fej felfed">
+      <p class="szemold">Gyakori kérdések</p>
+      <h2>Amit a bútorról kérdezni szoktak</h2>
+    </div>
+    <div class="gyik">
+      <div class="gyik-t felfed">
+        <button class="gyik-k" aria-expanded="false">Mennyi idő alatt készül el egy konyhabútor?<span class="jel">+</span></button>
+        <div class="gyik-p"><p>A felmérés és a tervek jóváhagyása után a gyártás a műhelyünkben zajlik — a pontos határidőt az árajánlatban írásban rögzítjük, és tartjuk. Az időigény a bútor méretétől és az anyagok beszerzésétől függ.</p></div>
+      </div>
+      <div class="gyik-t felfed" data-keses="70">
+        <button class="gyik-k" aria-expanded="false">Hozhatok saját tervet vagy képet?<span class="jel">+</span></button>
+        <div class="gyik-p"><p>Természetesen — sőt, az a legjobb kiindulás. Hozzon fotót, rajzot vagy csak egy elképzelést, mi pedig hozzáigazítjuk a valós méretekhez és az anyagokhoz, és megmondjuk, mi kivitelezhető belőle.</p></div>
+      </div>
+      <div class="gyik-t felfed" data-keses="140">
+        <button class="gyik-k" aria-expanded="false">Hol vállalnak munkát?<span class="jel">+</span></button>
+        <div class="gyik-p"><p>Budakeszin és környékén, valamint Budapesten. A műhely Budakeszin van, így a környéken különösen rugalmasan tudunk egyeztetni és szállítani.</p></div>
+      </div>
+      <div class="gyik-t felfed" data-keses="210">
+        <button class="gyik-k" aria-expanded="false">Megéri régi bútort javíttatni?<span class="jel">+</span></button>
+        <div class="gyik-p"><p>Sokszor igen — egy jó anyagból készült régi bútor felújítva évtizedekig szolgál még, és gyakran kevesebbe kerül, mint egy új. Megnézzük, és őszintén megmondjuk, ha nem éri meg.</p></div>
+      </div>
+      <div class="gyik-t felfed" data-keses="280">
+        <button class="gyik-k" aria-expanded="false">Milyen anyagokkal dolgoznak?<span class="jel">+</span></button>
+        <div class="gyik-p"><p>Tömörfával, minőségi bútorlapokkal és a hozzájuk való vasalatokkal — az anyagot mindig a felhasználáshoz és a kerethez igazítjuk, mintákat a felméréskor hozunk.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="fecskefarok" aria-hidden="true"></div>
+
+<!-- ======================= AJÁNLATKÉRÉS ======================= -->
+<section class="furner-sav" id="ajanlat">
+  <div class="wrap ajanlat-racs">
+    <div class="felfed">
+      <p class="szemold">Ajánlatkérés</p>
+      <h2>Mérjük fel — díjmentesen</h2>
+      <p class="leiras" style="margin-bottom:1.5rem">Három rövid lépés, fél perc — és visszahívjuk. Vagy hívjon munkaidőben:</p>
+      <a class="gomb gomb-tolgy" href="tel:+3623452217" style="margin-bottom:1.5rem">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+        +36 23 452 217
+      </a>
+      <p class="leiras" style="font-size:.95rem">Budakeszin és környékén, valamint Budapesten dolgozunk. Fotó a helyszínről sokat segít az árajánlatnál.</p>
+    </div>
+
+    <div class="varazslo felfed" data-keses="120">
+      <div id="v-torzs">
+        <div class="v-pontsor" aria-hidden="true">
+          <span class="v-pont kesz">1</span><span class="v-vonal"></span>
+          <span class="v-pont">2</span><span class="v-vonal"></span>
+          <span class="v-pont">3</span>
+        </div>
+
+        <div class="v-lepes aktiv">
+          <p class="v-cim">Mire kér ajánlatot?</p>
+          <div class="v-opciok">
+            <label class="v-opcio"><input type="radio" name="vmunka" value="Konyhabútor"><span class="v-opcio-tart"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 12h18M12 5v7"/></svg>Konyhabútor</span></label>
+            <label class="v-opcio"><input type="radio" name="vmunka" value="Gardrób, szekrény"><span class="v-opcio-tart"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18"/></svg>Gardrób, beépített szekrény</span></label>
+            <label class="v-opcio"><input type="radio" name="vmunka" value="Ajtó, nyílászáró"><span class="v-opcio-tart"><svg viewBox="0 0 24 24"><path d="M4 21V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v17"/><path d="M4 21h16M12 11h.01"/></svg>Ajtó, nyílászáró</span></label>
+            <label class="v-opcio"><input type="radio" name="vmunka" value="Egyedi bútor"><span class="v-opcio-tart"><svg viewBox="0 0 24 24"><rect x="3" y="10" width="18" height="4" rx="1"/><path d="M6 14v6m12-6v6"/></svg>Egyedi bútor</span></label>
+            <label class="v-opcio"><input type="radio" name="vmunka" value="Javítás, felújítás"><span class="v-opcio-tart"><svg viewBox="0 0 24 24"><path d="m14 5 5 5-9 9H5v-5z"/></svg>Javítás, felújítás</span></label>
+            <label class="v-opcio"><input type="radio" name="vmunka" value="Egyéb"><span class="v-opcio-tart"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.8.3-.9 1-.9 1.7M12 17h.01"/></svg>Egyéb / nem tudom</span></label>
+          </div>
+        </div>
+
+        <div class="v-lepes">
+          <p class="v-cim">Néhány részlet</p>
+          <div class="mezo">
+            <label for="v-mikor">Mikor lenne aktuális?</label>
+            <select id="v-mikor">
+              <option>1 hónapon belül</option>
+              <option>1–3 hónapon belül</option>
+              <option>3 hónapon túl</option>
+              <option>Még csak tervezem, tájékozódom</option>
+            </select>
+          </div>
+          <div class="mezo">
+            <label for="v-uzenet">Rövid leírás <span style="text-transform:none;letter-spacing:0;color:var(--ceruza)">(nem kötelező)</span></label>
+            <textarea id="v-uzenet" placeholder="Pl. 3,2 m széles gardrób a hálóba, tolóajtóval, tükörrel…"></textarea>
+          </div>
+        </div>
+
+        <div class="v-lepes">
+          <p class="v-cim">Hogyan érjük el?</p>
+          <div class="mezo"><label for="v-nev">Név</label><input id="v-nev" type="text" autocomplete="name" placeholder="Kovács Anna"></div>
+          <div class="mezo"><label for="v-tel">Telefonszám</label><input id="v-tel" type="tel" autocomplete="tel" placeholder="+36 30 …"></div>
+          <div class="mezo"><label for="v-email">E-mail <span style="text-transform:none;letter-spacing:0;color:var(--ceruza)">(nem kötelező)</span></label><input id="v-email" type="email" autocomplete="email" placeholder="nev@email.hu"></div>
+        </div>
+
+        <div id="v-hiba" role="alert"></div>
+        <div class="v-lab">
+          <button class="gomb gomb-korvonal" id="v-vissza" type="button">Vissza</button>
+          <button class="gomb gomb-tolgy" id="v-tovabb" type="button">Tovább</button>
+        </div>
+        <p class="aprobetu">Adatait kizárólag a kapcsolatfelvételhez használjuk.</p>
+      </div>
+
+      <div class="v-siker" id="v-siker">
+        <div class="pipa"><svg viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></svg></div>
+        <h3 style="margin-bottom:.5rem">Köszönjük!</h3>
+        <p class="leiras" style="margin-inline:auto">Hamarosan visszahívjuk. Ha sürgős, hívjon: <a href="tel:+3623452217" style="color:var(--tolgy);font-weight:700">+36 23 452 217</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= LÁBLÉC ======================= -->
+<footer class="lablec">
+  <div class="wrap">
+    <div class="lablec-racs">
+      <div><h4>Bege és Társa Bt.</h4><p>Asztalosműhely<br>2092 Budakeszi, Csák József u. 28.</p></div>
+      <div><h4>Elérhetőség</h4><a class="tel-nagy" href="tel:+3623452217">+36 23 452 217</a><p style="margin-top:.4rem">Hívjon munkaidőben, vagy írjon az ajánlatkérőn</p></div>
+      <div><h4>Hol dolgozunk</h4><p>Budakeszi és környéke,<br>Budapest</p></div>
+    </div>
+    <div class="lablec-also">
+      <span>© <span id="ev"></span> Bege és Társa Bt. — Minden jog fenntartva.</span>
+      <span>Ez az oldal bemutató minta. Készítette: <b style="color:var(--dio)">[A Te Vállalkozásod]</b></span>
+    </div>
+  </div>
+</footer>
+
+<a class="hivosav" href="tel:+3623452217">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+  Hívás: +36 23 452 217
+</a>
+
+<button id="vissza-fel" aria-label="Vissza az oldal tetejére"><svg viewBox="0 0 24 24"><path d="m6 14 6-6 6 6"/></svg></button>
+
+<script>
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fejlec=document.getElementById('fejlec'),halad=document.getElementById('halad'),btFel=document.getElementById('vissza-fel');
+let varakozik=false;
+function gorgetes(){
+  fejlec.classList.toggle('tomor',scrollY>24);
+  const h=document.documentElement.scrollHeight-innerHeight;
+  halad.style.width=(h>0?scrollY/h*100:0)+'%';
+  if(btFel)btFel.classList.toggle('lathato',scrollY>600);
+  if(!RM)document.querySelectorAll('[data-melyseg]').forEach(el=>{el.style.transform='translateY('+(scrollY*parseFloat(el.dataset.melyseg))+'px)'});
+}
+addEventListener('scroll',()=>{if(!varakozik){requestAnimationFrame(()=>{gorgetes();varakozik=false});varakozik=true}},{passive:true});
+gorgetes();
+
+// Mobil menü
+const mgomb=document.getElementById('menugomb'),fiok=document.getElementById('fiok');
+function menuzar(){fiok.classList.remove('nyitva');mgomb.classList.remove('aktiv');mgomb.setAttribute('aria-expanded','false');document.body.style.overflow=''}
+mgomb.addEventListener('click',()=>{
+  const ny=!fiok.classList.contains('nyitva');
+  if(ny){fiok.classList.add('nyitva');mgomb.classList.add('aktiv');mgomb.setAttribute('aria-expanded','true');document.body.style.overflow='hidden'}
+  else menuzar();
+});
+fiok.querySelectorAll('a').forEach(a=>a.addEventListener('click',menuzar));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&fiok.classList.contains('nyitva'))menuzar()});
+
+// Felfedés görgetésre
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const el=e.target;el.style.transitionDelay=(el.dataset.keses||0)+'ms';el.classList.add('lathato');io.unobserve(el)}})},{threshold:.12});
+document.querySelectorAll('.felfed').forEach(el=>io.observe(el));
+
+// Számlálók
+function szamol(el){
+  const cel=parseFloat(el.dataset.cel),tiz=+(el.dataset.tiz||0),uto=el.dataset.uto||'';
+  if(RM){el.textContent=cel.toFixed(tiz).replace('.',',')+uto;return}
+  const t0=performance.now(),T=1400;
+  (function lep(t){const p=Math.min((t-t0)/T,1),e2=1-Math.pow(1-p,3);
+    el.textContent=(cel*e2).toFixed(tiz).replace('.',',')+uto;
+    if(p<1)requestAnimationFrame(lep)})(t0);
+}
+const io2=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){szamol(e.target);io2.unobserve(e.target)}})},{threshold:.6});
+document.querySelectorAll('.szam-ertek').forEach(el=>io2.observe(el));
+
+// GYIK
+document.querySelectorAll('.gyik-k').forEach(k=>k.addEventListener('click',()=>{
+  const t=k.parentElement,p=t.querySelector('.gyik-p'),ny=t.classList.toggle('nyitva');
+  k.setAttribute('aria-expanded',ny);
+  p.style.maxHeight=ny?p.scrollHeight+'px':'0';
+}));
+
+// Ajánlatkérő varázsló (demó — élesben itt kell bekötni az e-mail küldést)
+const vLepesek=[...document.querySelectorAll('.v-lepes')],vPontok=[...document.querySelectorAll('.v-pont')];
+const vVissza=document.getElementById('v-vissza'),vTovabb=document.getElementById('v-tovabb'),vHiba=document.getElementById('v-hiba');
+let vi=0;
+function vMutat(){
+  vLepesek.forEach((l,i)=>l.classList.toggle('aktiv',i===vi));
+  vPontok.forEach((p,i)=>p.classList.toggle('kesz',i<=vi));
+  vVissza.style.visibility=vi===0?'hidden':'visible';
+  vTovabb.textContent=vi===vLepesek.length-1?'Ajánlatkérés elküldése':'Tovább';
+  vHiba.textContent='';
+}
+function vRendben(){
+  if(vi===0){
+    if(document.querySelector('input[name="vmunka"]:checked'))return true;
+    vHiba.textContent='Válasszon egyet a folytatáshoz.';return false;
+  }
+  if(vi===2){
+    const n=document.getElementById('v-nev'),t=document.getElementById('v-tel');let ok=true;
+    [n,t].forEach(m=>{const j=m.value.trim()!=='';m.classList.toggle('hibas',!j);if(!j)ok=false});
+    if(!ok)vHiba.textContent='A név és a telefonszám kitöltése szükséges.';
+    return ok;
+  }
+  return true;
+}
+vTovabb.addEventListener('click',()=>{
+  if(!vRendben())return;
+  if(vi<vLepesek.length-1){vi++;vMutat()}
+  else{document.getElementById('v-torzs').style.display='none';document.getElementById('v-siker').style.display='block'}
+});
+vVissza.addEventListener('click',()=>{if(vi>0){vi--;vMutat()}});
+vMutat();
+
+// PRÉMIUM+: betűnkénti címsor
+const h1el=document.querySelector('.hero h1');
+if(h1el&&!RM){
+  h1el.classList.remove('belep','b2');h1el.style.opacity=1;
+  let bi=0;
+  (function szet(cs){[...cs.childNodes].forEach(n=>{
+    if(n.nodeType===3){const fr=document.createDocumentFragment();
+      for(const ch of n.textContent){if(ch.trim()===''){fr.appendChild(document.createTextNode(ch))}else{const s=document.createElement('span');s.className='betu';s.style.setProperty('--i',bi++);s.textContent=ch;fr.appendChild(s)}}
+      n.replaceWith(fr);}
+    else if(n.nodeType===1&&n.tagName!=='BR')szet(n);
+  })})(h1el);
+}
+// PRÉMIUM+: forgó kulcsszó
+const forgo=document.getElementById('forgo');
+if(forgo&&!RM){
+  const szavak=JSON.parse(forgo.dataset.szavak);let fi=0;
+  setInterval(()=>{forgo.classList.add('valt');setTimeout(()=>{fi=(fi+1)%szavak.length;forgo.textContent=szavak[fi];forgo.classList.remove('valt')},360)},2600);
+}
+// PRÉMIUM+: kurzort követő fénykör
+const fk=document.getElementById('fenykor');
+if(fk&&!RM&&matchMedia('(pointer:fine)').matches){
+  addEventListener('mousemove',e=>{document.body.classList.add('egerrel');fk.style.transform='translate('+(e.clientX-260)+'px,'+(e.clientY-260)+'px)'},{passive:true});
+}
+
+// Vissza az elejére + évszám
+if(btFel)btFel.addEventListener('click',()=>scrollTo({top:0,behavior:RM?'auto':'smooth'}));
+document.getElementById('ev').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
