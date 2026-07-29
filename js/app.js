@@ -15,7 +15,7 @@
   function cfg() {
     var c = window.GRANIVEL_CONFIG || {};
     return {
-      email:     c.email || ['info', 'granivel.hu'].join('@'),
+      email:     c.email || ['kapcsolat', 'granivel.hu'].join('@'),
       phone:     (c.phone || '').trim(),
       endpoint:  c.formEndpoint || '',
       accessKey: c.web3formsKey || ''
@@ -38,8 +38,6 @@
   if (loader) loaderTimer = setTimeout(skipLoader, 2900);
 
   /* ============================================================== mobilmenü */
-  var mobileNav = $('#gv-mobilenav');
-
   function setMenu(open) {
     document.body.classList.toggle('gv-menu-open', !!open);
     var burger = $('#gv-burger');
@@ -225,6 +223,13 @@
     }
 
     raf = requestAnimationFrame(loop);
+  }
+
+  // Csak egyszer indul el, és csak ha van elég hely hozzá.
+  function maybeStartCanvas() {
+    if (reduced || raf || !canvas) return;
+    if (window.innerWidth <= 720) return;
+    initCanvas();
   }
 
   /* ============================================== csomag- és extraválasztás */
@@ -529,6 +534,9 @@
       sizeCanvas();
       updateProcess();
       fitPreviews();
+      // Ha az ablak közben átlépi a 720 képpontos határt, a hero háttér eddig
+      // csak akkor futott, ha már betöltéskor is elég széles volt az ablak.
+      maybeStartCanvas();
     });
 
     onScroll();
@@ -543,7 +551,7 @@
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitPreviews);
     window.addEventListener('load', fitPreviews);
 
-    if (!reduced && window.innerWidth > 720) initCanvas();
+    maybeStartCanvas();
   }
 
   if (document.readyState === 'loading') {

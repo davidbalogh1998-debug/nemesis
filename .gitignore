@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Claude Code helyi beállításai — a korábbi csomagban ez tartalmazta a
+# szerver IP-jét, a deploy felhasználót és a webgyökér útvonalát, ezért
+# sem a repóba, sem a webtárhelyre nem való.
+.claude/

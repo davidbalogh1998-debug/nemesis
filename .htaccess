@@ -47,6 +47,17 @@ AddDefaultCharset UTF-8
   </FilesMatch>
 </IfModule>
 
+# ------------------------------------------------- fejlesztői fájlok tiltása
+# A rejtett mappák (.git, .claude) és a projekt-dokumentáció nem tartoznak a
+# látogatóra. Ha véletlenül felkerülnek, itt akkor sem szolgáljuk ki őket.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule (^|/)\.(?!well-known(/|$)) - [F,L]
+</IfModule>
+<FilesMatch "(^\.|^README\.md$|\.(md|log|bak|orig)$)">
+  Require all denied
+</FilesMatch>
+
 # ------------------------------------------------------- biztonsági fejlécek
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"

@@ -2,7 +2,9 @@
 User-agent: *
 Allow: /
 
-# A portfólió demóoldalak mintaprojektek, nem indexeljük őket.
-Disallow: /munkaink/
+# A portfólió demóoldalak mintaprojektek. Nem tiltjuk le őket itt: mindegyik
+# oldal saját <meta name="robots" content="noindex, nofollow"> címkét visel,
+# amit a kereső csak akkor lát, ha be is olvashatja az oldalt. Egy Disallow
+# sor éppen ezt akadályozná meg, és a demók így indexelhetők maradnának.
 
 Sitemap: https://www.granivel.hu/sitemap.xml

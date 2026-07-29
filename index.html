@@ -42,6 +42,17 @@
 <!-- Stílus -->
 <link rel="stylesheet" href="css/styles.css">
 
+<!-- JavaScript nélküli tartalék: a betöltőt csak a JS tünteti el, ezért JS nélkül
+     azonnal el kell rejteni, különben végleg eltakarja az oldalt. A mobilmenüt
+     nyitó gomb is JS-t igényel, így nélküle a néma gomb helyett a lábléc
+     hivatkozásai maradnak. -->
+<noscript>
+  <style>
+    #gv-loader { display: none !important; }
+    #gv-burger { display: none !important; }
+  </style>
+</noscript>
+
 <!-- Strukturált adatok -->
 <script type="application/ld+json">
 {
@@ -169,7 +180,7 @@
           <span style="width:44px; height:1px; background:rgba(182,130,53,.8); display:block;"></span>
           <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Egyedi weboldalak</span>
         </div>
-        <h1 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(38px,6.4vw,86px); line-height:1.03; letter-spacing:-.015em; margin:0 0 26px; color:#f6efe4; text-wrap:pretty;">Weboldalak, amelyek mellett<br style="display:none">nem lehet csak úgy elmenni.</h1>
+        <h1 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(38px,6.4vw,86px); line-height:1.03; letter-spacing:-.015em; margin:0 0 26px; color:#f6efe4; text-wrap:pretty;">Weboldalak, amelyek mellett nem lehet csak úgy elmenni.</h1>
         <p data-reveal style="font-family:'Cormorant Garamond',serif; font-size:clamp(19px,2.3vw,29px); line-height:1.4; font-style:italic; color:rgba(239,231,219,.78); margin:0 0 26px; max-width:24ch;">Egyedi digitális élményeket készítünk olyan vállalkozásoknak, amelyek többet akarnak mutatni magukból.</p>
         <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.62); margin:0 0 38px; max-width:60ch;">A Granivel prémium, egyedi weboldalakat tervez és épít. Nem sablonokban gondolkodunk. Minden vállalkozás számára saját vizuális világot, történetet és működő értékesítési rendszert hozunk létre.</p>
         <div data-reveal style="display:flex; flex-wrap:wrap; gap:14px;">
@@ -227,7 +238,7 @@
         <span style="font-size:12px; letter-spacing:.28em; text-transform:uppercase; color:rgba(226,189,127,.9);">Második fejezet — a világok</span>
       </div>
       <h2 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:300; font-size:clamp(34px,5.4vw,72px); line-height:1.06; margin:0 0 24px; color:#f6efe4; max-width:18ch; letter-spacing:-.015em;">Három iparág. Három külön vizuális világ.</h2>
-      <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.6); margin:0 0 12px; max-width:62ch;">Az alábbi oldalak mintaprojektek: valódi budapesti és budakeszi vállalkozásokra szabott demók, amelyeket a Granivel készített annak bemutatására, hogyan néz ki egy iparágra épített, nem sablonos weboldal. Mindegyik megnyitható és végigböngészhető.</p>
+      <p data-reveal style="font-size:16px; line-height:1.85; color:rgba(239,231,219,.6); margin:0 0 12px; max-width:62ch;">Az alábbi oldalak mintaprojektek: valódi, Budapest és környéke vállalkozásaira szabott demók, amelyeket a Granivel készített annak bemutatására, hogyan néz ki egy iparágra épített, nem sablonos weboldal. Mindegyik megnyitható és végigböngészhető.</p>
     </div>
   </section>
 
@@ -235,7 +246,7 @@
     <div data-stack=".95fr 1.05fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(34px,5vw,74px); align-items:center;">
       <div>
         <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
-          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">01</span>
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">04</span>
           <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#8fa06f; border:1px solid rgba(143,160,111,.45); padding:6px 12px;">Virágműhely</span>
         </div>
         <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Ágas-bogas virágműhely</h3>
@@ -291,7 +302,7 @@
       </div>
       <div>
         <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
-          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">02</span>
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">05</span>
           <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#7fa5d8; border:1px solid rgba(127,165,216,.45); padding:6px 12px;">Villanyszerelés</span>
         </div>
         <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Power4U villanyszerelő</h3>
@@ -311,7 +322,7 @@
     <div data-stack=".95fr 1.05fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(34px,5vw,74px); align-items:center;">
       <div>
         <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
-          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">03</span>
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">06</span>
           <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#d4b46a; border:1px solid rgba(212,180,106,.45); padding:6px 12px;">Szalon &amp; barber</span>
         </div>
         <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Fantasy Salon &amp; Barber</h3>
@@ -443,7 +454,7 @@
       </div>
       <div>
         <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
-          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">06</span>
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">07</span>
           <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#c39a6b; border:1px solid rgba(195,154,107,.45); padding:6px 12px;">Asztalosműhely</span>
         </div>
         <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Bege és Társa asztalosműhely</h3>
@@ -463,7 +474,7 @@
     <div data-stack=".95fr 1.05fr" style="max-width:1360px; margin:0 auto; display:grid; grid-template-columns:.95fr 1.05fr; gap:clamp(34px,5vw,74px); align-items:center;">
       <div>
         <div data-reveal style="display:flex; align-items:baseline; gap:16px; margin-bottom:18px;">
-          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">07</span>
+          <span style="font-family:'Cormorant Garamond',serif; font-size:56px; line-height:1; color:rgba(182,130,53,.35); font-variant-numeric:tabular-nums;">08</span>
           <span style="font-size:11.5px; letter-spacing:.24em; text-transform:uppercase; color:#8fb4c9; border:1px solid rgba(143,180,201,.45); padding:6px 12px;">Autószerviz</span>
         </div>
         <h3 data-reveal style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:clamp(30px,4vw,54px); line-height:1.08; margin:0 0 20px; color:#f6efe4;">Mal-Car autószerviz</h3>
@@ -878,8 +889,10 @@
         <aside style="border-left:1px solid rgba(239,231,219,.12); padding-left:clamp(20px,3vw,40px);">
           <h3 style="font-family:'Cormorant Garamond',serif; font-weight:400; font-size:28px; margin:0 0 16px; color:#f6efe4;">Inkább írnál?</h3>
           <p style="font-size:15px; line-height:1.85; color:rgba(239,231,219,.58); margin:0 0 22px;">Egy rövid levél is elég. Néhány kérdéssel visszaírunk, és küldünk egy ingyenes mintát arról, hogyan nézne ki a te oldalad.</p>
-          <a id="gv-phone" href="#kapcsolat" hidden style="min-height:48px; display:none; align-items:center; padding:0 22px; margin-left:10px; border:1px solid rgba(239,231,219,.24); color:#efe7db; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Telefon</a>
-          <a id="gv-mail" href="#kapcsolat" style="min-height:48px; display:inline-flex; align-items:center; padding:0 22px; border:1px solid rgba(239,231,219,.24); color:#efe7db; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">E-mail írása</a>
+          <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <a id="gv-phone" href="#kapcsolat" hidden style="min-height:48px; display:none; align-items:center; padding:0 22px; border:1px solid rgba(239,231,219,.24); color:#efe7db; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">Telefon</a>
+            <a id="gv-mail" href="#kapcsolat" style="min-height:48px; display:inline-flex; align-items:center; padding:0 22px; border:1px solid rgba(239,231,219,.24); color:#efe7db; font-size:13px; letter-spacing:.12em; text-transform:uppercase;">E-mail írása</a>
+          </div>
           <div style="margin-top:34px; padding-top:24px; border-top:1px solid rgba(239,231,219,.1);">
             <p style="font-size:14px; line-height:1.85; color:rgba(239,231,219,.5); margin:0;">Válaszidő: általában egy munkanapon belül. A minta elkészítése nem kötelezettség, és nem kerül semmibe.</p>
           </div>

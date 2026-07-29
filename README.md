@@ -15,6 +15,28 @@ A mappa **tartalmát** (nem magát a mappát) másold a tárhely gyökerébe.
 Ügyelj arra, hogy a rejtett `.htaccess` fájl is felkerüljön — az FTP-programokban
 ehhez általában be kell kapcsolni a „rejtett fájlok megjelenítése" opciót.
 
+**Ezeket viszont ne töltsd fel** (a webhely működéséhez nem kellenek, és
+publikusan olvashatók lennének):
+
+- `.git/`, `.gitignore`
+- `.claude/` — a Claude Code helyi beállításai. A korábbi csomagban ez
+  tartalmazta a szerver IP-címét, a deploy felhasználónevet és a webgyökér
+  útvonalát; ilyesmi soha ne kerüljön ki a webre.
+- `.DS_Store` — a macOS mappaadatai
+- `README.md` — ez a fájl
+
+`rsync`-kel így néz ki:
+
+```bash
+rsync -avz --delete \
+  --exclude='.git*' --exclude='.claude/' \
+  --exclude='.DS_Store' --exclude='README.md' \
+  ./ felhasznalo@szerver:/var/www/granivel/
+```
+
+A mellékelt `.htaccess` ezeket amúgy is letiltja, ha véletlenül felkerülnének —
+de csak Apache alatt (lásd a 6. pontot).
+
 ### 2. lépés — Töltsd ki a `config.js` fájlt
 
 Ez az egyetlen fájl, amit a működéshez szerkesztened kell:
@@ -28,19 +50,22 @@ window.GRANIVEL_CONFIG = {
 };
 ```
 
-### 3. lépés — Írd át az impresszumot
+### 3. lépés — Egészítsd ki az impresszumot
 
-Nyisd meg az `impresszum/index.html` fájlt. A szaggatott kerettel jelölt mezőket
-cseréld le a valós adatokra:
+Az `impresszum/index.html` adatai ki vannak töltve, **egy mező kivételével**.
+Nyisd meg a fájlt, és keresd meg az egyetlen szaggatott kerettel jelölt sort:
 
-- a vállalkozó hivatalos neve
-- székhely
-- adószám
-- egyéni vállalkozói nyilvántartási szám
-- telefonszám
-- a tárhelyszolgáltató neve, székhelye, e-mail-címe és weboldala
+- **egyéni vállalkozói nyilvántartási szám** — ez kötelező impresszum-adat, és
+  jelenleg hiányzik. A Belügyminisztérium egyéni vállalkozói nyilvántartásában
+  (nyilvantarto.hu) az adószámoddal kikereshető.
 
-Ezután a lap tetején lévő sárga keretes figyelmeztető bekezdés törölhető.
+Amíg ez nincs kitöltve, a mező feltűnő szaggatott kerettel jelenik meg az
+oldalon — szándékosan, hogy ne lehessen véletlenül élesen hagyni.
+
+Érdemes még egyszer átnézni a **tárhelyszolgáltató** blokkot is: jelenleg
+`BlazeArts Kft.` szerepel `1096 Budapest, Thaly Kálmán utca 39.` székhellyel.
+A két adat nem feltétlenül tartozik össze — a szolgáltatód szerződésében
+vagy számláján ellenőrizd a pontos cégnevet és székhelyet.
 
 ---
 
@@ -123,22 +148,26 @@ be egy új bekezdést:
 ├── js/
 │   └── app.js              Menü, animációk, 3D hero, űrlap
 │
+├── .gitignore              A .DS_Store és a .claude/ kizárása
+│
 ├── assets/
-│   ├── alapito.jpg         ← Balogh Dávid portréja (írd felül)
-│   ├── alapito-balazs.jpg  ← Sárközi Balázs portréja (írd felül)
-│   ├── favicon.svg         Favicon (vektoros)
-│   ├── favicon-32.png      Favicon (régebbi böngészőkhöz)
+│   ├── alapito.jpg         Balogh Dávid portréja (1000 × 1250)
+│   ├── alapito-balazs.jpg  ← Sárközi Balázs portréja (még helyőrző, írd felül)
+│   ├── favicon-32.png      Favicon
 │   ├── apple-touch-icon.png
-│   ├── icon-192.png / icon-512.png
+│   ├── icon-192.png / icon-512.png        PWA-ikonok
+│   ├── icon-512-maskable.png              PWA maskable ikon
+│   ├── granivel-cimer.png  A fejléc címere
 │   ├── og-image.jpg        Megosztási előnézeti kép
 │   └── photo.jpg           (nem használt — lásd a 3. pontot)
 │
-├── impresszum/index.html   ← TÖLTSD KI a cégadatokat
+├── impresszum/index.html   ← EGY mező kitöltendő (nyilvántartási szám)
 ├── adatkezeles/index.html  Adatkezelési tájékoztató
 │
-└── munkaink/               A 8 portfólió-demó
+└── munkaink/               A portfólió-demók
     ├── agas-bogas/index.html
     ├── allatorvos/index.html
+    ├── batho-villanyszerelo/index.html   ⚠ lásd lentebb
     ├── bege-asztalos/index.html
     ├── boka-tetofedo/index.html
     ├── fantasy-salon/index.html
@@ -146,6 +175,32 @@ be egy új bekezdést:
     ├── malcar/index.html
     └── power4u/index.html
 ```
+
+### A demók megjelenítése a főoldalon
+
+A `munkaink/` mappában **kilenc** demó van, de a főoldal jelenleg **hármat**
+mutat belőlük: az állatorvosi rendelőt, a lángosost és a tetőfedőt. A többi
+`<article hidden>` attribútummal ki van kapcsolva az `index.html`-ben — a
+megjelenítéshez elég törölni róluk a `hidden` szót.
+
+A sorszámok (01–08) folytonosak, de a DOM-sorrend nem követi őket. Ha
+bekapcsolsz egy rejtett demót, ellenőrizd a sorrendet is, vagy írd át a
+sorszámát a helyére.
+
+### ⚠ `munkaink/batho-villanyszerelo/`
+
+Ez a mappa **nem úgy készült, mint a többi demó**, és jelenleg nincs bekötve
+sehova: a főoldal nem hivatkozik rá. Amiben eltér:
+
+- egyetlen ~500 kB-os, „bundlerrel" előállított fájl (React 18 + base64-be
+  ágyazott betűtípusok), nem kézzel írt HTML/CSS, mint a többi nyolc;
+- JavaScript nélkül csak egy angol nyelvű hibaüzenetet mutat;
+- szerkesztői funkció maradt benne: a képhelyekre rá lehet húzni fájlt, és a
+  komponens egy `.image-slots.state.json` fájlt próbál betölteni, ami nem
+  létezik — ez minden betöltésnél egy 404-es kérést eredményez.
+
+**Döntést igényel:** vagy építsd újra a többi demó mintájára, vagy töröld a
+mappát. Amíg így marad, ne hivatkozz rá a főoldalról.
 
 ---
 
@@ -158,13 +213,68 @@ oldal, ezt három helyen kell átírni:
    adatok (`application/ld+json`) URL-jei
 2. `sitemap.xml` — mindhárom `<loc>` elem
 3. `robots.txt` — a `Sitemap:` sor
+4. `munkaink/*/index.html` — a láblécben lévő „Készítette" hivatkozás
+   (mind a kilenc demóban `https://www.granivel.hu`)
+
+**www vagy www nélkül?** Az oldal mindenhol a `www.granivel.hu` alakot
+használja kanonikusként. Ahhoz, hogy a `granivel.hu` is ide irányítson, a
+`.htaccess` végén lévő átirányító blokkot ki kell kommentelni — enélkül a
+két cím külön oldalként viselkedik, ami rontja a keresőtalálatokat.
 
 ---
 
-## 6. Nginx tárhely esetén
+## 6. Ha nem Apache a webszerver
 
-A mellékelt `.htaccess` csak Apache alatt működik. Nginx esetén a
-szerverblokkba vedd fel az alábbiakat:
+A mellékelt `.htaccess`-t **kizárólag az Apache olvassa.** Nginx vagy Caddy
+alatt a benne lévő beállítások (404-oldal, tömörítés, gyorsítótár,
+biztonsági fejlécek) nem lépnek életbe — azokat a szerver saját
+konfigurációjába kell felvenni.
+
+Ellenőrizni így tudod, hogy élnek-e a fejlécek:
+
+```bash
+curl -sI https://www.granivel.hu/ | grep -i 'x-content-type-options\|x-frame-options'
+```
+
+Ha ez nem ad vissza semmit, akkor nem Apache szolgálja ki az oldalt (vagy nincs
+engedélyezve az `.htaccess`), és az alábbi konfigurációk valamelyike kell.
+
+### Caddy
+
+```caddy
+www.granivel.hu {
+    root * /var/www/granivel
+    file_server
+    encode gzip zstd
+
+    handle_errors {
+        @404 expression {http.error.status_code} == 404
+        rewrite @404 /404.html
+        file_server
+    }
+
+    header {
+        X-Content-Type-Options "nosniff"
+        X-Frame-Options "SAMEORIGIN"
+        Referrer-Policy "strict-origin-when-cross-origin"
+        Permissions-Policy "geolocation=(), microphone=(), camera=()"
+    }
+    header /config.js Cache-Control "no-cache, must-revalidate"
+    header /assets/* Cache-Control "public, max-age=15552000"
+    header /css/* Cache-Control "public, max-age=604800"
+    header /js/*  Cache-Control "public, max-age=604800"
+
+    # Fejlesztői fájlok elrejtése
+    @rejtett path /.* /README.md
+    respond @rejtett 404
+}
+
+granivel.hu {
+    redir https://www.granivel.hu{uri} permanent
+}
+```
+
+### Nginx
 
 ```nginx
 server {
@@ -191,6 +301,10 @@ server {
     add_header X-Content-Type-Options "nosniff" always;
     add_header X-Frame-Options "SAMEORIGIN" always;
     add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+    # Fejlesztői fájlok elrejtése
+    location ~ /\.        { deny all; }
+    location = /README.md { deny all; }
 }
 ```
 
@@ -201,11 +315,15 @@ server {
 - [ ] `config.js` — e-mail-cím kitöltve
 - [ ] `config.js` — Web3Forms kulcs beállítva, próbaüzenet megérkezett
 - [ ] `config.js` — telefonszám kitöltve (ha szeretnéd megjeleníteni)
-- [ ] `impresszum/index.html` — minden helyőrző lecserélve
+- [ ] `impresszum/index.html` — az egyéni vállalkozói nyilvántartási szám kitöltve
+- [ ] `impresszum/index.html` — a tárhelyszolgáltató neve és székhelye ellenőrizve
 - [ ] `adatkezeles/index.html` — a tárhelyszolgáltató és adatfeldolgozók megnevezve
-- [ ] `assets/alapito.jpg` és `assets/alapito-balazs.jpg` — portrék feltöltve
+- [ ] `assets/alapito-balazs.jpg` — Sárközi Balázs portréja feltöltve (még helyőrző)
+- [ ] `munkaink/batho-villanyszerelo/` — újraépítve vagy törölve (lásd a 4. pontot)
 - [ ] A domain átírva, ha nem `www.granivel.hu`
-- [ ] SSL-tanúsítvány aktív, majd a `.htaccess` HTTPS-átirányítása bekapcsolva
+- [ ] SSL-tanúsítvány aktív, majd a `.htaccess` HTTPS- és www-átirányítása bekapcsolva
+- [ ] A feltöltésből kimaradt a `.claude/`, a `.git/`, a `.DS_Store` és a `README.md`
+- [ ] A biztonsági fejlécek élnek (`curl -sI` — lásd a 6. pontot)
 - [ ] `sitemap.xml` beküldve a Google Search Console-ba
 
 ---
@@ -215,14 +333,18 @@ server {
 - **Nincs külső függőség** a Google Fonts betűkészleteken kívül. Ha ezek nem
   töltődnek be, az oldal automatikusan Georgia / rendszer-talpas betűre vált,
   és minden olvasható marad.
-- **JavaScript nélkül is működik:** a teljes tartalom, az elrendezés és a
-  mobilnézet tiszta HTML és CSS. A JavaScript csak a mozgásokat, a 3D hátteret
-  és az űrlapküldést adja hozzá.
+- **JavaScript nélkül is olvasható:** a tartalom, az elrendezés és a mobilnézet
+  tiszta HTML és CSS. A nyitóképernyő („betöltő") elrejtését egy `<noscript>`
+  szabály intézi, így JS nélkül sem takarja el az oldalt. Ami JavaScriptet
+  igényel: az űrlap elküldése, a mozgások, a 3D háttér, a demóelőnézetek és a
+  **mobil menügomb** — ez utóbbi JS nélkül el is tűnik, a navigációt ilyenkor
+  a lábléc hivatkozásai adják.
 - **A reszponzív elrendezést CSS media query-k végzik** (töréspont: 940 px),
   nem JavaScript. Így a mobilnézet a betöltés első pillanatától helyes.
 - **A 3D hero háttér** 720 px-nél keskenyebb kijelzőn, illetve a rendszerszintű
   „mozgás csökkentése" beállítás mellett automatikusan kikapcsol — ez kíméli a
-  mobilok akkumulátorát.
+  mobilok akkumulátorát. Ha az ablakot közben szélesebbre húzod, utólag is
+  elindul.
 - **Akadálymentesség:** billentyűzetes fókuszjelölés, `aria-live` az űrlap
   visszajelzésénél, legalább 44 px magas érintőfelületek, és a
   `prefers-reduced-motion` teljes körű támogatása.
@@ -231,13 +353,28 @@ server {
 
 ## 9. Tesztelve
 
-Az oldal automatizált böngészőteszttel ellenőrizve (54 teszt, mind sikeres):
+Chromiumban, asztali (1440 × 900) és iPhone 13 (390 × 844) nézetben, a
+projekt mind a 13 kézzel írt oldalán végigfuttatva:
 
-- Chrome asztali nézet (1440 × 900)
-- iPhone 13 (390 × 844) és Pixel 5 (Android) mobilnézet
-- Nincs JavaScript-hiba, nincs hiányzó fájl, nincs törött belső hivatkozás
-- Nincs vízszintes görgetés mobilon
-- Mind a 8 demóoldal megnyílik
+- Nincs JavaScript-futásidejű hiba egyetlen oldalon sem
+- Nincs törött belső hivatkozás, nincs hiányzó fájl
+- Nincs duplikált `id`, és minden oldal HTML-je jól formázott
+- Nincs tényleges vízszintes görgetés egyetlen oldalon sem
 - Az űrlap-validáció mindhárom hibaesetet helyesen kezeli
 - A csomag- és extraválasztó gombok kitöltik az űrlapot
 - A görgetési animációk, a folyamat-idővonal és a 3D hero háttér működik
+- JavaScript nélkül is olvasható marad a főoldal
+
+**Amit a teszt nem fed le:** a `munkaink/batho-villanyszerelo/` mappa (más
+technológia, lásd a 4. pontot), és az éles szerver konfigurációja — a
+biztonsági fejléceket élesítés után külön ellenőrizd (6. pont).
+
+### Ismert, nem javított apróság
+
+A `bege-asztalos`, `boka-tetofedo` és `power4u` demókon a ferde futószalag
+(`.szalag`, `transform: rotate(-.6deg) scale(1.02)`) kb. 15 képponttal
+szélesebbre rajzolódik a nézetablaknál. **Ez nem okoz vízszintes görgetést** —
+a `body { overflow-x: hidden }` levágja —, csak a `documentElement.scrollWidth`
+jelez nagyobb értéket, ami néhány auditáló eszközt megzavarhat. Ha zavar,
+a `scale(1.02)` elhagyásával megszűnik, cserébe a forgatás miatt kilátszanak
+a szalag sarkai.
